@@ -1,0 +1,52 @@
+# Daily check of the PC's matchup refresh. The refresh itself runs on the
+# owner's PC (stats.nba.com blocks GitHub's computers): a Windows scheduled
+# task runs build/daily-refresh.bat every day at 09:41 UTC and pushes
+# build/refresh-status.json. This reads that file and opens an issue (GitHub
+# emails it) when the run failed, did not happen, or added no games after a
+# day with games; it closes them after a healthy run. See
+# build/refresh_watchdog.py. Built-in token only, no secrets.
+
+name: Refresh watchdog
+
+on:
+  schedule:
+    - cron: "23 13 * * *"   # 13:23 UTC daily (14:23 Madrid in winter, 15:23 in summer)
+  workflow_dispatch:
+    inputs:
+      simulate:
+        description: "Open a test issue for this kind of problem (leave empty for a normal check)"
+        required: false
+        default: ""
+        type: choice
+        options: ["", "failed", "missing", "no-games"]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: refresh-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check build/refresh-status.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          SIMULATE: ${{ inputs.simulate }}
+        run: |
+          set -euo pipefail
+          if [ -n "${SIMULATE:-}" ]; then
+            python build/refresh_watchdog.py --simulate "$SIMULATE"
+          else
+            python build/refresh_watchdog.py
+          fi

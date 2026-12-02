@@ -39,6 +39,7 @@ a:hover{text-decoration:underline}
 .hdr .brand{font-family:'JetBrains Mono',monospace;font-size:.7rem;color:var(--text-secondary);
   text-transform:uppercase;letter-spacing:.08em;margin-bottom:.6rem;display:block}
 .hdr .blurb{color:var(--text-secondary);font-size:.95rem;max-width:560px;margin:0 auto}
+.hdr .updated{color:var(--text-secondary);font-size:.82rem;margin:.45rem 0 0}
 
 .section{margin-top:2.4rem}
 .section h2{font-family:'JetBrains Mono',monospace;font-size:.72rem;
@@ -216,6 +217,7 @@ table.opps-mini td.opp a:hover{color:var(--accent);text-decoration:underline}
   <div class="hdr">
     <h1>NBA Matchup Database</h1>
     <p class="blurb">Every player vs every defender, since 2017-18. Possessions, points, FG percentage on the matchup.</p>
+    <p class="updated" id="updatedLine" hidden></p>
     <div class="search-wrap">
       <input class="search-input" id="search" placeholder="Search a player by name..." autocomplete="off" spellcheck="false">
       <div class="search-results" id="results"></div>
@@ -261,6 +263,16 @@ table.opps-mini td.opp a:hover{color:var(--accent);text-decoration:underline}
 const PLAYER_INDEX_URL = "data/player_index.json";
 const HERO_URL = "data/hero_matchups.json";
 const PAIRS_RECENT_URL = "data/pairs_recent.json";
+// "Updated <Mon D, YYYY>": the newest game in the data (meta.json's
+// latest_game_date, written by build/fetch_matchup_data.py on each refresh).
+const META_URL = "data/meta.json";
+fetch(META_URL).then(r => r.ok ? r.json() : null).then(m => {
+  const d = m && /^\d{4}-\d{2}-\d{2}$/.test(m.latest_game_date || "") ? new Date(m.latest_game_date + "T12:00:00Z") : null;
+  if (!d) return;
+  const el = document.getElementById("updatedLine");
+  el.textContent = "Updated " + d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+  el.hidden = false;
+}).catch(() => {});
 // face-fill: the one HoopsMatic headshot (face fills the circle).
 const HEADSHOT_BASE = "https://hoopsmatic.com/img/nba-headshots/players/headshots/face-fill";
 // Committed list of available face-fill files (build/update_headshot_list.py).
