@@ -422,6 +422,28 @@ figures prove it. This bar was approved by Jorge, with rule 1 amended:
 A refresh after this passes writes the NBA's **current** figures to the
 site, so those cells will change from what went live in June.
 
+### Accepted: every change from June 3 as of December 2, 2026
+
+Counted with `python build/compare_june_snapshot.py` (June 3 snapshot
+`fff07d01` against main after the weekly refreshes of Nov 5 to Nov 30; m/
+pair cells, both directions, per season):
+
+| season | changed | of which | gone | new |
+|---|---|---|---|---|
+| 2018-19 | 14 | 13 same games, numbers differ; 1 game added | 0 | 0 |
+| 2019-20 | 389 | 382 games added (bubble); 7 numbers differ | 0 | 28 |
+| 2021-22 | 2 | 2 possessions only | 0 | 0 |
+| 2023-24 | 6 | 6 games added (Bridges vs Harris, Lowry, Maxey) | 0 | 0 |
+| 2024-25 | 2,013 | 2,005 numbers differ; 5 games added, 3 removed | 3 | 4 |
+| 2025-26 | 1,599 | 1,526 numbers differ; 71 games added, 2 removed | 2 | 1 |
+| 2026-27 | - | new season | - | 625 |
+
+The 2019-20 bubble games and the 2024-25 revisions were pre-approved. The
+rest (2025-26: playoff games after June 3 and the NBA's revisions; 2018-19,
+2021-22, 2023-24: 22 cells) was accepted by Jorge on December 2, 2026 as
+they are: the NBA's current figures, kept on every refresh. The revision
+check above (on the verified player, every run) is unchanged.
+
 ### What PASS looks like
 
 Know this before running it, so a plausible-but-wrong result cannot pass for
