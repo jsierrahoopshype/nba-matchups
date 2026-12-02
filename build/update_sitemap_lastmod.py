@@ -6,7 +6,9 @@ For each <loc> it hashes what a visitor of that URL gets:
 
     https://hoopsmatic.com/matchups/        index.html + the data files it
                                             loads on start (player_index,
-                                            hero_matchups, pairs_recent)
+                                            hero_matchups, pairs_recent) and
+                                            meta.json's latest_game_date (the
+                                            "Updated" line), nothing else of it
     .../matchups/m/<slug>.html              m/<slug>.html + data/m/<slug>.json
     .../matchups/p/<slug>.html              p/<slug>.html + data/p/<slug>.json
 
@@ -53,6 +55,10 @@ STORE = REPO / "build" / "sitemap-hashes.json"
 PREFIX = "https://hoopsmatic.com/matchups/"
 
 INDEX_DATA = ("data/player_index.json", "data/hero_matchups.json", "data/pairs_recent.json")
+# The homepage's "Updated <Mon D, YYYY>" line comes from meta.json's
+# latest_game_date. Only that value counts as homepage content: the rest of
+# meta.json (generated_at moves on every run) would move <lastmod> daily.
+META_DATE = "data/meta.json#latest_game_date"
 
 # (regex, replacement) pairs stripped from page bytes before hashing.
 # Empty: the pages carry nothing that changes between builds on its own.
@@ -97,7 +103,7 @@ def sources(loc: str):
         raise ValueError("<loc> not on %s: %s" % (PREFIX, loc))
     path = loc[len(PREFIX):]
     if path in ("", "index.html"):
-        return ["index.html"] + list(INDEX_DATA)
+        return ["index.html"] + list(INDEX_DATA) + [META_DATE]
     m = re.fullmatch(r"([mp])/([a-z0-9-]+)\.html", path)
     if not m:
         raise ValueError("unrecognised <loc>: %s" % loc)
@@ -107,6 +113,12 @@ def sources(loc: str):
 def content_hash(files) -> str:
     h = hashlib.sha256()
     for rel in files:
+        if rel == META_DATE:
+            meta = REPO / "data" / "meta.json"
+            date = json.loads(meta.read_text(encoding="utf-8")).get("latest_game_date") if meta.exists() else None
+            data = str(date or "").encode()
+            h.update(rel.encode() + b"\0" + str(len(data)).encode() + b"\0" + data)
+            continue
         p = REPO / rel
         if not p.exists():
             raise ValueError("missing file for sitemap URL: %s" % rel)

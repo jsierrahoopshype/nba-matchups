@@ -24,6 +24,25 @@ leaguegamelog all timed out after 45 s). Run it locally — on Windows,
 double-click `build/refresh-matchup-data.bat`, which does all three stages
 and then tells you what to commit.
 
+**Daily, unattended (December 2026).** The weekly task below switches itself
+to daily: the first refresh that runs with `build/refresh_schedule.py` present
+(`fetch_matchup_data.py --verify-slug` calls it right after the run's git
+pull) changes the same scheduled task in place to run `build/daily-refresh.bat`
+every day at 09:41 UTC (10:41 Madrid in winter, 11:41 in summer; a missed time
+runs as soon as the PC is available). `daily-refresh.bat` only starts
+`build/daily_refresh.py`, which pulls, runs `weekly-refresh.bat` unchanged,
+then pushes `build/refresh-status.json` (when it ran, ok or the `[X]` reason,
+the newest game included, games added, and how many regular-season games
+NBA.com's schedule had the day before). `weekly-refresh.bat` itself is never
+edited: cmd reads a running .bat by position, and the run pulls before it
+gets far. The GitHub-hosted watchdog (`.github/workflows/refresh-watchdog.yml`,
+13:23 UTC, built-in token) reads the status file and opens an issue (emailed)
+when a run failed, did not happen, or added no games after a day with games,
+and closes it after a healthy run; "Run workflow" with `simulate` opens a
+marked test issue. The fetch records the newest regular-season game in
+`data/meta.json` (`latest_game_date`, `games_ytd`), shown on the homepage as
+"Updated <Mon D, YYYY>". Tests: `python build/test_daily_refresh.py`.
+
 **Weekly, unattended.** Double-click `build/install-weekly-refresh.bat` once.
 It registers a Windows scheduled task, "HoopsMatic matchups weekly refresh",
 that runs `build/weekly-refresh.bat` every Monday at 09:00 local time (or at

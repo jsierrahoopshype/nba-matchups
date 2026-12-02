@@ -2560,11 +2560,33 @@ def sync_sitemap() -> tuple:
     return added, removed
 
 
-def update_meta(seasons: list, n_index: int, n_pages: int) -> None:
+def latest_game(season: str, cache: Path, args):
+    """(date of the newest regular-season game in the season's league game
+    log, number of regular-season games in it), from stats.nba.com like the
+    rest of the fetch; (None, None) when the log cannot be read. The homepage
+    shows the date as "Updated <Mon D, YYYY>" and the daily refresh's status
+    file compares the count between runs."""
+    try:
+        rows = pg.fetch_game_list(season, True, cache, args, http_json,
+                                  season_type="Regular Season", subdir="rs_lists",
+                                  allow_empty=True)
+    except (pg.EmptyGameData, FetchError) as exc:
+        print("  ! latest game date unavailable (%s); meta.json keeps the last one" % exc,
+              file=sys.stderr)
+        return None, None
+    games = pg.games_in_list(rows, prefix=pg.REGULAR_SEASON_GAME_PREFIX)
+    dates = [str(g.get("date") or "")[:10] for g in games.values()]
+    dates = [d for d in dates if d]
+    return (max(dates) if dates else None), len(games)
+
+
+def update_meta(seasons: list, n_index: int, n_pages: int,
+                latest_date=None, games_ytd=None) -> None:
     """data/meta.json: the season list, the ytd season and the page counts.
     Every other key (archive_rows_seen, top_pairs_kept, h2h_pairs_written)
     is kept as it is. generated_at moves to now: it is the reference build
-    the next verification compares against (see snapshot_cutoff)."""
+    the next verification compares against (see snapshot_cutoff).
+    latest_game_date / games_ytd (latest_game) move only when known."""
     path = REPO / "data" / "meta.json"
     meta = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     meta["generated_at"] = int(time.time())
@@ -2573,6 +2595,9 @@ def update_meta(seasons: list, n_index: int, n_pages: int) -> None:
     meta["qualify_min_poss"] = QUALIFY_MIN_POSS
     meta["ytd_label"] = seasons[-1]
     meta["seasons_loaded"] = list(reversed(seasons))
+    if latest_date:
+        meta["latest_game_date"] = latest_date
+        meta["games_ytd"] = games_ytd
     path.write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8", newline="\n")
 
 
@@ -2660,6 +2685,15 @@ def main() -> int:
 
     if args.verify_slug:
         args.read_only = True
+        # On the PC's scheduled refresh (Windows), this is the first Python
+        # that runs after its git pull: switch the scheduled task from weekly
+        # to daily once (refresh_schedule.py). Never stops the run.
+        if os.name == "nt":
+            try:
+                import refresh_schedule
+                print("scheduled task: %s" % refresh_schedule.ensure_daily(REPO))
+            except Exception as exc:                  # noqa: BLE001
+                print("scheduled task: not changed (%s)" % exc)
     if args.investigate and not args.verify_slug:
         # Without --verify-slug the run would fall through to a full build.
         ap.error("--investigate needs --verify-slug")
@@ -2955,7 +2989,12 @@ def main() -> int:
         # Every indexable page on disk gets a <url>, not only this run's new
         # ones; a noindex page (no opponent on either side) loses it.
         n_urls, n_gone = sync_sitemap()
-        update_meta(seasons, n_index, len(list(p_dir.glob("*.json"))))
+        latest_date, games_ytd = (latest_game(seasons[-1], cache, args)
+                                  if not args.transform_only else (None, None))
+        update_meta(seasons, n_index, len(list(p_dir.glob("*.json"))), latest_date, games_ytd)
+        if latest_date:
+            print("latest game included: %s (%d regular-season game(s) in %s)"
+                  % (latest_date, games_ytd, seasons[-1]))
         print("player_index.json: %d player(s); sitemap.xml: %d URL(s) added, %d noindex"
               " removed; meta.json: seasons %s .. %s"
               % (n_index, n_urls, n_gone, seasons[0], seasons[-1]))
