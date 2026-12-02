@@ -99,6 +99,8 @@ a:hover{text-decoration:underline}
   color:var(--text-secondary);text-transform:uppercase;letter-spacing:.05em;
   font-weight:600;margin-bottom:.5rem}
 
+/* the featured table scrolls inside its box on a narrow phone, never the page */
+.opps-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table.opps-mini{width:100%;border-collapse:collapse;font-size:.84rem}
 table.opps-mini thead th{background:var(--surface-hover);color:var(--text-secondary);
   text-transform:uppercase;letter-spacing:.04em;font-size:.62rem;font-weight:600;
@@ -598,13 +600,13 @@ async function renderFeatured() {
       </tr>`;
     }).join("");
     box.innerHTML = `
-      <table class="opps-mini">
+      <div class="opps-scroll"><table class="opps-mini">
         <thead><tr>
           <th class="left">Opponent</th><th>G</th><th>POSS</th><th>PTS</th>
           <th>FGA</th><th>FG%</th><th>3P%</th><th>PTS/100</th>
         </tr></thead>
         <tbody>${rowsHtml}</tbody>
-      </table>
+      </table></div>
       <div class="heat-legend" data-legend="heat">
         <span class="scale"><span>worse</span><span class="bar"></span><span>better</span></span>
         Color scale: green means the featured player performed better against that opponent, red worse. FG%, 3P% and PTS/100 are shaded relative to the other opponents listed, falling back to fixed league-wide ranges (FG% 35-55%, 3P% 20-45%, PTS/100 0-130) when every value is identical.
