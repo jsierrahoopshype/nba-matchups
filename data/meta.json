@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796028231,
+  "generated_at": 1796632514,
   "archive_rows_seen": 1253508,
   "qualifying_players": 1269,
   "pages_written": 1269,
@@ -18,5 +18,7 @@
     "2019-20",
     "2018-19",
     "2017-18"
-  ]
+  ],
+  "latest_game_date": "2026-12-06",
+  "games_ytd": 336
 }
