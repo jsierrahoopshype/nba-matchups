@@ -15,7 +15,7 @@ step uses it when it can, and keeps the committed list when it can't).
 |---|---|---|---|
 | 1. fetch | `fetch_matchup_data.py` | **yes** — stats.nba.com | your machine only |
 | 2. generate | `generate_matchup_pages.py` | no | anywhere |
-| 3. fix | the nine scripts below | optional (headshot list) | automatic, on every push to `main` |
+| 3. fix | the ten scripts below | optional (headshot list) | automatic, on every push to `main` |
 
 **Stage 1 cannot run in CI.** stats.nba.com blocks datacenter IPs, so the
 fetch fails from a GitHub Action or any cloud sandbox (re-tested 2026-11-05
@@ -167,7 +167,7 @@ reconstruction of the original rather than absorbing five later fixes.
 So the only meaningful way to check stage 2 is end to end:
 
 ```
-generate  ->  the seven fixes below, in order  ->  diff against HEAD
+generate  ->  the ten build steps below, in order  ->  diff against HEAD
 ```
 
 which is exactly how it was verified: delete all 2,545 pages, regenerate from
@@ -177,7 +177,7 @@ which is exactly how it was verified: delete all 2,545 pages, regenerate from
 
 ## This runs automatically
 
-`.github/workflows/apply-build-fixes.yml` runs all nine scripts on every push
+`.github/workflows/apply-build-fixes.yml` runs all ten steps on every push
 to `main` and commits the result back as
 `Auto: re-apply build/ fixes after regeneration`. Push regenerated pages and
 the fixes come back on their own; if nothing needs fixing the run exits without
@@ -196,21 +196,22 @@ Run them in this order — the workflow does:
 
 | # | script | why here |
 |---|---|---|
-| 1 | `fix_matchup_paths.py` | **Must be first.** It rewrites the page JS to build paths from `${ROOT}`, including the opponent links that step 4 bakes. Bake before this and the baked hrefs will not match what the JS produces. |
-| 2 | `apply_ui_tweaks.py` | Footer removal and the heat legend. Independent of 1 and 3; before 4 so the page structure is final. |
+| 1 | `fix_matchup_paths.py` | **Must be first.** It rewrites the page JS to build paths from `${ROOT}`, including the opponent links that step 5 bakes. Bake before this and the baked hrefs will not match what the JS produces. |
+| 2 | `apply_ui_tweaks.py` | Footer removal and the heat legend. Independent of 1 and 3; before 5 so the page structure is final. |
 | 3 | `fix_canonical_urls.py` | Canonical / OG / JSON-LD / sitemap / robots URLs. Touches `<head>`, `sitemap.xml` and `robots.txt` only, so it is independent of the others. |
-| 4 | `prerender_matchup_tables.py` | **After 1 and 2.** It snapshots what the page JS renders, and that output depends on the `${ROOT}` paths from step 1. |
-| 5 | `add_related_matchups.py` | **After 2 and 4.** The "More matchups" block is anchored on the heat legend from step 2, and on `p/` pages it skips matchups already linked in the opponent table that step 4 bakes. |
-| 6 | `prerender_page_titles.py` | Independent. Writes each page's JS title into its static `<title>`, `og:title` and `twitter:title`. |
-| 7 | `update_headshot_list.py` | Independent. Writes `data/headshots/*.json`, the list of available headshot files the pages read (see below). The only step that uses the network; offline it keeps the committed lists and passes. |
-| 8 | `self_host_assets.py` | **After 4.** Moves fonts, flags and headshots to hoopsmatic.com and swaps the GitHub API headshot lookup for the committed list. Fails if any page still loads from Google Fonts, flagcdn, github.io or api.github.com. |
-| 9 | `update_sitemap_lastmod.py` | **Must be last.** It hashes each page's final content to decide whether its `<lastmod>` moves, so every script that can change a page has to have run first. |
+| 4 | `build_derived.py` | Independent of the pages. Writes `data/x/base.json` and `data/x/home.json` (baselines and homepage lists); before 5, which reads them. |
+| 5 | `prerender_matchup_tables.py` | **After 1, 2 and 4.** Bakes the opening view with the shared renderer (`build/bake.mjs`). |
+| 6 | `add_related_matchups.py` | **After 2 and 4.** The "More matchups" block is anchored on the heat legend from step 2, and on `p/` pages it skips matchups already linked in the opponent table that step 5 bakes. |
+| 7 | `prerender_page_titles.py` | Independent. Writes each page's JS title into its static `<title>`, `og:title` and `twitter:title`. |
+| 8 | `update_headshot_list.py` | Independent. Writes `data/headshots/*.json`, the list of available headshot files the pages read (see below). The only step that uses the network; offline it keeps the committed lists and passes. |
+| 9 | `self_host_assets.py` | **After 5.** Moves fonts, flags and headshots to hoopsmatic.com and swaps the GitHub API headshot lookup for the committed list. Fails if any page still loads from Google Fonts, flagcdn, github.io or api.github.com. |
+| 10 | `update_sitemap_lastmod.py` | **Must be last.** It hashes each page's final content to decide whether its `<lastmod>` moves, so every script that can change a page has to have run first. |
 
-The hard dependencies are 1 → 4, then 2 and 4 → 5, and 4 → 8, and everything → 9; 2 and 3 can go anywhere before 4, and 6 and 7 anywhere before 9.
+The hard dependencies are 1, 2 and 4 → 5, then 5 → 6 and 5 → 9, and everything → 10; 2 and 3 can go anywhere before 5, and 7 and 8 anywhere before 10.
 
 `generate_matchup_pages.py` does **not** call these itself. It deliberately
 emits raw pages (see stage 2 above), and `build/refresh-matchup-data.bat` runs
-all seven fixes after it, in this order, so a full rebuild includes steps 5-7.
+all ten steps after it, in this order (through `run_build_steps.py`).
 
 ## Running them by hand
 
@@ -697,119 +698,99 @@ writing. It does not touch the `ROOT` / `${ROOT}` logic from
 `fix_matchup_paths.py`, the heat legends from `apply_ui_tweaks.py`, the
 sitemap's `<lastmod>` dates, or `data/`.
 
+## build_derived.py (December 2026 redesign)
+
+Writes the two files the redesigned pages read on top of `data/m/` and `data/p/`:
+
+- `data/x/base.json`: for every player, his total tracked possessions and points as the
+  scorer in each span (all seasons, regular season, playoffs, this season, last 3, last 5),
+  plus the share of his possessions that the listed opponents cover. The pages subtract one
+  pair from these totals to get **his usual scoring rate**: the scorer's points per 100
+  matchup possessions against every other defender over the same span, from the same data.
+- `data/x/home.json`: the homepage lists (matchups to know, the player finding, the most
+  frequent assignments this season, the biggest drops and jumps, the "Most frequent
+  matchups" ranking per season). Every entry carries the exact pair, direction and span.
+
+`python build/build_derived.py --check` builds both in memory and says whether the committed
+files are current. Runs in about 15 seconds.
+
+### What the data can and cannot say (verified December 8, 2026)
+
+- Coverage: 2017-18 on, regular season and playoffs. A pair is listed when one player was the
+  primary defender on the other for **10 or more** matchup possessions; smaller pairs are not
+  in the source.
+- There are **no game-level rows**. The finest grain is a season total per pair, with regular
+  season and playoffs combined inside each season (the all-seasons totals are also split by
+  phase). So the pages show a season breakdown, and say so, instead of a game log.
+- The source does not say which team each player was on in a matchup.
+- Matchup possessions are fractional: defenders switch during a possession, so each is
+  credited with the share of it he spent on the scorer.
+- Checked over all 2,642 published directions: last 1/3/5 seasons equal the sums of the
+  latest season rows, regular season + playoffs equal the career line, and every pair page's
+  career line equals the matching row on both player pages. One direction on a pair page is
+  under the 10-possession listing floor (Donovan Mitchell guarded by Victor Wembanyama).
+- Regular-season and playoff baselines are summed over listed opponents only (the source has
+  no per-phase career total); listed opponents cover a median 86% of a player's possessions.
+  All-season and season-window baselines are exact (career totals minus the pair).
+
+### Sample threshold
+
+A scoring rate over n matchup possessions swings by about **100 / sqrt(n)** points per 100
+from chance alone (measured on the data: the gap's variance times n stays near 10,000 up to
+about 300 possessions). So:
+
+- Under **100 matchup possessions** (about +/-10 points per 100 of noise) the page shows
+  "Limited sample" and no gap, and the pair stays out of the drop/jump rankings.
+- At 100 or more, the gap is colored by how large it is against that noise: within one noise
+  unit it is grey ("within what chance alone produces"), one to two is a moderate tint, two or
+  more a strong one. Blue = the scorer scored less (good for the defense), orange = more.
+- Rankings (biggest drops / jumps) sort by a shrunk gap, gap x n / (n + 600), so a 400-
+  possession swing outranks a slightly bigger 110-possession one.
+- The pages never name a winner; they report counts first, then the rate with its
+  denominator.
+
 ## prerender_matchup_tables.py
 
-Bakes the default-view stat tables into the HTML of every page in `m/` and
-`p/`, so the content is in the source instead of appearing only after the JS
-runs. These pages rendered everything client-side from `data/m/*.json` and
-`data/p/*.json`; Google executes JS but crawls JS-dependent pages slowly and
-unreliably, which is what "Discovered - currently not indexed" reflects.
+Bakes the view each page opens on into its HTML, so the content is in the source instead of
+appearing only after the script runs. Since the December 2026 redesign there is one renderer,
+`assets/mu.js` (with `assets/mu.css`), shared by the homepage, the pair pages and the player
+pages; this step runs that same file in Node through `build/bake.mjs`, so the baked markup is
+what the browser draws. There is no second implementation to keep in step.
 
-### Progressive enhancement, not replacement
+| page | containers baked |
+|---|---|
+| `m/` | `#hdrMeasure`, `#picker`, `#content` (lead direction, all seasons, all games) |
+| `p/` | `#title`, `#subtitle`, `#picker`, `#oppContainer` (offense, full table, the page's minimum, sorted by possessions) |
+| `index.html` | `#homeMain`, `#chips`, **only in the GitHub Action** (`GITHUB_ACTIONS=true`) or with `--index` |
 
-No JavaScript is modified, removed or disabled. The baked markup goes into the
-same containers the JS writes to:
+Each container ends with a `<!--/id-->` comment and carries `data-prerendered="1"`. On load
+the script leaves a baked default view alone and draws any other state (a season, a phase,
+the swapped direction, a browse mode) from the JSON.
 
-| page | container | written by |
-|---|---|---|
-| `m/` | `#content` | `renderDirections()` |
-| `p/` | `#title`, `#subtitle` | `renderHeader()` |
-| `p/` | `#career`, `#oppContainer` | `renderCareer()`, `renderOpponents()` |
+The homepage is baked only by the Action because the PC refresh commits `data m p
+sitemap.xml build\sitemap-hashes.json` and refuses to start on a dirty tree: it must never
+change `index.html`.
 
-On load the page fetches its JSON exactly as before and overwrites those
-containers. Because the baked markup is byte-identical to what the JS produces
-for the default state, the swap is invisible — and if the baked markup were
-ever wrong, the live page would correct itself. **That self-correcting
-property is the safety model.** Do not make the JS conditional on the baked
-content.
+**Without Node** (the owner's PC may not have it) the step passes. Pages whose data file did
+not change since the last commit get their committed baked blocks back, byte for byte, so the
+refresh commit does not touch them; pages with new data stay unbaked (the script draws them)
+until the Action bakes them minutes after the push.
 
-### What is baked
+`update_sitemap_lastmod.py` empties the baked blocks and drops the renderer's `?v=` before
+hashing (see `BAKED` there): a page's `<lastmod>` moves when its own data file or its markup
+changes, not when the shared renderer gets a new version, and a baked and an unbaked copy of
+the same page hash the same.
 
-Only the state the page shows on load:
-
-- `m/` — phase `all`
-- `p/` — dir `asOff`, window `all`, phase `all`, sort `pts_per_100` descending,
-  min sample 50 POSS, empty search
-
-Every toggle (Regular season / Playoffs / As defender / Range / Min sample /
-opponent search) stays JS-only. They are behind a click, so a crawler never
-reaches them.
-
-Headshots are **not** baked: the player cards resolve their image URLs through
-a GitHub tree API lookup at runtime, so image handling is left to the JS. That
-is also why `m/` has no baked header — its header *is* those two cards. `m/`
-pages have no `<h1>` and no placeholder text that could go stale, and both
-player names already appear in the baked `<h2>` section headings.
-
-The flag `<img>` tags — on `p/` `#title` and in the opponent rows — *are*
-baked. They are built from the `iso` field in the JSON with no lookup, and the
-JS emits byte-identical tags.
-
-`index.html` is not touched, because its featured player rotates on each load
-and a baked table there would go stale. The two templates have no slug and so
-no data; they are skipped.
-
-### Fidelity
-
-The helpers are ports of the page's own functions, kept line-for-line
-alongside the originals including the exact whitespace of the template
-literals. JS number formatting is reproduced rather than approximated:
-
-- `js_to_fixed` — `Number.prototype.toFixed`: round half away from zero on the
-  *exact binary value* of the double. Python's `format()` rounds half to even
-  and disagrees on ties.
-- `js_to_locale` — `Intl.NumberFormat` en-US defaults: at most 3 fraction
-  digits, half-expand, trailing zeros stripped, comma grouping.
-- `js_math_round` — `Math.round` is `floor(x + 0.5)`, not round-half-even.
-
-The output is verified byte-for-byte against the pages' own JavaScript,
-executed in Node against a DOM shim, for every page in `m/` and `p/`.
-
-Two things are inherently host- and locale-dependent, and are baked for the
-canonical case:
-
-- **Link paths.** The only `${ROOT}`-dependent markup inside a baked container
-  is the opponent link on `p/` pages (`m/` containers have no links). ROOT is
-  computed from `location.pathname` at runtime, so a baked href can only be
-  right for one host. It is baked for `/matchups/`, the canonical host that
-  `fix_canonical_urls.py` points every canonical at. On GitHub Pages the JS
-  recomputes ROOT and rewrites the hrefs on load. Pass `--root` to change it.
-- **Locale.** `toLocaleString()` follows the visitor's locale, so a visitor in
-  a comma-decimal locale sees `1.234,5` where this bakes the en-US `1,234.5`.
-  The JS overwrites the markup on load either way, so what a visitor reads is
-  always correct; only the crawler-visible source is fixed, and en-US is what
-  Googlebot requests.
-
-### Page weight
-
-Baking roughly doubles the section on disk: `m/` 27.5 MB → 40.2 MB, `p/`
-30.4 MB → 76.3 MB. A typical `m/` page goes 20.8 KB → 30.6 KB. `p/` pages vary
-with opponent count: a short one is 24.8 KB → 25.5 KB, while the largest
-(`p/james-harden.html`, 295 opponent rows) is 24.8 KB → 265 KB, or 8.0 KB →
-28.8 KB gzipped. The JSON fetch still happens by design, so the largest player
-pages do cost a visitor more bytes than before.
-
-### When to run it
-
-After every regeneration of `m/` and/or `p/`, and after `fix_matchup_paths.py`
-and `apply_ui_tweaks.py` (it bakes the legend along with everything else):
+`node build/bake.mjs --shells` regenerates `m/template.html`, `p/template.html` and the body of
+`index.html` from `bake.mjs` (the homepage head is kept as is). The shells keep every anchor
+the other steps look for (the `ROOT` line, the legend block and CSS, `setTitle`, the
+`minPoss` line and pills, the `matchup-hdr` line, `#updatedLine`).
 
 ```
-python build/prerender_matchup_tables.py
+python build/prerender_matchup_tables.py [--dry-run] [--only SLUG ...] [--index]
 ```
 
-Idempotent **per container**: each container carries its own
-`data-prerendered="1"` marker, so a page that already has some containers baked
-still picks up one added later (that is how the `#title` / `#subtitle` bake
-landed on pages whose tables were already baked). Re-running is a no-op. Use `--dry-run` to count without writing, `--only` to
-limit to named pages, and `--root` to bake a different site root. It does not
-touch the `ROOT` / `${ROOT}` logic, the heat legends, the canonical/OG URLs, or
-any `<script>` block.
-
-**Re-run it after regenerating data.** The baked markup is a snapshot; if
-`data/` changes and the pages are rewritten, the marker goes with them and the
-tables are baked afresh. If you ever hand-edit a page and leave the marker in
-place, the stale table stays until you remove the marker.
+Idempotent: a page whose baked content is current is left byte for byte.
 
 ## add_related_matchups.py
 

@@ -55,7 +55,7 @@ def run(*cmd):
 steps = rbs.workflow_steps()
 check("workflow steps", steps == [
     "fix_matchup_paths.py", "apply_ui_tweaks.py", "fix_canonical_urls.py",
-    "prerender_matchup_tables.py", "add_related_matchups.py",
+    "build_derived.py", "prerender_matchup_tables.py", "add_related_matchups.py",
     "prerender_page_titles.py", "update_headshot_list.py", "self_host_assets.py",
     "update_sitemap_lastmod.py"], repr(steps))
 check("self-host after prerender", steps.index("prerender_matchup_tables.py") < steps.index("self_host_assets.py"))
@@ -70,7 +70,7 @@ check("weekly has no own step list", "for %%S in" not in bats)
 
 # ---- 2. every page writer passes newline="\n" ---------------------------------
 for name in ("generate_matchup_pages", "apply_ui_tweaks", "fix_canonical_urls",
-             "prerender_matchup_tables", "fetch_matchup_data", "playoff_games"):
+             "prerender_matchup_tables", "build_derived", "fetch_matchup_data", "playoff_games"):
     src = (HERE / ("%s.py" % name)).read_text(encoding="utf-8")
     calls = re.findall(r"write_text\((?:[^()]|\([^()]*(?:\([^()]*\)[^()]*)*\))*\)", src)
     check("%s: all write_text LF" % name, calls and all('newline="\\n"' in c for c in calls),
@@ -162,18 +162,22 @@ check("self-host: hash sees the old bytes (lastmod never moves)", back == OLD.en
 # ---- 4c. headshots: hoopsmatic.com files, committed list, no GitHub API -------
 import json                           # noqa: E402
 import update_headshot_list as uhl    # noqa: E402
+# Since the December 2026 redesign every page draws headshots through assets/mu.js.
+mujs = (REPO / "assets" / "mu.js").read_text(encoding="utf-8")
 for page in [REPO / "index.html", REPO / "m" / "template.html"] + sorted((REPO / "m").glob("*.html"))[:3]:
     text = page.read_text(encoding="utf-8")
     rel = page.relative_to(REPO).as_posix()
     check("headshots: no third party in %s" % rel, sha.leftovers(text) == [], sha.leftovers(text))
-    check("headshots: hoopsmatic.com base in %s" % rel,
-          'const HEADSHOT_BASE = "https://hoopsmatic.com/img/nba-headshots/players/headshots/face-fill' in text)
+    check("headshots: hoopsmatic.com photos only in %s" % rel,
+          all(u.startswith("https://hoopsmatic.com/img/nba-headshots/players/headshots/face-fill")
+              for u in re.findall(r'<img[^>]+src="([^"]+)"', text)))
     check("headshots: no GitHub tree cache in %s" % rel, "localStorage" not in text)
     check("headshots: idempotent on %s" % rel, sha.rewrite(text) == text)
-idx = (REPO / "index.html").read_text(encoding="utf-8")
-check("headshots: index reads face-fill list", 'HEADSHOTS_LIST_URL = "data/headshots/face-fill.json"' in idx)
-mt = (REPO / "m" / "template.html").read_text(encoding="utf-8")
-check("headshots: m/ reads face-fill-320 list", "fetch(`${ROOT}data/headshots/face-fill-320.json`)" in mt)
+check("headshots: renderer base on hoopsmatic.com",
+      "const HS = 'https://hoopsmatic.com/img/nba-headshots/players/headshots/';" in mujs)
+check("headshots: renderer reads the committed list", "getJson('data/headshots/face-fill.json')" in mujs)
+check("headshots: renderer has no third party", sha.leftovers(mujs) == [], sha.leftovers(mujs))
+check("headshots: no photo, no circle", "if (!f) return ''" in mujs or "if (!f) return \"\"" in mujs)
 # The old generator output is rewritten in full (no API call survives).
 old_m = (sha.M_LOADER_OLD + sha.INDEX_CONSTS_OLD + sha.INDEX_LOADER_OLD
          + 'const HEADSHOT_BASE = "https://jsierrahoopshype.github.io/nba-headshots/players/headshots/face-fill-320";')
@@ -211,7 +215,7 @@ m_pages = [p for p in sorted((REPO / "m").glob("*.html")) if p.stem != "template
 for page in m_pages:
     html = page.read_text(encoding="utf-8")
     data = json.loads((REPO / "data" / "m" / ("%s.json" % page.stem)).read_text(encoding="utf-8"))
-    want = "%s vs %s" % (data["playerA"]["name"], data["playerB"]["name"])
+    want = "%s vs. %s tracked matchups" % (data["playerA"]["name"], data["playerB"]["name"])
     h1s = re.findall(r"<h1\b[^>]*>(.*?)</h1>", html)
     if len(h1s) != 1 or h1s[0].replace("&amp;", "&") != want:
         bad_h1.append(page.name)
@@ -222,10 +226,10 @@ for page in m_pages:
             or head.count('<meta property="og:image:height" content="630">') != 1
             or re.findall(r'name="twitter:card" content="([^"]*)"', head) != ["summary_large_image"]):
         bad_img.append(page.name)
-check("every m/ page: exactly one H1, '<A> vs <B>' from its data", m_pages and not bad_h1, bad_h1[:5])
+check("every m/ page: exactly one H1, '<A> vs. <B> tracked matchups' from its data", m_pages and not bad_h1, bad_h1[:5])
 check("every m/ page: the share image once, 1200x630, one summary_large_image card", m_pages and not bad_img, bad_img[:5])
-check("the H1 is visually hidden (the page looks the same)",
-      all('<h1 class="m-h1" style="position:absolute;width:1px;height:1px;' in p.read_text(encoding="utf-8") for p in m_pages[:50]))
+check("the H1 is the visible page title (redesign, December 2026)",
+      all('<h1 class="m-h1">' in p.read_text(encoding="utf-8") for p in m_pages[:50]))
 check("p/ pages are not given the H1 or the image here",
       all('class="m-h1"' not in p.read_text(encoding="utf-8") and SHARE not in p.read_text(encoding="utf-8")
           for p in sorted((REPO / "p").glob("*.html"))[:50]))
