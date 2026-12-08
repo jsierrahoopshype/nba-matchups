@@ -118,18 +118,13 @@ def m_head(slug: str, data: dict) -> str:
 
 
 def m_h1(data: dict) -> str:
-    """The page's one H1, "<Player A> vs <Player B>", from its own data.
+    """The page's one H1, "<Player A> vs. <Player B> tracked matchups", from its own data.
 
-    The visible header is the two player cards with "VS" between them (drawn
-    by renderHeader()), so there is no single styled heading to promote. The
-    H1 states the same thing and is visually hidden (the usual screen-reader
-    pattern, inline so no template CSS changes): the page looks exactly as
-    before. Inserted once, right before the card header."""
+    Visible since the December 2026 redesign (before it, the header was two player cards and
+    the H1 was visually hidden). Inserted once, right before the header block."""
     a = html_escape(data["playerA"]["name"], quote=False)
     b = html_escape(data["playerB"]["name"], quote=False)
-    return ('  <h1 class="m-h1" style="position:absolute;width:1px;height:1px;padding:0;'
-            'margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">'
-            '%s vs %s</h1>\n' % (a, b))
+    return '  <h1 class="m-h1">%s vs. %s tracked matchups</h1>\n' % (a, b)
 
 
 M_H1_ANCHOR = '  <div class="matchup-hdr" id="hdr">\n'

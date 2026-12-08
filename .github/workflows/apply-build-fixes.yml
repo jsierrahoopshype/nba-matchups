@@ -47,28 +47,42 @@ jobs:
         with:
           python-version: '3.11'
 
+      # Step 5 bakes the pages with the same script the browser runs (assets/mu.js).
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
       # One step per script so a failure names the culprit in the UI, and so
       # nothing reaches the commit step after an error. The scripts exit
       # non-zero on any per-file problem, and `set -euo pipefail` makes sure
       # that stops the job rather than pushing a half-applied tree.
-      - name: 1/9 - fix relative paths (ROOT)
+      - name: 1/10 - fix relative paths (ROOT)
         run: |
           set -euo pipefail
           python build/fix_matchup_paths.py
 
-      - name: 2/9 - footer removal + heat legend
+      - name: 2/10 - footer removal + heat legend
         run: |
           set -euo pipefail
           python build/apply_ui_tweaks.py
 
-      - name: 3/9 - canonical / OG / sitemap URLs
+      - name: 3/10 - canonical / OG / sitemap URLs
         run: |
           set -euo pipefail
           python build/fix_canonical_urls.py
 
-      # Must come after steps 1 and 2: it snapshots what the page JS renders,
-      # and that output depends on the ${ROOT} paths that step 1 puts in.
-      - name: 4/9 - pre-render stat tables and headers
+      # The scorer baselines and the homepage's picks (data/x/), from data/
+      # only; nothing in data/m, data/p or the shared files changes. Before
+      # step 5, which bakes pages that show them.
+      - name: 4/10 - derived data (data/x/base.json, data/x/home.json)
+        run: |
+          set -euo pipefail
+          python build/build_derived.py
+
+      # After steps 1, 2 and 4: bakes each page's default view with
+      # assets/mu.js (build/bake.mjs, Node). In this Action it also bakes
+      # the homepage; the PC refresh never touches index.html.
+      - name: 5/10 - pre-render the default views (pair, player, homepage)
         run: |
           set -euo pipefail
           python build/prerender_matchup_tables.py
@@ -76,14 +90,14 @@ jobs:
       # After step 4: a player page's "More matchups" skips matchups already
       # linked in the opponent table that step 4 bakes. Anchored on the heat
       # legend from step 2.
-      - name: 5/9 - pre-render "More matchups" links
+      - name: 6/10 - pre-render "More matchups" links
         run: |
           set -euo pipefail
           python build/add_related_matchups.py
 
       # Independent of the others: each page's static <title>, og:title and
       # twitter:title become the exact title its JS sets.
-      - name: 6/9 - pre-render per-page titles
+      - name: 7/10 - pre-render per-page titles
         run: |
           set -euo pipefail
           python build/prerender_page_titles.py
@@ -93,7 +107,7 @@ jobs:
       # the pages read instead of calling api.github.com from the visitor's
       # browser. If GitHub cannot be reached it keeps the committed lists and
       # passes, so it can never break the build.
-      - name: 7/9 - headshot file list (data/headshots/)
+      - name: 8/10 - headshot file list (data/headshots/)
         run: |
           set -euo pipefail
           python build/update_headshot_list.py
@@ -104,7 +118,7 @@ jobs:
       # had not happened (HOSTING), so those never move a <lastmod>; the
       # headshot change moved each m/ page's and index's <lastmod> once
       # (November 2026) and is stable from then on.
-      - name: 8/9 - fonts, flags and headshots from hoopsmatic.com (no Google Fonts, flagcdn or GitHub)
+      - name: 9/10 - fonts, flags and headshots from hoopsmatic.com (no Google Fonts, flagcdn or GitHub)
         run: |
           set -euo pipefail
           python build/self_host_assets.py
@@ -112,7 +126,7 @@ jobs:
       # Must be last: it hashes each page's final content, so every script
       # that can change a page has to have run. A URL's <lastmod> moves only
       # when its hash does; the hashes live in build/sitemap-hashes.json.
-      - name: 9/9 - sitemap <lastmod> from content hashes
+      - name: 10/10 - sitemap <lastmod> from content hashes
         run: |
           set -euo pipefail
           python build/update_sitemap_lastmod.py
@@ -123,7 +137,7 @@ jobs:
           rm -rf build/__pycache__
 
           # Stage only what the scripts are allowed to touch.
-          git add -A -- m p index.html sitemap.xml robots.txt build/sitemap-hashes.json data/headshots
+          git add -A -- m p index.html sitemap.xml robots.txt build/sitemap-hashes.json data/headshots data/x
 
           if git diff --cached --quiet; then
             echo "Nothing to re-apply - the tree is already correct."

@@ -54,7 +54,8 @@ SITEMAP = REPO / "sitemap.xml"
 STORE = REPO / "build" / "sitemap-hashes.json"
 PREFIX = "https://hoopsmatic.com/matchups/"
 
-INDEX_DATA = ("data/player_index.json", "data/hero_matchups.json", "data/pairs_recent.json")
+INDEX_DATA = ("data/player_index.json", "data/hero_matchups.json", "data/pairs_recent.json",
+              "data/x/home.json")
 # The homepage's "Updated <Mon D, YYYY>" line comes from meta.json's
 # latest_game_date. Only that value counts as homepage content: the rest of
 # meta.json (generated_at moves on every run) would move <lastmod> daily.
@@ -94,6 +95,20 @@ NO_INITIALS = [
     (re.compile(re.escape('.recent-row .head:not(:has(img)){visibility:hidden}'.encode())), (lambda _m, _o=".recent-row .head .fallback{font-family:'JetBrains Mono',monospace;font-size:.6rem;\n  font-weight:700;color:#8e8e93}".encode(): _o)),
 ]
 
+# BAKED (December 2026 redesign): build/bake.mjs (step "pre-render the default views")
+# fills marked containers, <div id="X" data-prerendered="1">...</div><!--/X-->, with the
+# view the page script would draw from this page's own data file (already hashed here) and
+# the shared derived file data/x/base.json. The baked copy is emptied before hashing, and the
+# renderer's cache-busting ?v= is dropped, so that (a) a refresh run on a machine without
+# Node, which leaves the containers unbaked until the GitHub Action bakes them, hashes the
+# same as the baked page, and (b) a new version of the shared renderer, or league-wide
+# baselines moving a little, does not re-date all 2,500 pages. A page's <lastmod> moves when
+# its data file or its own markup changes.
+BAKED = [
+    (re.compile(rb'(<(div|span) id="([A-Za-z]+)")[^>]*>[\s\S]*?(</(?:div|span)><!--/\3-->)'), rb"\1>\4"),
+    (re.compile(rb"(assets/mu\.(?:js|css))\?v=[0-9a-f]+"), rb"\1"),
+]
+
 URL = re.compile(r"(<url>\s*<loc>)([^<]*)(</loc>)(\s*<lastmod>[^<]*</lastmod>)?")
 
 
@@ -126,7 +141,7 @@ def content_hash(files) -> str:
         # (core.autocrlf, CRLF on disk) as on the LF files that are committed.
         data = p.read_bytes().replace(b"\r\n", b"\n")
         if rel.endswith(".html"):
-            for pat, repl in VOLATILE + HOSTING + NO_INITIALS:
+            for pat, repl in VOLATILE + HOSTING + NO_INITIALS + BAKED:
                 data = pat.sub(repl, data)
         h.update(rel.encode() + b"\0" + str(len(data)).encode() + b"\0" + data)
     return h.hexdigest()
