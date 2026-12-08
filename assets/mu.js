@@ -389,7 +389,6 @@
     ], k);
     return sN + ' guarded by ' + dN + ' ' + sp + ': <b>' + r + '</b> per 100 over <b>' + n + '</b> possessions' + (br ? ', against his usual <b>' + br + '</b>.' : '.');
   }
-  const KIND = { frequent: 'Most frequent assignment', drop: 'Biggest scoring drop', jump: 'Biggest scoring jump', rivalry: 'Rivalry' };
   function entryHref(e) {
     const st = { win: ['ytd', 'last3', 'last5'].includes(e.w) ? e.w : 'all', ph: ['RS', 'PO'].includes(e.w) ? e.w : 'all' };
     if (/^\d{4}-\d{2}$/.test(e.w) && e.page) return env.root + 'm/' + e.page + '.html?off=' + encodeURIComponent(e.o[1]) + '#seasonsH';
@@ -402,7 +401,7 @@
   function renderHome(H) {
     const sw = H.swingWindow, swLab = spanLabel(sw);
     let h = '<section class="block" aria-labelledby="marqH"><h2 class="bh" id="marqH">Matchups to know</h2><div class="grid g4">' +
-      (H.marquee || []).map(m => '<a class="mcard" href="' + entryHref(m.e) + '"><span class="mc-k">' + KIND[m.kind] + ' · ' + esc(spanLabel(m.e.w)) + '</span><span class="mc-heads">' +
+      (H.marquee || []).map(m => '<a class="mcard" href="' + entryHref(m.e) + '"><span class="mc-heads">' +
         face(who(m.e.o), 40) + face(who(m.e.d), 40) + '<span>' + esc(m.e.o[2]) + ' guarded by ' + esc(m.e.d[2]) + '</span></span><span class="mc-t">' + cardSentence(m) + '</span></a>').join('') + '</div></section>';
     const F = H.featured;
     if (F) {
@@ -411,7 +410,7 @@
         cardSentence({ kind: F.kind, e }) + ' <a href="' + entryHref(e) + '">See the matchup</a> or <a href="' + env.root + 'p/' + esc(P.slug) + '.html">every defender he has faced</a>.</p></div></div></section>';
     }
     h += '<div class="two"><section class="block" aria-labelledby="freqH"><h2 class="bh" id="freqH">Most frequent assignments, ' + esc(H.ytdLabel) + '</h2>' +
-      rowsList(H.frequent || [], e => poss(e.poss) + '<small>poss. · ' + f1(rate(e)) + ' per 100</small>') + '</section>';
+      rowsList(H.frequent || [], e => poss(e.poss) + ' poss.<small>' + f1(rate(e)) + ' per 100</small>') + '</section>';
     h += '<section class="block" aria-labelledby="swH"><h2 class="bh" id="swH">Biggest scoring drops against a defender</h2>' +
       rowsList(H.drops || [], e => '<span class="gap lo" style="background:rgba(31,95,191,.28)">' + sgn(e.gap) + '</span><small>' + poss(e.poss) + ' poss.</small>') +
       '<h2 class="bh" style="margin-top:1rem">Biggest scoring jumps against a defender</h2>' +
@@ -422,7 +421,7 @@
     const R = H.ranking || {}, keys = [H.ytdLabel].concat((H.seasons || []).filter(s => s !== H.ytdLabel)).concat(['all']).filter(k => R[k]);
     h += '<section class="block" aria-labelledby="rankH"><h2 class="bh" id="rankH">Most frequent matchups</h2><div class="toggle" role="group" aria-label="Season">' +
       keys.map((k, i) => '<button type="button" data-rank="' + esc(k) + '" aria-pressed="' + (i === 0 ? 'true' : 'false') + '">' + (k === 'all' ? 'All seasons' : esc(k)) + '</button>').join('') + '</div>' +
-      keys.map((k, i) => '<div data-rank-list="' + esc(k) + '"' + (i ? ' hidden' : '') + '>' + rowsList(R[k], e => poss(e.poss) + '<small>poss. · ' + int(e.games) + ' G</small>') + '</div>').join('') +
+      keys.map((k, i) => '<div data-rank-list="' + esc(k) + '"' + (i ? ' hidden' : '') + '>' + rowsList(R[k], e => poss(e.poss) + ' poss.<small>' + int(e.games) + ' games</small>') + '</div>').join('') +
       '<p class="note">One direction per row: the scorer, then the defender. Earlier seasons rank the pairs that have their own matchup page; this season and all seasons rank every pair.</p></section>';
     return h;
   }

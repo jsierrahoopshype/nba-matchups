@@ -47,10 +47,12 @@ env.index = new Set(index.map(p => p.slug));
 export const ASSET_V = crypto.createHash('sha256').update(read('assets/mu.js')).update(read('assets/mu.css')).digest('hex').slice(0, 10);
 
 function put(html, id, inner, attrs) {
-  const re = new RegExp('<(div|span) id="' + id + '"[^>]*>[\\s\\S]*?</(div|span)><!--/' + id + '-->');
+  const re = new RegExp('<(div|span) id="' + id + '"([^>]*)>[\\s\\S]*?</(div|span)><!--/' + id + '-->');
   const m = re.exec(html);
   if (!m) throw new Error('no #' + id + ' block');
-  const a = Object.entries(Object.assign({ 'data-prerendered': '1' }, attrs || {})).map(([k, v]) => ' ' + k + '="' + MU.fmt.esc(v) + '"').join('');
+  // keep the container's own attributes (class, aria-*), replace only the bake markers
+  const own = (m[2] || '').replace(/\s+data-(prerendered|off)="[^"]*"/g, '');
+  const a = own + Object.entries(Object.assign({ 'data-prerendered': '1' }, attrs || {})).map(([k, v]) => ' ' + k + '="' + MU.fmt.esc(v) + '"').join('');
   return html.replace(re, () => '<' + m[1] + ' id="' + id + '"' + a + '>' + inner + '</' + m[1] + '><!--/' + id + '-->');
 }
 

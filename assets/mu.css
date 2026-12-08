@@ -188,7 +188,6 @@ table{width:100%;border-collapse:separate;border-spacing:0}
 .mcard:hover{border-color:var(--text);text-decoration:none}
 .mc-heads{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:.9rem;line-height:1.25}
 .mc-heads .ph+.ph{margin-left:-.6rem;box-shadow:0 0 0 2px var(--surface)}
-.mc-k{font-family:var(--mono);font-size:.62rem;font-weight:600;color:var(--text-secondary)}
 .mc-t{font-size:.84rem;line-height:1.45}
 .mc-t b{font-family:var(--mono)}
 .rows{list-style:none;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}

@@ -29,11 +29,11 @@
   background:linear-gradient(90deg,hsl(0,70%,82%),hsl(60,70%,82%),hsl(120,70%,82%))}
 
 </style>
-<link rel="stylesheet" href="assets/mu.css?v=9ea5553e20">
+<link rel="stylesheet" href="assets/mu.css?v=1100a58686">
 <script>
 const ROOT = location.pathname.replace(/\/(m|p)\/[^/]*$/, "/");
 if (!document.querySelector("base") && ROOT + "assets/mu.css" !== new URL("assets/mu.css", location.href).pathname) {
-  const l = document.createElement("link"); l.rel = "stylesheet"; l.href = ROOT + "assets/mu.css?v=9ea5553e20"; document.head.appendChild(l);
+  const l = document.createElement("link"); l.rel = "stylesheet"; l.href = ROOT + "assets/mu.css?v=1100a58686"; document.head.appendChild(l);
 }
 </script>
 </head>
@@ -96,7 +96,7 @@ function setTitle(state) { document.title = `${state.data.playerA.name} vs ${sta
 <script>
 (function () {
   var s = document.createElement("script");
-  s.src = ROOT + "assets/mu.js?v=9ea5553e20";
+  s.src = ROOT + "assets/mu.js?v=1100a58686";
   s.onload = function () { MU.boot({ kind: "m", root: ROOT, slug: location.pathname.replace(/^.*\//, "").replace(/\.html$/, ""), defaultOff: document.getElementById("content").getAttribute("data-off") || "" }); };
   document.body.appendChild(s);
 })();
