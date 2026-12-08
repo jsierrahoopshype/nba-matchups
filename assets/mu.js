@@ -340,13 +340,13 @@
   function oppList(p, st) {
     const { rows, total, s } = playerRows(p, st);
     const def = st.view === 'def';
-    const head = (k, l) => st.browse === 'all' ? '<button type="button" data-sort="' + k + '"' + (st.sort === k ? ' class="on" aria-sort="' + (st.desc ? 'descending' : 'ascending') + '"' : '') + '>' + l + '</button>' : l;
+    const head = (k, l) => st.browse === 'all' ? '<button type="button" data-sort="' + k + '" aria-pressed="' + (st.sort === k) + '"' + (st.sort === k ? ' class="on"' : '') + '>' + l + (st.sort === k ? '<span class="vh">, sorted ' + (st.desc ? 'high to low' : 'low to high') + '</span>' : '') + '</button>' : l;
     let h = playerTiles(p, st, rows);
     if (!rows.length) {
       return h + '<div class="tbl"><p class="empty">' + (total ? 'No opponent matches this filter.' : 'No opponent with tracked possessions ' + esc(spanLabel(s)) + '.') +
         (st.browse === 'drop' || st.browse === 'jump' ? ' Drops and jumps need ' + MIN + '+ matchup possessions.' : '') + '</p></div>';
     }
-    h += '<div class="tbl ol" role="list"><div class="ol-head" aria-hidden="false"><span>' + head('name', def ? 'Scorer' : 'Defender') + '</span><span>' + head('r', 'Per 100') +
+    h += '<div class="tbl ol" role="list"><div class="ol-head"><span>' + head('name', def ? 'Scorer' : 'Defender') + '</span><span>' + head('r', 'Per 100') +
       '</span><span>' + head('g', 'vs usual') + '</span><span>' + head('poss', 'Poss') + '</span>' +
       '<span class="extra">G</span><span class="extra">PTS</span><span class="extra">FGM/A</span><span class="extra">FG%</span><span class="extra">FTM/A</span><span class="extra">AST</span><span class="extra">TOV</span><span class="extra">3PM/A</span><span class="extra">3P%</span></div>';
     for (const e of rows) {

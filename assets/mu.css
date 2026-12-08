@@ -27,7 +27,7 @@ button{font:inherit;color:inherit}
 .measure a{color:var(--text);text-decoration:underline;text-decoration-color:var(--border);text-underline-offset:2px}
 .updated{font-family:var(--mono);font-size:.66rem;color:var(--text-secondary);margin-top:.3rem}
 .views{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.55rem}
-.views a,.views span{display:inline-flex;align-items:center;min-height:44px;font-family:var(--mono);font-size:.7rem;font-weight:600;
+.views a,.views span{display:inline-flex;align-items:center;min-height:46px;box-sizing:border-box;font-family:var(--mono);font-size:.7rem;font-weight:600;
   padding:0 .8rem;border:1px solid var(--border);border-radius:8px;background:var(--surface)}
 .views span{background:var(--text);color:#fff;border-color:var(--text)}
 .views a:hover{border-color:var(--text);text-decoration:none}
@@ -156,7 +156,9 @@ table{width:100%;border-collapse:separate;border-spacing:0}
   text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary)}
 .ol-head span,.ol summary>span{text-align:right}
 .ol-head span:first-child,.ol summary>span:first-child{text-align:left}
-.ol-head button{all:unset;cursor:pointer;min-height:24px}
+.ol-head button{all:unset;cursor:pointer;min-height:44px;min-width:44px;width:100%;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:flex-end}
+.ol-head span:first-child button{justify-content:flex-start}
+.ol-head button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
 .ol-head button:focus-visible{outline:2px solid var(--text)}
 .ol-head .on{color:var(--text)}
 .ol details{border-bottom:1px solid var(--border)}
@@ -241,3 +243,8 @@ table{width:100%;border-collapse:separate;border-spacing:0}
 .heat-legend .bar{background:linear-gradient(90deg,rgba(31,95,191,.45),#f0f0f2,rgba(180,83,9,.45))}
 .related-matchups a{color:var(--text)}
 .related-matchups a:hover{border-color:var(--text)!important;color:var(--text)!important}
+
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* tap targets: names that stand alone as links get a 44px box */
+.bd-name a,.t h3 a{display:inline-flex;align-items:center;min-height:44px}
