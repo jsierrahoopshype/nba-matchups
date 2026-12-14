@@ -1,13 +1,13 @@
 {
   "schedule": "daily",
-  "ran_at": "2026-12-13T10:06:07Z",
-  "ok": false,
-  "reason": "The live check did not match the committed data. Nothing was written. Send the log to Claude.",
-  "published": false,
-  "latest_game_date": "2026-12-08",
-  "games_ytd": 342,
-  "games_added": 0,
-  "yesterday_et": "2026-12-12",
+  "ran_at": "2026-12-14T09:47:42Z",
+  "ok": true,
+  "reason": "",
+  "published": true,
+  "latest_game_date": "2026-12-13",
+  "games_ytd": 369,
+  "games_added": 27,
+  "yesterday_et": "2026-12-13",
   "yesterday_scheduled_rs_games": null,
-  "next_run_utc": "2026-12-14T09:41Z"
+  "next_run_utc": "2026-12-15T09:41Z"
 }
