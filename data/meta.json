@@ -1,8 +1,8 @@
 {
-  "generated_at": 1797241558,
+  "generated_at": 1797327949,
   "archive_rows_seen": 1253508,
-  "qualifying_players": 1271,
-  "pages_written": 1271,
+  "qualifying_players": 1272,
+  "pages_written": 1272,
   "top_pairs_kept": 2013,
   "h2h_pairs_written": 1319,
   "qualify_min_poss": 100,
@@ -19,6 +19,6 @@
     "2018-19",
     "2017-18"
   ],
-  "latest_game_date": "2026-12-13",
-  "games_ytd": 369
+  "latest_game_date": "2026-12-14",
+  "games_ytd": 380
 }
