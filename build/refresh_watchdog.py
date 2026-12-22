@@ -33,7 +33,11 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 STATUS = REPO / "build" / "refresh-status.json"
-TITLE = "Matchup refresh: "
+# Titles are for the owner (his mail filter catches "DOWN"). Labels are how an open
+# issue is found again: one for the alert (or for simulated tests), one per kind.
+TITLE = "DOWN: Matchups data: "
+LABEL, SIM_LABEL = "hm-down", "simulated-alert"
+KIND_LABEL = "refresh-"
 SIM = "Matchup refresh (simulated test): "
 # The PC switches to daily on its first refresh with this code (Monday Dec 7,
 # 2026). From the day after, a missing status file is itself a problem.
@@ -70,6 +74,10 @@ def problems(status, today: str) -> list:
     return out
 
 
+def labels(issue) -> set:
+    return {x["name"] for x in issue.get("labels") or []}
+
+
 class GitHub:
     def __init__(self, repo: str, token: str, dry: bool):
         self.repo, self.token, self.dry = repo, token, dry
@@ -90,7 +98,7 @@ class GitHub:
         if self.dry and not self.token:
             return []
         return [i for i in self.call("GET", "/issues?state=open&per_page=100")
-                if "pull_request" not in i and i["title"].startswith((TITLE, SIM))]
+                if "pull_request" not in i and labels(i) & {LABEL, SIM_LABEL}]
 
 
 FOOTER = ("\n\nOpened by the daily watchdog (.github/workflows/refresh-watchdog.yml), which reads "
@@ -99,22 +107,22 @@ FOOTER = ("\n\nOpened by the daily watchdog (.github/workflows/refresh-watchdog.
 
 
 def act(gh: GitHub, found: list, simulated: bool, today: str) -> None:
-    prefix = SIM if simulated else TITLE
+    prefix, label = (SIM, SIM_LABEL) if simulated else (TITLE, LABEL)
     issues = gh.open_issues()
     for kind, details in found:
         title = prefix + KINDS[kind]
-        same = [i for i in issues if i["title"] == title]
+        same = [i for i in issues if {label, KIND_LABEL + kind} <= labels(i)]
         if same:
             print("  %s: already open as #%d, adding a comment" % (kind, same[0]["number"]))
             gh.call("POST", "/issues/%d/comments" % same[0]["number"], {"body": "%s: %s" % (today, details)})
         else:
             body = details + (("\n\nThis is a simulated failure to test the alert; nothing is wrong."
                                if simulated else "") + FOOTER)
-            made = gh.call("POST", "/issues", {"title": title, "body": body})
+            made = gh.call("POST", "/issues", {"title": title, "body": body, "labels": [label, KIND_LABEL + kind]})
             print("  %s: opened #%s" % (kind, made.get("number")))
     if not found and not simulated:
         for i in issues:
-            if i["title"].startswith(TITLE):
+            if LABEL in labels(i):
                 print("  healthy: closing #%d" % i["number"])
                 gh.call("POST", "/issues/%d/comments" % i["number"], {"body": "%s: today's refresh is healthy. Closing." % today})
                 gh.call("PATCH", "/issues/%d" % i["number"], {"state": "closed"})
