@@ -95,10 +95,13 @@ class FakeGH(w.GitHub):
 g = FakeGH([])
 w.act(g, [("failed", "x")], False, "2026-12-08")
 check("opens an issue", g.calls[-1][0] == "POST" and g.calls[-1][1] == "/issues" and g.calls[-1][2]["title"] == w.TITLE + w.KINDS["failed"])
-g = FakeGH([{"number": 5, "title": w.TITLE + w.KINDS["failed"]}])
+g = FakeGH([{"number": 5, "title": "an older title", "labels": [{"name": w.LABEL}, {"name": "refresh-failed"}]}])
 w.act(g, [("failed", "x")], False, "2026-12-09")
 check("repeat comments instead", g.calls[-1][1] == "/issues/5/comments")
-g = FakeGH([{"number": 5, "title": w.TITLE + w.KINDS["failed"]}, {"number": 6, "title": w.SIM + w.KINDS["failed"]}])
+g.calls = []
+w.act(g, [("missing", "x")], False, "2026-12-09")
+check("another kind gets its own issue", g.calls[-1][1] == "/issues" and g.calls[-1][2]["labels"] == [w.LABEL, "refresh-missing"])
+g = FakeGH([{"number": 5, "title": "an older title", "labels": [{"name": w.LABEL}, {"name": "refresh-failed"}]}, {"number": 6, "title": "x", "labels": [{"name": w.SIM_LABEL}, {"name": "refresh-failed"}]}])
 w.act(g, [], False, "2026-12-10")
 check("healthy closes real issues only", ("PATCH", "/issues/5", {"state": "closed"}) in g.calls
       and not any(c[1] == "/issues/6" for c in g.calls))
