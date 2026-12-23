@@ -10,7 +10,12 @@ on the PC) and opens a GitHub issue in this repo, which emails the owner, when:
   no-games  NBA.com's schedule had regular-season games yesterday (US Eastern)
             but the newest game in the data is older than yesterday
 
-One open issue per kind: a repeat adds a comment instead of a new issue. When
+The issue @-mentions the owner: nobody watches this repo, so without that GitHub
+emails no one. The run that opens an issue also fails (exit 1), which sends a
+second email under the workflow's "DOWN: " name.
+
+One open issue per kind: a repeat adds a comment instead of a new issue, and its
+run stays green. When
 a later run is healthy, the open issues are closed with a comment. Before the
 PC has switched to daily runs (no status file yet), nothing is reported until
 NO_STATUS_ALERT_FROM.
@@ -38,7 +43,7 @@ STATUS = REPO / "build" / "refresh-status.json"
 TITLE = "DOWN: Matchups data: "
 LABEL, SIM_LABEL = "hm-down", "simulated-alert"
 KIND_LABEL = "refresh-"
-SIM = "Matchup refresh (simulated test): "
+SIM = "[TEST] DOWN: Matchups data: "
 # The PC switches to daily on its first refresh with this code (Monday Dec 7,
 # 2026). From the day after, a missing status file is itself a problem.
 NO_STATUS_ALERT_FROM = "2026-12-08"
@@ -106,7 +111,9 @@ FOOTER = ("\n\nOpened by the daily watchdog (.github/workflows/refresh-watchdog.
           "%LOCALAPPDATA%\\HoopsMatic\\weekly-refresh.log. It closes by itself after a healthy run.")
 
 
-def act(gh: GitHub, found: list, simulated: bool, today: str) -> None:
+def act(gh: GitHub, found: list, simulated: bool, today: str) -> int:
+    """Returns how many issues it opened."""
+    opened = 0
     prefix, label = (SIM, SIM_LABEL) if simulated else (TITLE, LABEL)
     issues = gh.open_issues()
     for kind, details in found:
@@ -116,16 +123,18 @@ def act(gh: GitHub, found: list, simulated: bool, today: str) -> None:
             print("  %s: already open as #%d, adding a comment" % (kind, same[0]["number"]))
             gh.call("POST", "/issues/%d/comments" % same[0]["number"], {"body": "%s: %s" % (today, details)})
         else:
-            body = details + (("\n\nThis is a simulated failure to test the alert; nothing is wrong."
+            body = "@%s " % gh.repo.split("/")[0] + details + (("\n\nThis is a simulated failure to test the alert; nothing is wrong."
                                if simulated else "") + FOOTER)
             made = gh.call("POST", "/issues", {"title": title, "body": body, "labels": [label, KIND_LABEL + kind]})
             print("  %s: opened #%s" % (kind, made.get("number")))
+            opened += 1
     if not found and not simulated:
         for i in issues:
             if LABEL in labels(i):
                 print("  healthy: closing #%d" % i["number"])
                 gh.call("POST", "/issues/%d/comments" % i["number"], {"body": "%s: today's refresh is healthy. Closing." % today})
                 gh.call("PATCH", "/issues/%d" % i["number"], {"state": "closed"})
+    return opened
 
 
 def main() -> int:
@@ -149,7 +158,11 @@ def main() -> int:
     if not args.dry_run and not gh.token:
         print("GITHUB_TOKEN is not set", file=sys.stderr)
         return 1
-    act(gh, found, bool(args.simulate), today)
+    opened = act(gh, found, bool(args.simulate), today)
+    if opened and not args.dry_run:
+        print("::error::New problem: %s. This run fails once so GitHub emails the owner; "
+              "the issue has the details." % ", ".join(k for k, _ in found))
+        return 1
     return 0
 
 
