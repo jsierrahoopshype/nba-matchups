@@ -6,7 +6,9 @@
 # day with games; it closes them after a healthy run. See
 # build/refresh_watchdog.py. Built-in token only, no secrets.
 
-name: Refresh watchdog
+# The name is the subject of the email GitHub sends when a run fails, and the owner's
+# mail filter catches "DOWN". A run fails only when it opens a new issue.
+name: "DOWN: Matchups data"
 
 on:
   schedule:

@@ -93,10 +93,11 @@ class FakeGH(w.GitHub):
 
 
 g = FakeGH([])
-w.act(g, [("failed", "x")], False, "2026-12-08")
+check("opening counts as new", w.act(g, [("failed", "x")], False, "2026-12-08") == 1)
+check("the issue mentions the owner", g.calls[-1][2]["body"].startswith("@o "))
 check("opens an issue", g.calls[-1][0] == "POST" and g.calls[-1][1] == "/issues" and g.calls[-1][2]["title"] == w.TITLE + w.KINDS["failed"])
 g = FakeGH([{"number": 5, "title": "an older title", "labels": [{"name": w.LABEL}, {"name": "refresh-failed"}]}])
-w.act(g, [("failed", "x")], False, "2026-12-09")
+check("a repeat is not new", w.act(g, [("failed", "x")], False, "2026-12-09") == 0)
 check("repeat comments instead", g.calls[-1][1] == "/issues/5/comments")
 g.calls = []
 w.act(g, [("missing", "x")], False, "2026-12-09")
