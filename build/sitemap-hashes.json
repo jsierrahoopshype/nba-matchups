@@ -2,8 +2,8 @@
  "_about": "Content hash and <lastmod> per sitemap URL. Written by build/update_sitemap_lastmod.py; commit it with sitemap.xml.",
  "urls": {
   "https://hoopsmatic.com/matchups/": {
-   "hash": "a16a69e26c890731f9c03d225e233fa3eb9767784009c7ca97e1546ce219be04",
-   "lastmod": "2026-12-25"
+   "hash": "4c9f2171db3b57f0ab7ea4e8af55ac3453cd67243002a91a55b29d6f570a2a0d",
+   "lastmod": "2026-12-26"
   },
   "https://hoopsmatic.com/matchups/m/aaron-gordon-vs-anthony-davis.html": {
    "hash": "11541e3ea3281cbbbc4cf3719ac336fb4b0f4c582d5068d48078dc1de246420d",
