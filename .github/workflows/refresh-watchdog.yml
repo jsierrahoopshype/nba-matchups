@@ -1,9 +1,7 @@
-# Daily check of the PC's matchup refresh. The refresh itself runs on the
-# owner's PC (stats.nba.com blocks GitHub's computers): a Windows scheduled
-# task runs build/daily-refresh.bat every day at 09:41 UTC and pushes
-# build/refresh-status.json. This reads that file and opens an issue (GitHub
-# emails it) when the run failed, did not happen, or added no games after a
-# day with games; it closes them after a healthy run. See
+# Daily check of the data on hoopsmatic.com/matchups/: opens an issue (GitHub emails it) when
+# a night's games did not get in, or a finished game is still missing after 4 days, and closes
+# it once that is fixed. The owner's PC being off is not a problem. Until the site is built
+# from Ball Don't Lie (data/sources.json) it checks the PC's refresh as before. See
 # build/refresh_watchdog.py. Built-in token only, no secrets.
 
 # The name is the subject of the email GitHub sends when a run fails, and the owner's
@@ -12,7 +10,7 @@ name: "DOWN: Matchups data"
 
 on:
   schedule:
-    - cron: "23 13 * * *"   # 13:23 UTC daily (14:23 Madrid in winter, 15:23 in summer)
+    - cron: "23 17 * * *"   # 17:23 UTC daily (18:23 Madrid in winter), after the second daily try
   workflow_dispatch:
     inputs:
       simulate:
@@ -20,7 +18,7 @@ on:
         required: false
         default: ""
         type: choice
-        options: ["", "failed", "missing", "no-games"]
+        options: ["", "late-day", "late", "game", "differs", "caught-up", "failed", "missing", "no-games"]
 
 permissions:
   contents: read
@@ -41,13 +39,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Check build/refresh-status.json
+      - name: Check the data
         env:
           GITHUB_TOKEN: ${{ github.token }}
           SIMULATE: ${{ inputs.simulate }}
         run: |
           set -euo pipefail
-          if [ -n "${SIMULATE:-}" ]; then
+          if [ "${SIMULATE:-}" = "late-day" ]; then
+            python build/refresh_watchdog.py --simulate-late-day
+          elif [ -n "${SIMULATE:-}" ]; then
             python build/refresh_watchdog.py --simulate "$SIMULATE"
           else
             python build/refresh_watchdog.py

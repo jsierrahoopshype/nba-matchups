@@ -6,6 +6,50 @@ repo, so every regeneration overwrites the pages and wipes all of it: the
 `ROOT` path fix, the colour legends, the footer removal, the hoopsmatic.com
 canonicals, and the pre-rendered tables and headers.
 
+## Where the numbers come from
+
+`data/totals/live.json` decides. While it says `false`, the site is built on the PC from
+NBA.com, as described in the rest of this file. Once it says `true`, it is built on GitHub every
+day, and the PC only stands by:
+
+| games | source |
+|---|---|
+| 2017-18 | NBA.com (Ball Don't Lie does not have it) |
+| other finished seasons | the source `data/sources.json` names for each; stored once in `data/totals/`, not downloaded again |
+| 2026-27 up to December 21, 2026 | a frozen NBA.com base, because NBA.com rewrote those numbers on December 21-22 and Ball Don't Lie still had the old ones; Ball Don't Lie from the day it agrees |
+| 2026-27 after that date | Ball Don't Lie |
+| a game Ball Don't Lie still lacks after 3 days | NBA.com, that game only |
+
+The chain, all automatic:
+
+1. **nba-stat-streaks**, `matchups-bdl.yml` (10:07 and 15:07 UTC, Mondays 11:37 for the whole
+   season): asks Ball Don't Lie and writes `exports/matchups/<season>/`: season totals per pair in
+   NBA.com ids, plus a manifest with every finished game, counted, waiting or left out (the Cup
+   final and the play-in never count). The key is a secret of that repo; this one has none.
+2. **here**, `daily-build.yml` (10:52 and 15:52 UTC, Mondays 12:22): `daily_build.sh` runs
+   `build_from_totals.py`, then the steps below, and commits only if something changed. It refuses
+   an export that is missing, broken, shorter or older and keeps the last good copy
+   (`data/totals/bdl/`); it never publishes fewer games or an older last game. It shares its
+   concurrency group with "Apply build/ fixes", so the two never run together, and if `main` moves
+   meanwhile it starts again instead of merging.
+3. **the PC** (09:41 UTC, `pc_backup.py`): publishes no numbers. It supplies single games asked for
+   in `data/totals/wanted.json`, all missing games when Ball Don't Lie has been down for days, and
+   a weekly comparison (`nba-compare.json`). If it is off, nothing changes on the site.
+4. **the watchdog** (17:23 UTC, `refresh_watchdog.py`): looks at the site's data, not at the PC.
+
+`data/sources.json` lists the source of every season and of every game of the season in progress,
+and the games still waiting. On Mondays `build_from_totals.py --catch-up` compares Ball Don't Lie
+with the frozen base; at 99% of pairs identical (possessions within 0.2) with no game missing, those
+games change over by themselves and the watchdog opens an issue that closes itself.
+
+The frozen base (`data/totals/base-2026-27.csv.gz`) is added up game by game, so the list of games
+in it (`base-2026-27.json`) is exact. The finished seasons in `data/totals/` hold every pair,
+including those under the 10-possession listing line, so career totals stay the sum of the seasons.
+
+To go back to the PC: set `live.json` to `false`. Its next daily run publishes from NBA.com again.
+
+HoopsMatic is not affiliated with the NBA, NBA.com or Ball Don't Lie, and none of them endorses it.
+
 ## The pipeline
 
 Three stages. Only the first needs the internet (stage 3's headshot list
@@ -36,7 +80,7 @@ the newest game included, games added, and how many regular-season games
 NBA.com's schedule had the day before). `weekly-refresh.bat` itself is never
 edited: cmd reads a running .bat by position, and the run pulls before it
 gets far. The GitHub-hosted watchdog (`.github/workflows/refresh-watchdog.yml`,
-13:23 UTC, built-in token) reads the status file and opens an issue (emailed)
+17:23 UTC, built-in token) reads the status file and opens an issue (emailed)
 when a run failed, did not happen, or added no games after a day with games,
 and closes it after a healthy run; "Run workflow" with `simulate` opens a
 marked test issue. The fetch records the newest regular-season game in

@@ -1,0 +1,64 @@
+# The site's daily update: reads the season totals per pair that nba-stat-streaks exports from
+# Ball Don't Lie (exports/matchups/), rebuilds data and pages, and commits if anything changed.
+# No secrets: that export is public and the push uses the built-in token.
+# See build/build_from_totals.py and "Where the numbers come from" in build/README.md.
+name: Daily matchups build
+
+on:
+  schedule:
+    - cron: "52 10 * * *"     # after the export (10:07 UTC)
+    - cron: "52 15 * * *"     # second try, after the second export (15:07 UTC)
+    - cron: "22 12 * * 1"     # Mondays, after the whole-season export: has Ball Don't Lie caught up?
+  push:
+    branches: [main]
+    paths: ["data/totals/nba-games/**", "data/totals/live.json"]
+  workflow_dispatch:
+    inputs:
+      catch_up:
+        description: "Also check whether Ball Don't Lie has caught up with NBA.com's December rewrite"
+        type: boolean
+        default: false
+
+# The same group as "Apply build/ fixes": the two never run at the same time.
+concurrency:
+  group: apply-build-fixes
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - uses: actions/checkout@v4
+        with:
+          repository: jsierrahoopshype/nba-stat-streaks
+          path: .export
+          sparse-checkout: exports/matchups
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build and publish
+        env:
+          CATCH_UP: ${{ (inputs.catch_up || github.event.schedule == '22 12 * * 1') && '--catch-up' || '' }}
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Out of the checkout, so nothing of it can be committed.
+          mv .export "$RUNNER_TEMP/streaks"
+          bash build/daily_build.sh "$RUNNER_TEMP/streaks/exports/matchups" $CATCH_UP

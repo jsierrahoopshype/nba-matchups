@@ -2716,6 +2716,14 @@ def main() -> int:
         Path(args.cache_dir).mkdir(parents=True, exist_ok=True)
         return pg.probe(args, http_json)
 
+    # The site is built from data/totals/ on GitHub: a full refresh here would put NBA.com's
+    # numbers back over it. Checks (--verify-slug) and dry runs are still fine.
+    live = REPO / "data" / "totals" / "live.json"
+    if (not args.verify_slug and not args.dry_run and live.exists()
+            and json.loads(live.read_text(encoding="utf-8")).get("live")):
+        print("The site is built from Ball Don't Lie now (data/totals/live.json); nothing written.", file=sys.stderr)
+        return 1
+
     seasons = list(args.seasons)
 
     # ---- fetch -----------------------------------------------------------
@@ -3004,6 +3012,10 @@ def main() -> int:
                  ", ".join(new_pages[:12]), " ..." if len(new_pages) > 12 else ""))
 
     print("%s %d data file(s)" % ("would write" if args.dry_run else "wrote", wrote))
+    # Once: full rows and the frozen base, for the switch to Ball Don't Lie.
+    if not args.dry_run and not args.transform_only:
+        import pc_export
+        pc_export.export_once(pairs, players, seasons, cache, args, http_json)
     print("Next: python build/generate_matchup_pages.py, then the four build/ scripts.")
     return 0
 
