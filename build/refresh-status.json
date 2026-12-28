@@ -1,13 +1,13 @@
 {
   "schedule": "daily",
-  "ran_at": "2026-12-27T09:46:50Z",
+  "ran_at": "2026-12-28T13:07:55Z",
   "ok": true,
   "reason": "",
   "published": true,
-  "latest_game_date": "2026-12-26",
-  "games_ytd": 465,
-  "games_added": 8,
-  "yesterday_et": "2026-12-26",
+  "latest_game_date": "2026-12-27",
+  "games_ytd": 477,
+  "games_added": 12,
+  "yesterday_et": "2026-12-27",
   "yesterday_scheduled_rs_games": null,
-  "next_run_utc": "2026-12-28T09:41Z"
+  "next_run_utc": "2026-12-29T09:41Z"
 }
