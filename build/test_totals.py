@@ -315,6 +315,20 @@ m["left_out"] = [{"id": "o", "nba_id": "0062700001", "date": "2027-10-22", "game
 rc, out = run(export=new, today="2027-10-23")
 check("the newest game may leave when it does not count, even with an id it lacked", rc == 0 and len(sources()["games"]) == 1, out)
 
+m["games"][0].update(phase="PO", part="po")
+as_after, as_po = (nd / "after.csv").read_text(), (nd / "po.csv").read_text()
+for n, x in (("after.csv", as_po), ("po.csv", as_after)):
+    (nd / n).write_text(x, encoding="utf-8", newline="\n")
+    m["files"][n] = {"sha256": hashlib.sha256(x.encode()).hexdigest()}
+(nd / "manifest.json").write_text(json.dumps(m))
+rc, out = run(export=new, today="2027-10-24")
+check("a game relabelled from regular season to playoffs does not freeze the build", rc == 0 and ytd("1", "2") == 32, out)
+s = sources()
+b.SOURCES.write_text(json.dumps(dict(s, games=s["games"] + [dict(g2, date="2027-10-19", bdl_id="q")])))
+rc, out = run(export=new, today="2027-10-24")
+check("fewer games in total than the list online: refused", rc == 1 and "from 2 to 1" in out, out)
+b.SOURCES.write_text(json.dumps(s))
+
 # ---- 8. files ---------------------------------------------------------------
 p = tmp / "x.csv.gz"
 cells = {("9", "10"): cell(12.3, 4), ("9", "2"): cell(7, 0)}
@@ -470,6 +484,9 @@ HERE_B = Path(b.__file__).resolve().parent
 bat = (HERE_B / "weekly-refresh.bat").read_text(encoding="ascii")
 retry = next(x for x in bat.splitlines() if "git pull --rebase" in x)
 check("the .bat asks between the rebase and the push", retry.index("--rebase") < retry.index("--may-publish") < retry.index("git push"))
+
+
+check("after a refusal it never says to push by hand", bat.index("Nothing to do by hand") < bat.index("push it by hand with"))
 
 
 def bat_push(c):

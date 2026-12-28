@@ -381,7 +381,7 @@ def run(export_dir, check_catch_up: bool, today: str) -> int:
         was_all = len(stay)
         if (max(g["date"] for g in listed), sum(g["phase"] == "RS" for g in listed)) == (was_date, was_rs):
             was_date = max((g["date"] for g in stay), default="")
-            was_rs = sum(g["phase"] == "RS" for g in stay)
+            was_rs = 0             # was_all covers it, and a game may turn out to be a playoff game
     if latest < was_date:
         say("The newest game would go back from %s to %s: nothing written." % (was_date, latest))
         return 1
