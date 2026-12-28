@@ -2716,6 +2716,18 @@ def main() -> int:
         Path(args.cache_dir).mkdir(parents=True, exist_ok=True)
         return pg.probe(args, http_json)
 
+    # Once the site is built from data/totals/ on GitHub, a full refresh here would put NBA.com's
+    # numbers back over it. Checks (--verify-slug) and dry runs are still fine.
+    def switched_over() -> bool:
+        import totals
+        if args.verify_slug or args.dry_run or args.transform_only or not totals.site_is_live():
+            return False
+        print("The site is built from Ball Don't Lie now (data/totals/live.json); nothing to publish.", file=sys.stderr)
+        return True
+
+    if switched_over():
+        return 1
+
     seasons = list(args.seasons)
 
     # ---- fetch -----------------------------------------------------------
@@ -3004,6 +3016,15 @@ def main() -> int:
                  ", ".join(new_pages[:12]), " ..." if len(new_pages) > 12 else ""))
 
     print("%s %d data file(s)" % ("would write" if args.dry_run else "wrote", wrote))
+    # Once: full rows and the frozen base, for the switch to Ball Don't Lie.
+    if not args.dry_run and not args.transform_only:
+        try:
+            import pc_export
+            pc_export.export_once(pairs, players, seasons, cache, args, http_json)
+        except Exception as exc:                      # noqa: BLE001 - never stops the refresh
+            print("export for the Ball Don't Lie switch: not run (%s)" % type(exc).__name__)
+        if switched_over():                           # changed while this ran: weekly-refresh.bat must not commit
+            return 1
     print("Next: python build/generate_matchup_pages.py, then the four build/ scripts.")
     return 0
 

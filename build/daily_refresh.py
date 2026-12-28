@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """The daily matchup refresh on the PC (build/daily-refresh.bat runs this).
 
+Since the switch to Ball Don't Lie (data/totals/live.json is true) it only stands by:
+it pulls and runs build/pc_backup.py, which publishes no numbers. Before it, or if live.json
+is set back to false:
+
     1. git pull, so build/weekly-refresh.bat is already up to date when it
        starts (cmd reads a .bat by position; pulling a new copy of the script
        while it runs would scramble it)
@@ -147,8 +151,17 @@ def push_status(status: dict) -> bool:
         return False
     if git("push", "-q").returncode == 0:
         return True
-    git("pull", "-q", "--rebase")
+    if site_is_live():
+        return False             # switched over while this ran: nothing from this PC goes on top
+    if git("pull", "-q", "--rebase").returncode:
+        git("rebase", "--abort")
+        return False
     return git("push", "-q").returncode == 0
+
+
+def site_is_live() -> bool:
+    import totals
+    return totals.site_is_live()
 
 
 def main() -> int:
@@ -157,6 +170,12 @@ def main() -> int:
     if pull.returncode:
         # weekly-refresh.bat checks the folder and pulls itself; it names the problem
         say("git pull before the refresh failed; weekly-refresh.bat reports why")
+    if site_is_live():
+        # The site is built on GitHub from Ball Don't Lie. The PC only stands by.
+        import pc_backup
+        rc = pc_backup.run(say, et_yesterday(), datetime.datetime.now(datetime.timezone.utc).date().isoformat())
+        say("daily refresh: backup run done (%d)" % rc)
+        return rc
     before = read_meta()
     rc = subprocess.call(["cmd", "/c", str(REPO / "build" / "weekly-refresh.bat")], cwd=REPO)
     try:
