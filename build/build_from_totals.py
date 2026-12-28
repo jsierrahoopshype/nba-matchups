@@ -365,22 +365,28 @@ def run(export_dir, check_catch_up: bool, today: str) -> int:
             say("Ball Don't Lie has caught up: the games up to %s now come from it." % cutoff)
     cur = compose(use, base, state["source"] if state else BDL, load_fills(season))
 
-    # 3. never backwards
+    # 3. never backwards, against what is published: sources.json lists its games, unless the PC
+    # published last (the first build, or after going back to the PC); then only meta.json knows
+    # the number and the date. Games now known not to count may leave.
     meta = t.load_json(REPO / "data" / "meta.json") or {}
+    if meta.get("ytd_label") != season:
+        meta = {}
     latest = max(g["date"] for g in cur["games"])
-    before = len(sources.get("games") or []) if sources.get("season") == season else 0
-    if meta.get("ytd_label") == season and latest < (meta.get("latest_game_date") or ""):
-        say("The newest game would go back from %s to %s: nothing written." % (meta["latest_game_date"], latest))
-        return 1
-    out_now = {g["nba_id"] or g["id"] for g in use["manifest"]["left_out"]}
-    before -= sum((g.get("nba_id") or g.get("bdl_id")) in out_now for g in (sources.get("games") or [])) if before else 0
     n_rs = sum(g["phase"] == "RS" for g in cur["games"])
-    if not before and meta.get("ytd_label") == season and n_rs < (meta.get("games_ytd") or 0):
-        # the first build after the PC's: no list of games yet, only their number
-        say("Games would go down from %d to %d: nothing written." % (meta["games_ytd"], n_rs))
+    was_date, was_rs, was_all = meta.get("latest_game_date") or "", meta.get("games_ytd") or 0, 0
+    listed = (sources.get("games") or []) if sources.get("season") == season else []
+    if listed:
+        out_now = {x for g in use["manifest"]["left_out"] for x in (g.get("nba_id"), g["id"]) if x}
+        stay = [g for g in listed if not {g.get("nba_id"), g.get("bdl_id")} & out_now]
+        was_all = len(stay)
+        if (max(g["date"] for g in listed), sum(g["phase"] == "RS" for g in listed)) == (was_date, was_rs):
+            was_date = max((g["date"] for g in stay), default="")
+            was_rs = sum(g["phase"] == "RS" for g in stay)
+    if latest < was_date:
+        say("The newest game would go back from %s to %s: nothing written." % (was_date, latest))
         return 1
-    if len(cur["games"]) < before:
-        say("Games would go down from %d to %d: nothing written." % (before, len(cur["games"])))
+    if n_rs < was_rs or len(cur["games"]) < was_all:
+        say("Games would go down from %d to %d: nothing written." % (max(was_rs, was_all), len(cur["games"])))
         return 1
 
     # 4. write

@@ -118,7 +118,7 @@ git commit -q -m "Weekly matchup data refresh %TODAY%" >> "%LOG%" 2>&1 || ( call
 call :say "[6/6] Pushing to GitHub"
 git push >> "%LOG%" 2>&1
 if errorlevel 1 (
-  git pull --rebase >> "%LOG%" 2>&1 && git push >> "%LOG%" 2>&1
+  git pull --rebase >> "%LOG%" 2>&1 && %PY% "build\totals.py" --may-publish >> "%LOG%" 2>&1 && git push >> "%LOG%" 2>&1
 )
 if errorlevel 1 (
   call :fail "git push failed. The refresh is committed on this PC; push it by hand with: git push"
