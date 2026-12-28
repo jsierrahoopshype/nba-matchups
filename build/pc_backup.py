@@ -97,17 +97,42 @@ def push(say) -> bool:
     return False
 
 
+GENERATED = ("data/", "m/", "p/", "sitemap.xml", "build/sitemap-hashes.json", "build/refresh-status.json")
+MINE = ("data/totals/nba-games/", "data/totals/nba-compare.json")
+
+
+def line_up(say, today: str) -> bool:
+    """This folder exactly at GitHub's main, whatever an earlier refresh left behind. Unpushed
+    commits go to a local branch and generated files to the stash, so nothing is lost; a file
+    that no refresh writes means someone is working here, and then nothing is touched."""
+    git("rebase", "--abort")
+    dirty = [x[3:].strip('"') for x in git("status", "--porcelain", "--untracked-files=no").stdout.splitlines()]
+    if git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != "main" or any(not p.startswith(GENERATED) for p in dirty):
+        return False
+    if git("fetch", "-q", "origin", "main").returncode:
+        return False
+    if dirty and git("stash", "push", "-q", "-m", "left by a refresh, %s" % today).returncode:
+        return False
+    if git("rev-list", "--count", "origin/main..HEAD").stdout.strip() != "0":
+        ahead = git("diff", "--name-only", "origin/main...HEAD").stdout.split("\n")
+        if all(not p or p.startswith(MINE) for p in ahead):
+            if git("rebase", "-q", "origin/main").returncode == 0:
+                return True                    # only fills an earlier run could not push
+            git("rebase", "--abort")
+        name = "unpushed-" + git("rev-parse", "--short", "HEAD").stdout.strip()
+        git("branch", "-f", name)
+        say("backup: commits of an earlier refresh were never pushed; kept in the local branch %s" % name)
+    return git("reset", "-q", "--hard", "origin/main").returncode == 0
+
+
 def run(say, yesterday: str, today: str) -> int:
+    if not line_up(say, today):
+        say("backup: this folder is not a clean main; nothing touched")
+        return 1
     sources = t.load_json(b.SOURCES)
     if not sources:
         say("backup: no data/sources.json yet, nothing to do")
         return 0
-    if git("status", "--porcelain", "--untracked-files=no").stdout.strip() or \
-            git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != "main":
-        say("backup: this folder is not a clean main; nothing touched")
-        return 1
-    git("pull", "-q", "--rebase")          # also carries a commit an earlier run could not push
-    sources = t.load_json(b.SOURCES)
     args, cache = net_args(), f.DEFAULT_CACHE
     season, rc = sources["season"], 0
     try:

@@ -151,16 +151,17 @@ def push_status(status: dict) -> bool:
         return False
     if git("push", "-q").returncode == 0:
         return True
-    git("pull", "-q", "--rebase")
+    if site_is_live():
+        return False             # switched over while this ran: nothing from this PC goes on top
+    if git("pull", "-q", "--rebase").returncode:
+        git("rebase", "--abort")
+        return False
     return git("push", "-q").returncode == 0
 
 
 def site_is_live() -> bool:
-    """data/totals/live.json: the site is built from data/totals/, not from this PC."""
-    try:
-        return bool(json.loads((REPO / "data" / "totals" / "live.json").read_text(encoding="utf-8")).get("live"))
-    except (OSError, ValueError):
-        return False
+    import totals
+    return totals.site_is_live()
 
 
 def main() -> int:

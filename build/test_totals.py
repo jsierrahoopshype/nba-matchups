@@ -172,6 +172,15 @@ check("position and country from the PC's list", (one["country"], one["iso"], on
 meta = json.loads((REPO / "data/meta.json").read_text())
 check("meta: date and games", (meta["latest_game_date"], meta["games_ytd"], meta["keep"]) == ("2026-12-28", 4, 1), meta)
 
+saved = b.SOURCES.read_bytes()
+b.SOURCES.unlink()
+(REPO / "data/meta.json").write_text(json.dumps(dict(meta, games_ytd=5)))
+now = tree()
+rc, out = run()
+check("first build: never fewer games than the PC published", rc == 1 and "from 5 to 4" in out and tree() == now, out)
+b.SOURCES.write_bytes(saved)
+(REPO / "data/meta.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False))
+
 # ---- 3. a second run changes nothing ----------------------------------------
 before = tree()
 rc, out = run()
@@ -284,6 +293,12 @@ before = tree()
 run(export=new, today="2027-10-22")
 check("new season: second run changes nothing", tree() == before)
 
+# a counted game turns out not to count (Cup final, play-in)
+old = {"manifest": {"season": "2027-28", "cutoff": None, "games": [{"id": "n"}, {"id": "o"}]}}
+new_m = {"season": "2027-28", "cutoff": None, "games": [{"id": "n"}], "left_out": [{"id": "o"}]}
+check("a counted game may move to left out", not refused(lambda: b.check_not_shorter({"manifest": new_m}, old)))
+check("but not vanish", refused(lambda: b.check_not_shorter({"manifest": dict(new_m, left_out=[])}, old)))
+
 # ---- 8. files ---------------------------------------------------------------
 p = tmp / "x.csv.gz"
 cells = {("9", "10"): cell(12.3, 4), ("9", "2"): cell(7, 0)}
@@ -358,6 +373,50 @@ src = {"games": [{"nba_id": g} for g in list(nba)[:4]]}
 check("5 games older than yesterday: Ball Don't Lie is down, all of them", len(pb.to_fetch(nba, src, {}, "2027-01-10")) == 6)
 check("today's games are not asked for", "0022600010" not in pb.to_fetch(nba, src, {}, "2027-01-09"))
 
+# ---- 10b. the PC's folder after the switch (real git, local folders) -------------------
+import subprocess  # noqa: E402
+
+
+def sh(cwd, *a):
+    r = subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@t", *a], cwd=cwd, capture_output=True, text=True)
+    return r.stdout.strip()
+
+
+hub, pc, gha = tmp / "hub.git", tmp / "pcrepo", tmp / "gha"
+sh(tmp, "init", "-q", "--bare", "-b", "main", str(hub))
+sh(tmp, "clone", "-q", str(hub), str(gha))
+sh(gha, "checkout", "-q", "-b", "main")
+(gha / "data/totals").mkdir(parents=True)
+(gha / "data/totals/live.json").write_text('{"live": false}')
+(gha / "data/x.json").write_text("1")
+(gha / "tool.py").write_text("1")
+sh(gha, "add", "-A"), sh(gha, "commit", "-qm", "a"), sh(gha, "push", "-q", "origin", "main")
+sh(tmp, "clone", "-q", str(hub), str(pc))
+for k, v in (("user.name", "t"), ("user.email", "t@t")):
+    sh(pc, "config", k, v)
+(pc / "data/x.json").write_text("from the PC")
+sh(pc, "commit", "-qam", "data the PC could not push")
+(gha / "data/totals/live.json").write_text('{"live": true}')
+(gha / "data/x.json").write_text("from Ball Don't Lie")
+sh(gha, "commit", "-qam", "live"), sh(gha, "push", "-q", "origin", "main")
+t.REPO, t.TOTALS = pc, pc / "data/totals"
+check("live is read from GitHub, not from a PC that could not pull", t.site_is_live() and '"live": false' in (pc / "data/totals/live.json").read_text())
+import daily_refresh as dr  # noqa: E402
+dr.REPO, dr.STATUS = pc, pc / "build/refresh-status.json"
+(pc / "build").mkdir()
+check("the old path does not push over it", dr.push_status({"ran_at": "2027-01-01"}) is False and sh(gha, "ls-remote", "origin", "main").split()[0] == sh(gha, "rev-parse", "HEAD"))
+said = []
+(pc / "data/x.json").write_text("half-written refresh")
+check("the PC's folder lines up with GitHub", pb.line_up(said.append, "x") and (pc / "data/x.json").read_text() == "from Ball Don't Lie" and sh(pc, "status", "--porcelain", "-uno") == "")
+check("its unpushed commits are kept", "unpushed-" in sh(pc, "branch") and "unpushed-" in "".join(said) and sh(pc, "stash", "list") != "")
+(pc / "data/totals/nba-games").mkdir()
+(pc / "data/totals/nba-games/1.json").write_text("1")
+sh(pc, "add", "data/totals/nba-games"), sh(pc, "commit", "-qm", "fill")
+check("an unpushed fill stays for the next push", pb.line_up(said.append, "x") and (pc / "data/totals/nba-games/1.json").exists())
+(pc / "tool.py").write_text("someone is editing")
+check("someone's own edit: nothing is touched", not pb.line_up(said.append, "x") and (pc / "tool.py").read_text() == "someone is editing")
+t.REPO, t.TOTALS = REPO, keep
+
 # ---- 11. the watchdog on the site's data ---------------------------------------------
 BOARD = {"2026-12-27": 2, "2026-12-28": 1, "2026-12-24": 0}
 
@@ -428,7 +487,7 @@ with contextlib.redirect_stdout(io.StringIO()):
     gh = GH([])
     check("late is DOWN and fails the run once", wd.act(gh, [("late", "d")], False, "x") == 1 and gh.calls[0][2]["title"].startswith("DOWN: Matchups data"))
 
-shutil.rmtree(tmp)
+shutil.rmtree(tmp, ignore_errors=True)
 if fails:
     print("FAIL %d of %d" % (len(fails), passes + len(fails)))
     for x in fails:

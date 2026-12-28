@@ -20,6 +20,7 @@ import csv
 import gzip
 import io
 import json
+import subprocess
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
@@ -97,6 +98,23 @@ def load_json(path: Path, default=None):
         return json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return default
+
+
+def site_is_live(fetch: bool = True) -> bool:
+    """data/totals/live.json as it is on GitHub: true = the site is built from data/totals/, not
+    on the PC. The local copy only counts when GitHub cannot be asked, because a PC that could
+    not pull still has the old one."""
+    def git(*a):
+        return subprocess.run(["git", *a], cwd=REPO, capture_output=True, text=True, encoding="utf-8")
+    try:
+        if fetch:
+            git("fetch", "-q", "origin", "main")
+        got = git("show", "origin/main:data/totals/live.json")
+        if got.returncode == 0:
+            return bool(json.loads(got.stdout).get("live"))
+    except (OSError, ValueError):
+        pass
+    return bool((load_json(TOTALS / "live.json") or {}).get("live"))
 
 
 def add(*parts) -> dict:

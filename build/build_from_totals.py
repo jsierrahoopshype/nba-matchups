@@ -95,7 +95,8 @@ def check_not_shorter(new: dict, old) -> None:
     if b["season"] < a["season"]:
         raise Refused("it is for %s, an earlier season" % b["season"])
     if b["season"] == a["season"]:
-        lost = {g["id"] for g in a["games"]} - {g["id"] for g in b["games"]}
+        # A game now known not to count (a play-in game, a Cup final) may leave.
+        lost = {g["id"] for g in a["games"]} - {g["id"] for g in b["games"] + b["left_out"]}
         if lost:
             raise Refused("%d game(s) of the last good export are gone" % len(lost))
         if b["cutoff"] != a["cutoff"]:
@@ -371,6 +372,13 @@ def run(export_dir, check_catch_up: bool, today: str) -> int:
     if meta.get("ytd_label") == season and latest < (meta.get("latest_game_date") or ""):
         say("The newest game would go back from %s to %s: nothing written." % (meta["latest_game_date"], latest))
         return 1
+    out_now = {g["nba_id"] or g["id"] for g in use["manifest"]["left_out"]}
+    before -= sum((g.get("nba_id") or g.get("bdl_id")) in out_now for g in (sources.get("games") or [])) if before else 0
+    n_rs = sum(g["phase"] == "RS" for g in cur["games"])
+    if not before and meta.get("ytd_label") == season and n_rs < (meta.get("games_ytd") or 0):
+        # the first build after the PC's: no list of games yet, only their number
+        say("Games would go down from %d to %d: nothing written." % (meta["games_ytd"], n_rs))
+        return 1
     if len(cur["games"]) < before:
         say("Games would go down from %d to %d: nothing written." % (before, len(cur["games"])))
         return 1
@@ -378,7 +386,6 @@ def run(export_dir, check_catch_up: bool, today: str) -> int:
     # 4. write
     pairs, seasons = build_pairs(cur, season)
     players = build_players(pairs, use["players"], cur["names"])
-    n_rs = sum(g["phase"] == "RS" for g in cur["games"])
     done = write_site(pairs, players, seasons, latest, n_rs)
     if new:
         stored.mkdir(parents=True, exist_ok=True)
