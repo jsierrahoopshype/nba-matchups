@@ -299,6 +299,36 @@ new_m = {"season": "2027-28", "cutoff": None, "games": [{"id": "n"}], "left_out"
 check("a counted game may move to left out", not refused(lambda: b.check_not_shorter({"manifest": new_m}, old)))
 check("but not vanish", refused(lambda: b.check_not_shorter({"manifest": dict(new_m, left_out=[])}, old)))
 
+# ---- 7b. what is published never shrinks, whoever published it last ---------------------
+g2 = {"nba_id": None, "bdl_id": "o", "date": "2027-10-22", "game": "x", "phase": "RS", "source": b.BDL}
+src, mt = sources(), json.loads((REPO / "data/meta.json").read_text())
+now = tree()
+(REPO / "data/meta.json").write_text(json.dumps(dict(mt, games_ytd=9)))
+rc, out = run(export=new, today="2027-10-22")
+check("after going back to the PC, its number counts, not the old list", rc == 1 and "from 9 to 1" in out, out)
+b.SOURCES.write_text(json.dumps(dict(src, games=src["games"] + [g2])))
+(REPO / "data/meta.json").write_text(json.dumps(dict(mt, games_ytd=2, latest_game_date="2027-10-22")))
+rc, out = run(export=new, today="2027-10-23")
+check("a game that vanishes blocks", rc == 1, out)
+m["left_out"] = [{"id": "o", "nba_id": "0062700001", "date": "2027-10-22", "game": "x", "phase": "RS", "why": "NBA Cup Championship"}]
+(nd / "manifest.json").write_text(json.dumps(m))
+rc, out = run(export=new, today="2027-10-23")
+check("the newest game may leave when it does not count, even with an id it lacked", rc == 0 and len(sources()["games"]) == 1, out)
+
+m["games"][0].update(phase="PO", part="po")
+as_after, as_po = (nd / "after.csv").read_text(), (nd / "po.csv").read_text()
+for n, x in (("after.csv", as_po), ("po.csv", as_after)):
+    (nd / n).write_text(x, encoding="utf-8", newline="\n")
+    m["files"][n] = {"sha256": hashlib.sha256(x.encode()).hexdigest()}
+(nd / "manifest.json").write_text(json.dumps(m))
+rc, out = run(export=new, today="2027-10-24")
+check("a game relabelled from regular season to playoffs does not freeze the build", rc == 0 and ytd("1", "2") == 32, out)
+s = sources()
+b.SOURCES.write_text(json.dumps(dict(s, games=s["games"] + [dict(g2, date="2027-10-19", bdl_id="q")])))
+rc, out = run(export=new, today="2027-10-24")
+check("fewer games in total than the list online: refused", rc == 1 and "from 2 to 1" in out, out)
+b.SOURCES.write_text(json.dumps(s))
+
 # ---- 8. files ---------------------------------------------------------------
 p = tmp / "x.csv.gz"
 cells = {("9", "10"): cell(12.3, 4), ("9", "2"): cell(7, 0)}
@@ -415,6 +445,109 @@ sh(pc, "add", "data/totals/nba-games"), sh(pc, "commit", "-qm", "fill")
 check("an unpushed fill stays for the next push", pb.line_up(said.append, "x") and (pc / "data/totals/nba-games/1.json").exists())
 (pc / "tool.py").write_text("someone is editing")
 check("someone's own edit: nothing is touched", not pb.line_up(said.append, "x") and (pc / "tool.py").read_text() == "someone is editing")
+t.REPO, t.TOTALS = REPO, keep
+
+# ---- 10c. the switch happens in the middle of a PC run --------------------------------
+
+
+def hub_main():
+    return sh(gha, "ls-remote", "origin", "main").split()[0]
+
+
+def fresh(name, live_first="false"):
+    """(GitHub, the PC, a PC refresh commit that would replay cleanly on top of the switch)."""
+    global gha
+    h, c, gha = tmp / (name + ".git"), tmp / (name + "-pc"), tmp / (name + "-gha")
+    sh(tmp, "init", "-q", "--bare", "-b", "main", str(h))
+    sh(tmp, "clone", "-q", str(h), str(gha))
+    sh(gha, "checkout", "-q", "-b", "main")
+    (gha / "data/totals").mkdir(parents=True)
+    (gha / "data/totals/live.json").write_text('{"live": %s}' % live_first)
+    (gha / "data/x.json").write_text("1")
+    (gha / "tool.py").write_text("1")
+    sh(gha, "add", "-A"), sh(gha, "commit", "-qm", "a"), sh(gha, "push", "-q", "origin", "main")
+    sh(tmp, "clone", "-q", str(h), str(c))
+    for k, v in (("user.name", "t"), ("user.email", "t@t")):
+        sh(c, "config", k, v)
+    (c / "build").mkdir()
+    dr.REPO, dr.STATUS = c, c / "build/refresh-status.json"
+    t.REPO, t.TOTALS = c, c / "data/totals"
+    return c
+
+
+def flip():
+    (gha / "data/totals/live.json").write_text('{"live": true}')
+    sh(gha, "commit", "-qam", "live"), sh(gha, "push", "-q", "origin", "main")
+
+
+HERE_B = Path(b.__file__).resolve().parent
+bat = (HERE_B / "weekly-refresh.bat").read_text(encoding="ascii")
+retry = next(x for x in bat.splitlines() if "git pull --rebase" in x)
+check("the .bat asks between the rebase and the push", retry.index("--rebase") < retry.index("--may-publish") < retry.index("git push"))
+
+
+check("after a refusal it never says to push by hand", bat.index("Nothing to do by hand") < bat.index("push it by hand with"))
+
+
+def bat_push(c):
+    """weekly-refresh.bat's step 6, its own line run by sh."""
+    first = subprocess.run(["git", "push", "-q"], cwd=c, capture_output=True).returncode
+    if first:
+        line = retry.strip().replace('>> "%LOG%" 2>&1', ">/dev/null 2>&1").replace("%PY%", sys.executable).replace("build\\", "build/")
+        (c / "build/totals.py").write_bytes((HERE_B / "totals.py").read_bytes())
+        return subprocess.run(["sh", "-c", line], cwd=c).returncode
+    return first
+
+
+pc = fresh("mid")
+(pc / "data/x.json").write_text("from the PC")
+sh(pc, "commit", "-qam", "refresh")
+flip()
+now = hub_main()
+check("flip before the .bat's push: nothing goes up", bat_push(pc) != 0 and hub_main() == now)
+check("nor with the status right after", dr.push_status({"ran_at": "2027-01-01"}) is False and hub_main() == now)
+check("the next day the folder lines up", pb.line_up([].append, "x") and (pc / "data/x.json").read_text() == "1" and hub_main() == now)
+pc = fresh("same")
+(pc / "data/x.json").write_text("from the PC")
+sh(pc, "commit", "-qam", "refresh")
+(gha / "tool.py").write_text("2")
+sh(gha, "commit", "-qam", "other work"), sh(gha, "push", "-q", "origin", "main")
+check("not switched: the .bat's retry still publishes", bat_push(pc) == 0 and hub_main() == sh(pc, "rev-parse", "HEAD"))
+now = hub_main()
+check("not switched: the status still goes up", dr.push_status({"ran_at": "2027-01-01"}) is True and hub_main() != now)
+
+pc = fresh("start")
+flip()
+argv, sys.argv = sys.argv, ["fetch_matchup_data.py"]
+f.http_json, web = (lambda *x, **k: (_ for _ in ()).throw(SystemExit("asked NBA.com"))), f.http_json
+with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as o:
+    try:
+        rc = f.main()
+    except BaseException as e:      # noqa: BLE001 - it must stop before asking for anything
+        rc = repr(e)
+sys.argv, f.http_json = argv, web
+check("a refresh started after the switch stops at once", rc == 1 and "nothing to publish" in o.getvalue(), rc)
+called = []
+dr.say, real = (lambda m: None), (pb.run, dr.subprocess.call)
+pb.run, dr.subprocess.call = (lambda *a: called.append("backup") or 0), (lambda *a, **k: called.append("bat") or 0)
+dr.main()
+pb.run, dr.subprocess.call = real
+check("the PC's daily run only stands by", called == ["backup"])
+
+(pc / "data/new.json").write_text("mine, not in git")
+(gha / "data/new.json").write_text("GitHub's")
+sh(gha, "add", "-A"), sh(gha, "commit", "-qm", "new"), sh(gha, "push", "-q", "origin", "main")
+check("a file in the way is kept in the stash", pb.line_up([].append, "x") and (pc / "data/new.json").read_text() == "GitHub's"
+      and sh(pc, "show", "stash@{0}^3:data/new.json") == "mine, not in git")
+sh(pc, "checkout", "-q", "-b", "work")
+(pc / "tool.py").write_text("work")
+sh(pc, "commit", "-qam", "w")
+(gha / "tool.py").write_text("3")
+sh(gha, "commit", "-qam", "3"), sh(gha, "push", "-q", "origin", "main"), sh(pc, "fetch", "-q")
+sh(pc, "rebase", "origin/main")
+(pc / "tool.py").write_text("resolved by hand")
+sh(pc, "add", "tool.py")
+check("someone's own rebase is left alone", not pb.line_up([].append, "x") and (pc / "tool.py").read_text() == "resolved by hand")
 t.REPO, t.TOTALS = REPO, keep
 
 # ---- 11. the watchdog on the site's data ---------------------------------------------

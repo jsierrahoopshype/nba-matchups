@@ -117,6 +117,17 @@ def site_is_live(fetch: bool = True) -> bool:
     return bool((load_json(TOTALS / "live.json") or {}).get("live"))
 
 
+def head_is_live() -> bool:
+    """live.json in the commit this folder is about to push. Checked right before a push: if the
+    site changes over after this, GitHub refuses the push, because main has moved."""
+    got = subprocess.run(["git", "show", "HEAD:data/totals/live.json"], cwd=REPO, capture_output=True, text=True,
+                         encoding="utf-8")
+    try:
+        return got.returncode == 0 and bool(json.loads(got.stdout).get("live"))
+    except ValueError:
+        return False
+
+
 def add(*parts) -> dict:
     """Sum {(off, def): cell} maps. Possessions are kept to one decimal, as the sources give them."""
     out = {}
@@ -144,3 +155,13 @@ def compare(a: dict, b: dict, tol: float = 0.2) -> dict:
             diff.append(pair)
     n = same + len(diff)
     return {"pairs": n, "identical": same, "pct": round(100.0 * same / n, 3) if n else 100.0, "diff": sorted(diff)}
+
+
+if __name__ == "__main__":
+    import sys
+    # weekly-refresh.bat: python build/totals.py --may-publish (exit 1 = the PC must not push)
+    if sys.argv[1:] != ["--may-publish"]:
+        raise SystemExit("usage: totals.py --may-publish")
+    if head_is_live():
+        print("The site is built from Ball Don't Lie now (data/totals/live.json); this refresh is not pushed.")
+        raise SystemExit(1)

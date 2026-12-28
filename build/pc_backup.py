@@ -105,13 +105,23 @@ def line_up(say, today: str) -> bool:
     """This folder exactly at GitHub's main, whatever an earlier refresh left behind. Unpushed
     commits go to a local branch and generated files to the stash, so nothing is lost; a file
     that no refresh writes means someone is working here, and then nothing is touched."""
-    git("rebase", "--abort")
+    for kind in ("rebase-merge", "rebase-apply"):       # a refresh's own, on main; never someone else's
+        head = t.REPO / git("rev-parse", "--git-path", kind + "/head-name").stdout.strip()
+        if head.is_file() and head.read_text(encoding="utf-8").strip() == "refs/heads/main":
+            git("rebase", "--abort")
     dirty = [x[3:].strip('"') for x in git("status", "--porcelain", "--untracked-files=no").stdout.splitlines()]
     if git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip() != "main" or any(not p.startswith(GENERATED) for p in dirty):
         return False
     if git("fetch", "-q", "origin", "main").returncode:
         return False
     if dirty and git("stash", "push", "-q", "-m", "left by a refresh, %s" % today).returncode:
+        return False
+    # Files here that git does not know and that GitHub's main brings: keep this copy in the stash.
+    incoming = set(git("-c", "core.quotepath=off", "ls-tree", "-r", "--name-only", "origin/main").stdout.splitlines())
+    clash = sorted(incoming & set(git("-c", "core.quotepath=off", "ls-files", "--others").stdout.splitlines()))
+    if any(not p.startswith(GENERATED) for p in clash):
+        return False
+    if clash and git("stash", "push", "-q", "-a", "-m", "in the way of GitHub's, %s" % today, "--", *clash).returncode:
         return False
     if git("rev-list", "--count", "origin/main..HEAD").stdout.strip() != "0":
         ahead = git("diff", "--name-only", "origin/main...HEAD").stdout.split("\n")

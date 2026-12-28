@@ -149,12 +149,17 @@ def push_status(status: dict) -> bool:
         return True
     if git("commit", "-q", "-m", "[skip ci] Matchup refresh status %s" % status["ran_at"][:10]).returncode:
         return False
+    # Nothing from this PC goes on top once the site has changed over, however late in the run
+    # that happened: an unpushed refresh commit would go along with this one.
+    import totals
+    if totals.head_is_live():
+        return False
     if git("push", "-q").returncode == 0:
         return True
-    if site_is_live():
-        return False             # switched over while this ran: nothing from this PC goes on top
     if git("pull", "-q", "--rebase").returncode:
         git("rebase", "--abort")
+        return False
+    if totals.head_is_live():
         return False
     return git("push", "-q").returncode == 0
 

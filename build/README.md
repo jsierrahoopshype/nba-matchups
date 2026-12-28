@@ -77,9 +77,9 @@ runs as soon as the PC is available). `daily-refresh.bat` only starts
 `build/daily_refresh.py`, which pulls, runs `weekly-refresh.bat` unchanged,
 then pushes `build/refresh-status.json` (when it ran, ok or the `[X]` reason,
 the newest game included, games added, and how many regular-season games
-NBA.com's schedule had the day before). `weekly-refresh.bat` itself is never
-edited: cmd reads a running .bat by position, and the run pulls before it
-gets far. The GitHub-hosted watchdog (`.github/workflows/refresh-watchdog.yml`,
+NBA.com's schedule had the day before). Edit `weekly-refresh.bat`
+only when no refresh is running: cmd reads a running .bat by position.
+(`daily_refresh.py` pulls before it starts the .bat, so a merged change is safe.) The GitHub-hosted watchdog (`.github/workflows/refresh-watchdog.yml`,
 17:23 UTC, built-in token) reads the status file and opens an issue (emailed)
 when a run failed, did not happen, or added no games after a day with games,
 and closes it after a healthy run; "Run workflow" with `simulate` opens a
