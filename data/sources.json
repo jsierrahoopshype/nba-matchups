@@ -1,0 +1,3461 @@
+{
+ "about": "Where the numbers on hoopsmatic.com/matchups/ come from. Written by build/build_from_totals.py.",
+ "season": "2026-27",
+ "through": "2026-12-28",
+ "finished_games": 481,
+ "games_by_source": {
+  "Ball Don't Lie": 46,
+  "NBA.com": 434,
+  "NBA.com (this game only)": 1
+ },
+ "base": {
+  "source": "NBA.com",
+  "cutoff": "2026-12-21"
+ },
+ "seasons": {
+  "2017-18": {
+   "source": "NBA.com"
+  },
+  "2018-19": {
+   "source": "NBA.com"
+  },
+  "2019-20": {
+   "source": "NBA.com"
+  },
+  "2020-21": {
+   "source": "NBA.com"
+  },
+  "2021-22": {
+   "source": "NBA.com"
+  },
+  "2022-23": {
+   "source": "NBA.com"
+  },
+  "2023-24": {
+   "source": "NBA.com"
+  },
+  "2024-25": {
+   "source": "NBA.com"
+  },
+  "2025-26": {
+   "source": "NBA.com"
+  }
+ },
+ "waiting": [],
+ "games": [
+  {
+   "nba_id": "0022600001",
+   "date": "2026-10-20",
+   "game": "BOS @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600002",
+   "date": "2026-10-20",
+   "game": "PHI @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600003",
+   "date": "2026-10-20",
+   "game": "OKC @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600004",
+   "date": "2026-10-21",
+   "game": "MIN @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600005",
+   "date": "2026-10-21",
+   "game": "GSW @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600085",
+   "date": "2026-10-21",
+   "game": "ATL @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600086",
+   "date": "2026-10-21",
+   "game": "MIL @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600087",
+   "date": "2026-10-21",
+   "game": "CHA @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600088",
+   "date": "2026-10-21",
+   "game": "CHI @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600089",
+   "date": "2026-10-21",
+   "game": "UTA @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600090",
+   "date": "2026-10-21",
+   "game": "IND @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600091",
+   "date": "2026-10-21",
+   "game": "DAL @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600092",
+   "date": "2026-10-21",
+   "game": "PHX @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600093",
+   "date": "2026-10-21",
+   "game": "SAC @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600006",
+   "date": "2026-10-22",
+   "game": "CLE @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600007",
+   "date": "2026-10-22",
+   "game": "DEN @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600008",
+   "date": "2026-10-23",
+   "game": "NYK @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600009",
+   "date": "2026-10-23",
+   "game": "HOU @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600094",
+   "date": "2026-10-23",
+   "game": "ATL @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600095",
+   "date": "2026-10-23",
+   "game": "DAL @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600096",
+   "date": "2026-10-23",
+   "game": "MIN @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600097",
+   "date": "2026-10-23",
+   "game": "TOR @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600098",
+   "date": "2026-10-23",
+   "game": "DET @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600099",
+   "date": "2026-10-23",
+   "game": "CHI @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600100",
+   "date": "2026-10-23",
+   "game": "NOP @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600101",
+   "date": "2026-10-23",
+   "game": "MEM @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600102",
+   "date": "2026-10-23",
+   "game": "LAC @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600103",
+   "date": "2026-10-23",
+   "game": "POR @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600104",
+   "date": "2026-10-24",
+   "game": "MIA @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600105",
+   "date": "2026-10-24",
+   "game": "BKN @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600106",
+   "date": "2026-10-24",
+   "game": "MIL @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600107",
+   "date": "2026-10-24",
+   "game": "HOU @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600108",
+   "date": "2026-10-24",
+   "game": "WAS @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600109",
+   "date": "2026-10-24",
+   "game": "SAS @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600110",
+   "date": "2026-10-24",
+   "game": "NOP @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600111",
+   "date": "2026-10-24",
+   "game": "GSW @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600112",
+   "date": "2026-10-25",
+   "game": "LAL @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600113",
+   "date": "2026-10-25",
+   "game": "IND @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600114",
+   "date": "2026-10-25",
+   "game": "ORL @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600115",
+   "date": "2026-10-25",
+   "game": "TOR @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600116",
+   "date": "2026-10-25",
+   "game": "LAC @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600117",
+   "date": "2026-10-25",
+   "game": "DET @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600118",
+   "date": "2026-10-25",
+   "game": "MEM @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600119",
+   "date": "2026-10-26",
+   "game": "WAS @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600120",
+   "date": "2026-10-26",
+   "game": "MIN @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600121",
+   "date": "2026-10-26",
+   "game": "CHI @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600122",
+   "date": "2026-10-26",
+   "game": "DAL @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600123",
+   "date": "2026-10-26",
+   "game": "IND @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600124",
+   "date": "2026-10-26",
+   "game": "PHX @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600125",
+   "date": "2026-10-26",
+   "game": "ATL @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600126",
+   "date": "2026-10-26",
+   "game": "MEM @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600127",
+   "date": "2026-10-26",
+   "game": "GSW @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600128",
+   "date": "2026-10-27",
+   "game": "BKN @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600129",
+   "date": "2026-10-27",
+   "game": "DET @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600130",
+   "date": "2026-10-27",
+   "game": "SAC @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600131",
+   "date": "2026-10-27",
+   "game": "POR @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600132",
+   "date": "2026-10-28",
+   "game": "MIA @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600133",
+   "date": "2026-10-28",
+   "game": "WAS @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600134",
+   "date": "2026-10-28",
+   "game": "CHA @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600135",
+   "date": "2026-10-28",
+   "game": "PHI @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600136",
+   "date": "2026-10-28",
+   "game": "ORL @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600137",
+   "date": "2026-10-28",
+   "game": "NYK @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600138",
+   "date": "2026-10-28",
+   "game": "HOU @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600139",
+   "date": "2026-10-28",
+   "game": "GSW @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600140",
+   "date": "2026-10-28",
+   "game": "DEN @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600141",
+   "date": "2026-10-28",
+   "game": "SAS @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600142",
+   "date": "2026-10-28",
+   "game": "OKC @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600143",
+   "date": "2026-10-28",
+   "game": "LAL @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600144",
+   "date": "2026-10-29",
+   "game": "CLE @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600145",
+   "date": "2026-10-29",
+   "game": "SAC @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600146",
+   "date": "2026-10-29",
+   "game": "MEM @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600015",
+   "date": "2026-10-30",
+   "game": "CHA @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600016",
+   "date": "2026-10-30",
+   "game": "CHI @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600017",
+   "date": "2026-10-30",
+   "game": "DET @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600018",
+   "date": "2026-10-30",
+   "game": "NYK @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600019",
+   "date": "2026-10-30",
+   "game": "ORL @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600020",
+   "date": "2026-10-30",
+   "game": "IND @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600021",
+   "date": "2026-10-30",
+   "game": "HOU @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600022",
+   "date": "2026-10-30",
+   "game": "LAC @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600023",
+   "date": "2026-10-30",
+   "game": "LAL @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600024",
+   "date": "2026-10-30",
+   "game": "DEN @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600147",
+   "date": "2026-10-31",
+   "game": "POR @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600148",
+   "date": "2026-10-31",
+   "game": "PHI @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600149",
+   "date": "2026-10-31",
+   "game": "ATL @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600150",
+   "date": "2026-10-31",
+   "game": "SAC @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600151",
+   "date": "2026-10-31",
+   "game": "CLE @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600152",
+   "date": "2026-10-31",
+   "game": "MIN @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600153",
+   "date": "2026-10-31",
+   "game": "OKC @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600154",
+   "date": "2026-11-01",
+   "game": "BOS @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600155",
+   "date": "2026-11-01",
+   "game": "BKN @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600156",
+   "date": "2026-11-01",
+   "game": "LAC @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600157",
+   "date": "2026-11-01",
+   "game": "TOR @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600158",
+   "date": "2026-11-02",
+   "game": "OKC @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600159",
+   "date": "2026-11-02",
+   "game": "DET @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600160",
+   "date": "2026-11-02",
+   "game": "ATL @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600161",
+   "date": "2026-11-02",
+   "game": "BKN @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600162",
+   "date": "2026-11-02",
+   "game": "WAS @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600163",
+   "date": "2026-11-02",
+   "game": "CHI @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600164",
+   "date": "2026-11-02",
+   "game": "SAC @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600165",
+   "date": "2026-11-02",
+   "game": "NOP @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600166",
+   "date": "2026-11-02",
+   "game": "MIL @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600167",
+   "date": "2026-11-02",
+   "game": "BOS @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600168",
+   "date": "2026-11-02",
+   "game": "UTA @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600169",
+   "date": "2026-11-02",
+   "game": "POR @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600170",
+   "date": "2026-11-02",
+   "game": "PHX @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600171",
+   "date": "2026-11-02",
+   "game": "TOR @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600172",
+   "date": "2026-11-02",
+   "game": "MIA @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600173",
+   "date": "2026-11-04",
+   "game": "PHI @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600174",
+   "date": "2026-11-04",
+   "game": "ATL @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600175",
+   "date": "2026-11-04",
+   "game": "MIL @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600176",
+   "date": "2026-11-04",
+   "game": "CHA @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600177",
+   "date": "2026-11-04",
+   "game": "CHI @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600178",
+   "date": "2026-11-04",
+   "game": "IND @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600179",
+   "date": "2026-11-04",
+   "game": "UTA @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600180",
+   "date": "2026-11-04",
+   "game": "CLE @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600181",
+   "date": "2026-11-04",
+   "game": "MIN @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600182",
+   "date": "2026-11-04",
+   "game": "TOR @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600183",
+   "date": "2026-11-04",
+   "game": "POR @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600184",
+   "date": "2026-11-04",
+   "game": "DAL @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600185",
+   "date": "2026-11-04",
+   "game": "LAL @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600186",
+   "date": "2026-11-04",
+   "game": "MIA @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600187",
+   "date": "2026-11-05",
+   "game": "ORL @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600188",
+   "date": "2026-11-05",
+   "game": "MIA @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600025",
+   "date": "2026-11-06",
+   "game": "WAS @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600026",
+   "date": "2026-11-06",
+   "game": "BOS @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600027",
+   "date": "2026-11-06",
+   "game": "PHI @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600028",
+   "date": "2026-11-06",
+   "game": "UTA @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600029",
+   "date": "2026-11-06",
+   "game": "OKC @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600030",
+   "date": "2026-11-06",
+   "game": "TOR @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600031",
+   "date": "2026-11-06",
+   "game": "MIN @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600032",
+   "date": "2026-11-06",
+   "game": "POR @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600033",
+   "date": "2026-11-06",
+   "game": "SAS @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600189",
+   "date": "2026-11-07",
+   "game": "DEN @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600190",
+   "date": "2026-11-07",
+   "game": "BKN @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600191",
+   "date": "2026-11-07",
+   "game": "NYK @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600192",
+   "date": "2026-11-07",
+   "game": "WAS @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600193",
+   "date": "2026-11-07",
+   "game": "ORL @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600194",
+   "date": "2026-11-07",
+   "game": "HOU @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600195",
+   "date": "2026-11-07",
+   "game": "SAS @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600196",
+   "date": "2026-11-08",
+   "game": "PHI @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600197",
+   "date": "2026-11-08",
+   "game": "LAL @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600198",
+   "date": "2026-11-08",
+   "game": "UTA @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600199",
+   "date": "2026-11-08",
+   "game": "BKN @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600200",
+   "date": "2026-11-08",
+   "game": "BOS @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600201",
+   "date": "2026-11-08",
+   "game": "NOP @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600202",
+   "date": "2026-11-08",
+   "game": "MIA @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600203",
+   "date": "2026-11-09",
+   "game": "LAL @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600204",
+   "date": "2026-11-09",
+   "game": "CLE @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600205",
+   "date": "2026-11-09",
+   "game": "WAS @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600206",
+   "date": "2026-11-09",
+   "game": "MEM @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600207",
+   "date": "2026-11-09",
+   "game": "IND @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600208",
+   "date": "2026-11-09",
+   "game": "DEN @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600209",
+   "date": "2026-11-09",
+   "game": "SAS @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600210",
+   "date": "2026-11-09",
+   "game": "NOP @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600211",
+   "date": "2026-11-10",
+   "game": "MIL @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600212",
+   "date": "2026-11-10",
+   "game": "BOS @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600213",
+   "date": "2026-11-10",
+   "game": "LAC @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600214",
+   "date": "2026-11-10",
+   "game": "MIA @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600215",
+   "date": "2026-11-10",
+   "game": "ORL @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600216",
+   "date": "2026-11-10",
+   "game": "OKC @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600217",
+   "date": "2026-11-11",
+   "game": "WAS @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600218",
+   "date": "2026-11-11",
+   "game": "CLE @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600219",
+   "date": "2026-11-11",
+   "game": "BOS @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600220",
+   "date": "2026-11-11",
+   "game": "SAS @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600221",
+   "date": "2026-11-11",
+   "game": "DEN @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600222",
+   "date": "2026-11-11",
+   "game": "LAL @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600223",
+   "date": "2026-11-11",
+   "game": "BKN @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600224",
+   "date": "2026-11-11",
+   "game": "ORL @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600225",
+   "date": "2026-11-11",
+   "game": "GSW @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600226",
+   "date": "2026-11-11",
+   "game": "OKC @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600227",
+   "date": "2026-11-12",
+   "game": "TOR @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600228",
+   "date": "2026-11-12",
+   "game": "DET @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600229",
+   "date": "2026-11-12",
+   "game": "DAL @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600230",
+   "date": "2026-11-12",
+   "game": "CHA @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600034",
+   "date": "2026-11-13",
+   "game": "NYK @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600035",
+   "date": "2026-11-13",
+   "game": "MIL @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600036",
+   "date": "2026-11-13",
+   "game": "CLE @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600037",
+   "date": "2026-11-13",
+   "game": "ATL @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600038",
+   "date": "2026-11-13",
+   "game": "MEM @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600039",
+   "date": "2026-11-13",
+   "game": "UTA @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600040",
+   "date": "2026-11-13",
+   "game": "GSW @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600041",
+   "date": "2026-11-13",
+   "game": "POR @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600042",
+   "date": "2026-11-13",
+   "game": "OKC @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600231",
+   "date": "2026-11-14",
+   "game": "DEN @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600232",
+   "date": "2026-11-14",
+   "game": "DAL @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600233",
+   "date": "2026-11-14",
+   "game": "DET @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600234",
+   "date": "2026-11-14",
+   "game": "BKN @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600235",
+   "date": "2026-11-14",
+   "game": "CHI @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600236",
+   "date": "2026-11-15",
+   "game": "IND @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600237",
+   "date": "2026-11-15",
+   "game": "LAL @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600238",
+   "date": "2026-11-15",
+   "game": "CHA @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600239",
+   "date": "2026-11-15",
+   "game": "SAS @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600240",
+   "date": "2026-11-15",
+   "game": "DAL @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600241",
+   "date": "2026-11-15",
+   "game": "NYK @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600242",
+   "date": "2026-11-15",
+   "game": "HOU @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600243",
+   "date": "2026-11-15",
+   "game": "ATL @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600244",
+   "date": "2026-11-15",
+   "game": "OKC @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600245",
+   "date": "2026-11-16",
+   "game": "ORL @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600246",
+   "date": "2026-11-16",
+   "game": "CHI @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600247",
+   "date": "2026-11-16",
+   "game": "MEM @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600248",
+   "date": "2026-11-16",
+   "game": "PHI @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600249",
+   "date": "2026-11-16",
+   "game": "HOU @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600250",
+   "date": "2026-11-16",
+   "game": "POR @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600251",
+   "date": "2026-11-16",
+   "game": "GSW @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600252",
+   "date": "2026-11-16",
+   "game": "PHX @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600253",
+   "date": "2026-11-17",
+   "game": "NYK @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600254",
+   "date": "2026-11-17",
+   "game": "POR @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600255",
+   "date": "2026-11-17",
+   "game": "DET @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600256",
+   "date": "2026-11-17",
+   "game": "CHA @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600257",
+   "date": "2026-11-17",
+   "game": "UTA @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600258",
+   "date": "2026-11-18",
+   "game": "MEM @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600259",
+   "date": "2026-11-18",
+   "game": "HOU @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600260",
+   "date": "2026-11-18",
+   "game": "MIL @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600261",
+   "date": "2026-11-18",
+   "game": "PHI @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600262",
+   "date": "2026-11-18",
+   "game": "CHI @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600263",
+   "date": "2026-11-18",
+   "game": "WAS @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600264",
+   "date": "2026-11-18",
+   "game": "DET @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600265",
+   "date": "2026-11-18",
+   "game": "ATL @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600266",
+   "date": "2026-11-18",
+   "game": "BOS @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600267",
+   "date": "2026-11-18",
+   "game": "GSW @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600268",
+   "date": "2026-11-18",
+   "game": "UTA @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600269",
+   "date": "2026-11-18",
+   "game": "PHX @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600270",
+   "date": "2026-11-19",
+   "game": "GSW @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600271",
+   "date": "2026-11-19",
+   "game": "POR @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600272",
+   "date": "2026-11-19",
+   "game": "NYK @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600273",
+   "date": "2026-11-19",
+   "game": "LAC @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600043",
+   "date": "2026-11-20",
+   "game": "CHA @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600044",
+   "date": "2026-11-20",
+   "game": "ORL @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600045",
+   "date": "2026-11-20",
+   "game": "IND @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600046",
+   "date": "2026-11-20",
+   "game": "TOR @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600047",
+   "date": "2026-11-20",
+   "game": "WAS @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600048",
+   "date": "2026-11-20",
+   "game": "NOP @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600049",
+   "date": "2026-11-20",
+   "game": "PHX @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600050",
+   "date": "2026-11-20",
+   "game": "HOU @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600051",
+   "date": "2026-11-20",
+   "game": "SAC @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600274",
+   "date": "2026-11-21",
+   "game": "MIL @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600275",
+   "date": "2026-11-21",
+   "game": "POR @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600276",
+   "date": "2026-11-21",
+   "game": "LAC @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600277",
+   "date": "2026-11-21",
+   "game": "MEM @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600278",
+   "date": "2026-11-21",
+   "game": "NOP @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600279",
+   "date": "2026-11-21",
+   "game": "BOS @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600280",
+   "date": "2026-11-22",
+   "game": "DET @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600281",
+   "date": "2026-11-22",
+   "game": "OKC @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600282",
+   "date": "2026-11-22",
+   "game": "ORL @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600283",
+   "date": "2026-11-22",
+   "game": "DEN @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600284",
+   "date": "2026-11-22",
+   "game": "DAL @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600285",
+   "date": "2026-11-22",
+   "game": "IND @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600286",
+   "date": "2026-11-22",
+   "game": "BOS @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600287",
+   "date": "2026-11-23",
+   "game": "MEM @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600288",
+   "date": "2026-11-23",
+   "game": "POR @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600289",
+   "date": "2026-11-23",
+   "game": "OKC @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600290",
+   "date": "2026-11-23",
+   "game": "MIL @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600291",
+   "date": "2026-11-23",
+   "game": "BKN @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600292",
+   "date": "2026-11-23",
+   "game": "CLE @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600293",
+   "date": "2026-11-23",
+   "game": "PHX @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600294",
+   "date": "2026-11-23",
+   "game": "LAC @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600295",
+   "date": "2026-11-23",
+   "game": "UTA @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600296",
+   "date": "2026-11-23",
+   "game": "SAS @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600052",
+   "date": "2026-11-24",
+   "game": "DET @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600053",
+   "date": "2026-11-24",
+   "game": "BOS @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600054",
+   "date": "2026-11-24",
+   "game": "DAL @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600055",
+   "date": "2026-11-25",
+   "game": "MIA @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600056",
+   "date": "2026-11-25",
+   "game": "CHI @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600057",
+   "date": "2026-11-25",
+   "game": "CLE @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600058",
+   "date": "2026-11-25",
+   "game": "MIN @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600059",
+   "date": "2026-11-25",
+   "game": "LAC @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600060",
+   "date": "2026-11-25",
+   "game": "BKN @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600061",
+   "date": "2026-11-25",
+   "game": "PHX @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600062",
+   "date": "2026-11-25",
+   "game": "SAC @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600063",
+   "date": "2026-11-25",
+   "game": "SAS @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600064",
+   "date": "2026-11-27",
+   "game": "MIA @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600065",
+   "date": "2026-11-27",
+   "game": "MIL @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600066",
+   "date": "2026-11-27",
+   "game": "PHI @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600067",
+   "date": "2026-11-27",
+   "game": "BKN @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600068",
+   "date": "2026-11-27",
+   "game": "ATL @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600069",
+   "date": "2026-11-27",
+   "game": "MEM @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600070",
+   "date": "2026-11-27",
+   "game": "DAL @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600071",
+   "date": "2026-11-27",
+   "game": "LAL @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600072",
+   "date": "2026-11-27",
+   "game": "DEN @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600073",
+   "date": "2026-11-27",
+   "game": "NOP @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600074",
+   "date": "2026-11-27",
+   "game": "GSW @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600297",
+   "date": "2026-11-28",
+   "game": "ORL @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600298",
+   "date": "2026-11-28",
+   "game": "BKN @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600299",
+   "date": "2026-11-28",
+   "game": "IND @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600300",
+   "date": "2026-11-28",
+   "game": "OKC @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600301",
+   "date": "2026-11-28",
+   "game": "PHI @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600302",
+   "date": "2026-11-29",
+   "game": "LAL @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600303",
+   "date": "2026-11-29",
+   "game": "BOS @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600304",
+   "date": "2026-11-29",
+   "game": "PHX @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600305",
+   "date": "2026-11-29",
+   "game": "MIA @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600306",
+   "date": "2026-11-29",
+   "game": "ORL @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600307",
+   "date": "2026-11-29",
+   "game": "ATL @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600308",
+   "date": "2026-11-29",
+   "game": "DEN @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600309",
+   "date": "2026-11-29",
+   "game": "NOP @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600310",
+   "date": "2026-11-29",
+   "game": "LAC @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600311",
+   "date": "2026-11-29",
+   "game": "MIN @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600312",
+   "date": "2026-11-30",
+   "game": "WAS @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600313",
+   "date": "2026-11-30",
+   "game": "DEN @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600314",
+   "date": "2026-11-30",
+   "game": "OKC @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600315",
+   "date": "2026-11-30",
+   "game": "LAL @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600316",
+   "date": "2026-11-30",
+   "game": "BOS @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600317",
+   "date": "2026-11-30",
+   "game": "SAS @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600318",
+   "date": "2026-11-30",
+   "game": "NOP @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600319",
+   "date": "2026-12-01",
+   "game": "IND @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600320",
+   "date": "2026-12-01",
+   "game": "MEM @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600321",
+   "date": "2026-12-01",
+   "game": "ATL @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600322",
+   "date": "2026-12-01",
+   "game": "NYK @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600323",
+   "date": "2026-12-01",
+   "game": "TOR @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600324",
+   "date": "2026-12-01",
+   "game": "LAC @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600325",
+   "date": "2026-12-01",
+   "game": "MIN @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600326",
+   "date": "2026-12-01",
+   "game": "UTA @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600327",
+   "date": "2026-12-02",
+   "game": "MEM @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600328",
+   "date": "2026-12-02",
+   "game": "DEN @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600329",
+   "date": "2026-12-02",
+   "game": "CHA @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600330",
+   "date": "2026-12-02",
+   "game": "ORL @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600331",
+   "date": "2026-12-02",
+   "game": "NYK @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600332",
+   "date": "2026-12-02",
+   "game": "LAL @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600333",
+   "date": "2026-12-02",
+   "game": "BKN @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600334",
+   "date": "2026-12-02",
+   "game": "SAC @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600335",
+   "date": "2026-12-02",
+   "game": "MIN @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600336",
+   "date": "2026-12-02",
+   "game": "IND @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600339",
+   "date": "2026-12-02",
+   "game": "TOR @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600337",
+   "date": "2026-12-03",
+   "game": "WAS @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600338",
+   "date": "2026-12-03",
+   "game": "CLE @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600340",
+   "date": "2026-12-03",
+   "game": "UTA @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601202",
+   "date": "2026-12-04",
+   "game": "PHI @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601203",
+   "date": "2026-12-04",
+   "game": "SAS @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601201",
+   "date": "2026-12-05",
+   "game": "BOS @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601204",
+   "date": "2026-12-05",
+   "game": "MEM @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601205",
+   "date": "2026-12-06",
+   "game": "PHX @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601206",
+   "date": "2026-12-06",
+   "game": "MIL @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601207",
+   "date": "2026-12-06",
+   "game": "ORL @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601208",
+   "date": "2026-12-06",
+   "game": "WAS @ NYK",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601209",
+   "date": "2026-12-06",
+   "game": "LAC @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601210",
+   "date": "2026-12-06",
+   "game": "LAL @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601211",
+   "date": "2026-12-06",
+   "game": "SAC @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601212",
+   "date": "2026-12-07",
+   "game": "MIA @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601213",
+   "date": "2026-12-07",
+   "game": "CHA @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601214",
+   "date": "2026-12-07",
+   "game": "BKN @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601215",
+   "date": "2026-12-07",
+   "game": "GSW @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601229",
+   "date": "2026-12-08",
+   "game": "BOS @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601230",
+   "date": "2026-12-08",
+   "game": "SAS @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601216",
+   "date": "2026-12-10",
+   "game": "NYK @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601217",
+   "date": "2026-12-10",
+   "game": "CHI @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601218",
+   "date": "2026-12-10",
+   "game": "IND @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601219",
+   "date": "2026-12-10",
+   "game": "NOP @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601220",
+   "date": "2026-12-10",
+   "game": "CLE @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601221",
+   "date": "2026-12-10",
+   "game": "TOR @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601222",
+   "date": "2026-12-10",
+   "game": "OKC @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601223",
+   "date": "2026-12-10",
+   "game": "DEN @ GSW",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601224",
+   "date": "2026-12-10",
+   "game": "UTA @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601225",
+   "date": "2026-12-10",
+   "game": "MIN @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601226",
+   "date": "2026-12-10",
+   "game": "HOU @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601227",
+   "date": "2026-12-10",
+   "game": "DET @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022601228",
+   "date": "2026-12-10",
+   "game": "POR @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600341",
+   "date": "2026-12-12",
+   "game": "MIL @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600342",
+   "date": "2026-12-12",
+   "game": "CHA @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600343",
+   "date": "2026-12-12",
+   "game": "ORL @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600344",
+   "date": "2026-12-12",
+   "game": "GSW @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600345",
+   "date": "2026-12-12",
+   "game": "NYK @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600346",
+   "date": "2026-12-12",
+   "game": "MIN @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600347",
+   "date": "2026-12-12",
+   "game": "DEN @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600348",
+   "date": "2026-12-12",
+   "game": "ATL @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600349",
+   "date": "2026-12-13",
+   "game": "BOS @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600350",
+   "date": "2026-12-13",
+   "game": "TOR @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600351",
+   "date": "2026-12-13",
+   "game": "DET @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600352",
+   "date": "2026-12-13",
+   "game": "HOU @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600353",
+   "date": "2026-12-13",
+   "game": "LAC @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600354",
+   "date": "2026-12-13",
+   "game": "NOP @ SAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600355",
+   "date": "2026-12-14",
+   "game": "TOR @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600356",
+   "date": "2026-12-14",
+   "game": "BKN @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600357",
+   "date": "2026-12-14",
+   "game": "PHI @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600358",
+   "date": "2026-12-14",
+   "game": "WAS @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600359",
+   "date": "2026-12-14",
+   "game": "MIA @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600360",
+   "date": "2026-12-14",
+   "game": "MIL @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600361",
+   "date": "2026-12-14",
+   "game": "GSW @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600362",
+   "date": "2026-12-14",
+   "game": "NYK @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600363",
+   "date": "2026-12-14",
+   "game": "ATL @ PHX",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600364",
+   "date": "2026-12-14",
+   "game": "MIN @ UTA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600365",
+   "date": "2026-12-14",
+   "game": "NOP @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600366",
+   "date": "2026-12-15",
+   "game": "SAS @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600367",
+   "date": "2026-12-15",
+   "game": "DEN @ POR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600368",
+   "date": "2026-12-16",
+   "game": "WAS @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600369",
+   "date": "2026-12-16",
+   "game": "LAC @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600370",
+   "date": "2026-12-16",
+   "game": "PHX @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600371",
+   "date": "2026-12-16",
+   "game": "GSW @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600372",
+   "date": "2026-12-16",
+   "game": "CLE @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600373",
+   "date": "2026-12-16",
+   "game": "DAL @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600374",
+   "date": "2026-12-16",
+   "game": "SAS @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600375",
+   "date": "2026-12-16",
+   "game": "UTA @ CHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600376",
+   "date": "2026-12-16",
+   "game": "MIA @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600377",
+   "date": "2026-12-16",
+   "game": "NYK @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600378",
+   "date": "2026-12-16",
+   "game": "SAC @ OKC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600379",
+   "date": "2026-12-16",
+   "game": "MIL @ HOU",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600380",
+   "date": "2026-12-16",
+   "game": "LAL @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600381",
+   "date": "2026-12-17",
+   "game": "POR @ IND",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600382",
+   "date": "2026-12-17",
+   "game": "DAL @ PHI",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600383",
+   "date": "2026-12-17",
+   "game": "ATL @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600384",
+   "date": "2026-12-18",
+   "game": "OKC @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600385",
+   "date": "2026-12-18",
+   "game": "LAC @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600386",
+   "date": "2026-12-18",
+   "game": "NYK @ WAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600387",
+   "date": "2026-12-18",
+   "game": "UTA @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600388",
+   "date": "2026-12-18",
+   "game": "ORL @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600389",
+   "date": "2026-12-18",
+   "game": "CLE @ DET",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600390",
+   "date": "2026-12-18",
+   "game": "GSW @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600391",
+   "date": "2026-12-18",
+   "game": "HOU @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600392",
+   "date": "2026-12-18",
+   "game": "PHX @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600393",
+   "date": "2026-12-18",
+   "game": "LAL @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600394",
+   "date": "2026-12-18",
+   "game": "SAC @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600395",
+   "date": "2026-12-18",
+   "game": "CHI @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600396",
+   "date": "2026-12-19",
+   "game": "POR @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600397",
+   "date": "2026-12-19",
+   "game": "ORL @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600398",
+   "date": "2026-12-19",
+   "game": "CHI @ DAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600399",
+   "date": "2026-12-19",
+   "game": "LAL @ DEN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600400",
+   "date": "2026-12-20",
+   "game": "WAS @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600401",
+   "date": "2026-12-20",
+   "game": "HOU @ TOR",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600402",
+   "date": "2026-12-20",
+   "game": "PHX @ MEM",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600403",
+   "date": "2026-12-20",
+   "game": "UTA @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600404",
+   "date": "2026-12-20",
+   "game": "SAC @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600405",
+   "date": "2026-12-20",
+   "game": "OKC @ ATL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600406",
+   "date": "2026-12-20",
+   "game": "SAS @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600407",
+   "date": "2026-12-20",
+   "game": "DET @ BOS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600408",
+   "date": "2026-12-20",
+   "game": "GSW @ MIL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600409",
+   "date": "2026-12-20",
+   "game": "IND @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600410",
+   "date": "2026-12-21",
+   "game": "PHI @ CHA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600411",
+   "date": "2026-12-21",
+   "game": "NYK @ CLE",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600412",
+   "date": "2026-12-21",
+   "game": "SAC @ ORL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600413",
+   "date": "2026-12-21",
+   "game": "POR @ BKN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600414",
+   "date": "2026-12-21",
+   "game": "CHI @ MIA",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600415",
+   "date": "2026-12-21",
+   "game": "PHX @ MIN",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600416",
+   "date": "2026-12-21",
+   "game": "MEM @ NOP",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600417",
+   "date": "2026-12-21",
+   "game": "MIL @ SAS",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600418",
+   "date": "2026-12-21",
+   "game": "IND @ LAL",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600419",
+   "date": "2026-12-21",
+   "game": "DEN @ LAC",
+   "phase": "RS",
+   "source": "NBA.com"
+  },
+  {
+   "nba_id": "0022600420",
+   "bdl_id": "21718332",
+   "date": "2026-12-22",
+   "game": "TOR @ WAS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600421",
+   "bdl_id": "21718333",
+   "date": "2026-12-22",
+   "game": "DET @ OKC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600422",
+   "bdl_id": "21718334",
+   "date": "2026-12-22",
+   "game": "DAL @ GSW",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600423",
+   "bdl_id": "21718335",
+   "date": "2026-12-23",
+   "game": "DET @ ATL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600424",
+   "bdl_id": "21718336",
+   "date": "2026-12-23",
+   "game": "CHA @ ORL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600425",
+   "bdl_id": "21718337",
+   "date": "2026-12-23",
+   "game": "CLE @ WAS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600426",
+   "bdl_id": "21718338",
+   "date": "2026-12-23",
+   "game": "POR @ BOS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600427",
+   "bdl_id": "21718339",
+   "date": "2026-12-23",
+   "game": "SAS @ BKN",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600428",
+   "bdl_id": "21718340",
+   "date": "2026-12-23",
+   "game": "CHI @ MIA",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600429",
+   "bdl_id": "21718341",
+   "date": "2026-12-23",
+   "game": "UTA @ NYK",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600430",
+   "bdl_id": "21718342",
+   "date": "2026-12-23",
+   "game": "HOU @ PHI",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600431",
+   "bdl_id": "21718343",
+   "date": "2026-12-23",
+   "game": "TOR @ MEM",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600432",
+   "bdl_id": "21718344",
+   "date": "2026-12-23",
+   "game": "MIN @ MIL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600433",
+   "bdl_id": "21718345",
+   "date": "2026-12-23",
+   "game": "OKC @ NOP",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600434",
+   "bdl_id": "21718346",
+   "date": "2026-12-23",
+   "game": "IND @ PHX",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600435",
+   "bdl_id": "21718347",
+   "date": "2026-12-23",
+   "game": "DEN @ LAL",
+   "phase": "RS",
+   "source": "NBA.com (this game only)"
+  },
+  {
+   "nba_id": "0022600436",
+   "bdl_id": "21718348",
+   "date": "2026-12-23",
+   "game": "DAL @ SAC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600437",
+   "bdl_id": "21718349",
+   "date": "2026-12-23",
+   "game": "GSW @ LAC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600010",
+   "bdl_id": "21717864",
+   "date": "2026-12-25",
+   "game": "SAS @ NYK",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600011",
+   "bdl_id": "21717865",
+   "date": "2026-12-25",
+   "game": "MIA @ BOS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600012",
+   "bdl_id": "21717866",
+   "date": "2026-12-25",
+   "game": "PHI @ LAL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600013",
+   "bdl_id": "21717867",
+   "date": "2026-12-25",
+   "game": "OKC @ MIN",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600014",
+   "bdl_id": "21717868",
+   "date": "2026-12-25",
+   "game": "DEN @ GSW",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600438",
+   "bdl_id": "21718355",
+   "date": "2026-12-26",
+   "game": "POR @ WAS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600439",
+   "bdl_id": "21718356",
+   "date": "2026-12-26",
+   "game": "CHA @ ATL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600440",
+   "bdl_id": "21718357",
+   "date": "2026-12-26",
+   "game": "IND @ UTA",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600441",
+   "bdl_id": "21718358",
+   "date": "2026-12-26",
+   "game": "NOP @ BKN",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600442",
+   "bdl_id": "21718359",
+   "date": "2026-12-26",
+   "game": "TOR @ ORL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600443",
+   "bdl_id": "21718361",
+   "date": "2026-12-26",
+   "game": "DET @ CHI",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600444",
+   "bdl_id": "21718362",
+   "date": "2026-12-26",
+   "game": "PHX @ DAL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600445",
+   "bdl_id": "21718363",
+   "date": "2026-12-26",
+   "game": "MEM @ LAC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600446",
+   "bdl_id": "21718364",
+   "date": "2026-12-27",
+   "game": "OKC @ HOU",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600447",
+   "bdl_id": "21718365",
+   "date": "2026-12-27",
+   "game": "WAS @ CLE",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600448",
+   "bdl_id": "21718366",
+   "date": "2026-12-27",
+   "game": "CHA @ MIA",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600449",
+   "bdl_id": "21718367",
+   "date": "2026-12-27",
+   "game": "BKN @ NYK",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600450",
+   "bdl_id": "21718368",
+   "date": "2026-12-27",
+   "game": "MIL @ ORL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600451",
+   "bdl_id": "21718369",
+   "date": "2026-12-27",
+   "game": "UTA @ SAC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600452",
+   "bdl_id": "21718370",
+   "date": "2026-12-27",
+   "game": "POR @ DET",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600453",
+   "bdl_id": "21718371",
+   "date": "2026-12-27",
+   "game": "ATL @ SAS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600454",
+   "bdl_id": "21718372",
+   "date": "2026-12-27",
+   "game": "IND @ DEN",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600455",
+   "bdl_id": "21718373",
+   "date": "2026-12-27",
+   "game": "MIN @ GSW",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600456",
+   "bdl_id": "21718374",
+   "date": "2026-12-27",
+   "game": "PHI @ LAC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600457",
+   "bdl_id": "21718375",
+   "date": "2026-12-27",
+   "game": "MEM @ LAL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600458",
+   "bdl_id": "21718376",
+   "date": "2026-12-28",
+   "game": "NOP @ TOR",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600459",
+   "bdl_id": "21718377",
+   "date": "2026-12-28",
+   "game": "CLE @ BOS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600460",
+   "bdl_id": "21718378",
+   "date": "2026-12-28",
+   "game": "GSW @ PHX",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600461",
+   "bdl_id": "21718379",
+   "date": "2026-12-28",
+   "game": "MIN @ DEN",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  }
+ ]
+}
