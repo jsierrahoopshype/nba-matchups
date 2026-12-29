@@ -186,6 +186,39 @@ b.SOURCES.write_bytes(saved)
 before = tree()
 rc, out = run()
 check("second run changes nothing", rc == 0 and tree() == before, [k for k, v in tree().items() if before.get(k) != v])
+check("and stops at once", out.strip() == "Nothing new since the last build.", out)
+check("nor does a full build on the same data", run(catch=True)[1].count("Data files changed: 0 player, 0 pair") == 1
+      and {k for k, v in tree().items() if before.get(k) != v} == {"data/sources.json"})      # the check's own date
+
+
+def stops(today="2026-12-29"):
+    return "Nothing new since" in run(today=today)[1]
+
+
+def touched(path, new):
+    """Does a run stop at once after this file changed? Then everything back as it was."""
+    was, all_was = path.read_bytes(), tree()
+    path.write_bytes(new)
+    try:
+        return stops()
+    finally:
+        path.write_bytes(was)
+        for k, v in all_was.items():
+            (REPO / k).write_bytes(v)
+
+
+run()
+check("it stops again", stops())
+meta_now = json.loads((REPO / "data/meta.json").read_text())
+check("not after somebody else published", not touched(REPO / "data/meta.json", json.dumps(dict(meta_now, generated_at=9)).encode()))
+check("not when a past season changed", not touched(TOTALS / "base-2026-27.json", (TOTALS / "base-2026-27.json").read_bytes() + b"\n"))
+m_now = EXPORT / "2026-27" / "manifest.json"
+check("not with a different export", not touched(m_now, m_now.read_bytes() + b"\n"))
+want_now = (TOTALS / "wanted.json").read_bytes()
+t.write_json(TOTALS / "wanted.json", {"games": {}})
+check("not when a waiting game must now be asked for", not stops() and (TOTALS / "wanted.json").read_bytes() == want_now)
+for k, v in before.items():
+    (REPO / k).write_bytes(v)
 
 # ---- 4. a bad export keeps the good data --------------------------------------
 d = make_export()
@@ -342,7 +375,7 @@ for n, x in (("after.csv", as_po), ("po.csv", as_after)):
 rc, out = run(export=new, today="2027-10-24")
 check("a game relabelled from regular season to playoffs does not freeze the build", rc == 0 and ytd("1", "2") == 32, out)
 s = sources()
-b.SOURCES.write_text(json.dumps(dict(s, games=s["games"] + [dict(g2, date="2027-10-19", bdl_id="q")])))
+b.SOURCES.write_text(json.dumps(dict(s, made_from="", games=s["games"] + [dict(g2, date="2027-10-19", bdl_id="q")])))
 rc, out = run(export=new, today="2027-10-24")
 check("fewer games in total than the list online: refused", rc == 1 and "from 2 to 1" in out, out)
 b.SOURCES.write_text(json.dumps(s))

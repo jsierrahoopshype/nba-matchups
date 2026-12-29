@@ -286,6 +286,28 @@ def write_site(pairs: dict, players: dict, seasons: list, latest: str, n_games: 
 
 
 # ---------------------------------------------------------------- one run
+def made_from(folder: Path) -> str:
+    """One fingerprint of everything a build depends on: this export, the stored totals, the code,
+    and data/meta.json, which changes whenever anybody else (the PC) publishes data."""
+    here = Path(__file__).resolve().parent
+    files = [("export/" + p.name, p) for p in folder.iterdir()] + \
+        [("totals/" + p.relative_to(t.TOTALS).as_posix(), p) for p in t.TOTALS.rglob("*")
+         if p.relative_to(t.TOTALS).parts[0] not in ("bdl", "wanted.json")] + \
+        [("code/" + n, here / n) for n in ("build_from_totals.py", "totals.py", "fetch_matchup_data.py")] + \
+        [("meta.json", REPO / "data" / "meta.json")]
+    h = hashlib.sha256()
+    for name, p in sorted(files):
+        if p.is_file():
+            h.update(("%s %s\n" % (name, hashlib.sha256(p.read_bytes()).hexdigest())).encode())
+    return h.hexdigest()
+
+
+def wanted_games(waiting: list, today: str) -> dict:
+    """The waiting games that the PC should bring from NBA.com by now."""
+    late = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WAIT_DAYS)).isoformat()
+    return dict(sorted((g["nba_id"], g["date"]) for g in waiting if g["nba_id"] and g["date"] <= late))
+
+
 def freeze_finished_season(old: dict, sources: dict) -> None:
     """A new season has started: last season's final totals become a stored season."""
     s = old["manifest"]["season"]
@@ -329,10 +351,15 @@ def run(export_dir, check_catch_up: bool, today: str) -> int:
         old = load_export(stored)
     sources = t.load_json(SOURCES) or {"seasons": {}}
 
+    folders = sorted(p for p in Path(export_dir).glob("20??-??") if (p / "manifest.json").exists()) if export_dir else []
+    if folders and sources.get("made_from") and not check_catch_up and sources["made_from"] == made_from(folders[-1]) \
+            and wanted_games(sources["waiting"], today) == (t.load_json(t.TOTALS / "wanted.json") or {}).get("games"):
+        say("Nothing new since the last build.")
+        return 0
+
     # 1. the export
     new = None
     try:
-        folders = sorted(p for p in Path(export_dir).glob("20??-??") if (p / "manifest.json").exists()) if export_dir else []
         if not folders:
             raise Refused("it is missing")
         new = load_export(folders[-1])
@@ -413,11 +440,13 @@ def run(export_dir, check_catch_up: bool, today: str) -> int:
     if state:
         out["base"] = state
     out.update({"seasons": dict(sorted(sources["seasons"].items())), "waiting": cur["waiting"], "games": cur["games"]})
+    # The next run stops at once if all of this is the same.
+    stamp = made_from(folders[-1]) if new else sources.get("made_from")
+    if stamp:
+        out["made_from"] = stamp
     t.write_text(SOURCES, json.dumps(out, ensure_ascii=False, indent=1) + "\n")
-    late = (datetime.date.fromisoformat(today) - datetime.timedelta(days=WAIT_DAYS)).isoformat()
-    want = {g["nba_id"]: g["date"] for g in cur["waiting"] if g["nba_id"] and g["date"] <= late}
     w = t.load_json(t.TOTALS / "wanted.json") or {}
-    w["games"] = dict(sorted(want.items()))
+    w["games"] = wanted_games(cur["waiting"], today)
     t.write_json(t.TOTALS / "wanted.json", w)
     say("%s: %d finished games = %s%s; through %s." % (
         season, out["finished_games"], " + ".join("%d %s" % (n, s) for s, n in sorted(tally.items())),

@@ -6,8 +6,9 @@ name: Daily matchups build
 
 on:
   schedule:
-    - cron: "52 10 * * *"     # after the export (10:07 UTC)
-    - cron: "52 15 * * *"     # second try, after the second export (15:07 UTC)
+    - cron: "52 10 * * *"     # after the export (10:07 UTC): late corrections, and which games still wait
+    - cron: "22 16 * * *"     # last night's games, after the main export (15:37 UTC)
+    - cron: "22 20 * * *"     # backup, after the last export (19:37 UTC)
     - cron: "22 12 * * 1"     # Mondays, after the whole-season export: has Ball Don't Lie caught up?
   push:
     branches: [main]

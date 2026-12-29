@@ -10,7 +10,7 @@ name: "DOWN: Matchups data"
 
 on:
   schedule:
-    - cron: "23 17 * * *"   # 17:23 UTC daily (18:23 Madrid in winter), after the second daily try
+    - cron: "53 20 * * *"   # 20:53 UTC daily (21:53 Madrid in winter), after the day's last build
   workflow_dispatch:
     inputs:
       simulate:

@@ -22,20 +22,27 @@ day, and the PC only stands by:
 
 The chain, all automatic:
 
-1. **nba-stat-streaks**, `matchups-bdl.yml` (10:07 and 15:07 UTC, Mondays 11:37 for the whole
-   season): asks Ball Don't Lie and writes `exports/matchups/<season>/`: season totals per pair in
+1. **nba-stat-streaks**, `matchups-bdl.yml` (10:07, 15:37 and 19:37 UTC, Mondays 11:37 for the
+   whole season): asks Ball Don't Lie and writes `exports/matchups/<season>/`: season totals per pair in
    NBA.com ids, plus a manifest with every finished game, counted, waiting or left out (the Cup
    final and the play-in never count). The key is a secret of that repo; this one has none.
-2. **here**, `daily-build.yml` (10:52 and 15:52 UTC, Mondays 12:22): `daily_build.sh` runs
+2. **here**, `daily-build.yml` (10:52, 16:22 and 20:22 UTC, Mondays 12:22): `daily_build.sh` runs
    `build_from_totals.py`, then the steps below, and commits only if something changed. It refuses
    an export that is missing, broken, shorter or older and keeps the last good copy
    (`data/totals/bdl/`); it never publishes fewer games or an older last game. It shares its
    concurrency group with "Apply build/ fixes", so the two never run together, and if `main` moves
-   meanwhile it starts again instead of merging.
+   meanwhile it starts again instead of merging. If the export, the stored totals and the code are
+   the same as at the last build (`made_from` in `sources.json`), it stops at once.
 3. **the PC** (09:41 UTC, `pc_backup.py`): publishes no numbers. It supplies single games asked for
    in `data/totals/wanted.json`, all missing games when Ball Don't Lie has been down for days, and
    a weekly comparison (`nba-compare.json`). If it is off, nothing changes on the site.
-4. **the watchdog** (17:23 UTC, `refresh_watchdog.py`): looks at the site's data, not at the PC.
+4. **the watchdog** (20:53 UTC, `refresh_watchdog.py`): looks at the site's data, not at the PC.
+   A night's games count as late only a day after they ended.
+
+Ball Don't Lie has a night's matchups in the afternoon (UTC) of the next day, so the 16:22 build
+publishes them and the 20:22 one is the backup. The morning build brings late corrections. The date
+and the number of games only count games whose numbers are in; `meta.json` lists the finished games
+still waiting, and the homepage says so in one line.
 
 `data/sources.json` lists the source of every season and of every game of the season in progress,
 and the games still waiting. On Mondays `build_from_totals.py --catch-up` compares Ball Don't Lie
@@ -80,7 +87,7 @@ the newest game included, games added, and how many regular-season games
 NBA.com's schedule had the day before). Edit `weekly-refresh.bat`
 only when no refresh is running: cmd reads a running .bat by position.
 (`daily_refresh.py` pulls before it starts the .bat, so a merged change is safe.) The GitHub-hosted watchdog (`.github/workflows/refresh-watchdog.yml`,
-17:23 UTC, built-in token) reads the status file and opens an issue (emailed)
+20:53 UTC, built-in token) reads the status file and opens an issue (emailed)
 when a run failed, did not happen, or added no games after a day with games,
 and closes it after a healthy run; "Run workflow" with `simulate` opens a
 marked test issue. The fetch records the newest regular-season game in
