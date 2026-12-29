@@ -1,4 +1,4 @@
 {
  "about": "true: the site is built every day from data/totals/ (build/build_from_totals.py). false: from the PC's refresh, as before.",
- "live": false
+ "live": true
 }
