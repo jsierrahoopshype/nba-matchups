@@ -15,8 +15,7 @@ day, and the PC only stands by:
 | games | source |
 |---|---|
 | 2017-18 | NBA.com (Ball Don't Lie does not have it) |
-| 2020-21, 2022-23, 2024-25, 2025-26 | Ball Don't Lie: at least 99.9% of pair totals identical to NBA.com's, no game missing, every player matched |
-| 2018-19, 2019-20, 2021-22, 2023-24 | NBA.com: Ball Don't Lie has no matchups for 14 of their games (nor do NBA.com's season totals) |
+| 2018-19 to 2025-26 | Ball Don't Lie: in every season at least 99.9% of pair totals identical to NBA.com's and every player matched |
 | 2026-27 up to December 21, 2026 | a frozen NBA.com base, because NBA.com rewrote those numbers on December 21-22 and Ball Don't Lie still had the old ones; Ball Don't Lie from the day it agrees |
 | 2026-27 after that date | Ball Don't Lie |
 | a game Ball Don't Lie still lacks after 3 days | NBA.com, that game only |
@@ -48,6 +47,24 @@ still waiting, and the homepage says so in one line.
 The finished seasons are stored once in `data/totals/` and not downloaded again.
 **nba-stat-streaks**, `matchups-past.yml`, asks Ball Don't Lie for one of them again every Wednesday;
 if its totals changed the run fails and reports it, and nothing is applied until it is reviewed.
+
+These 14 regular-season games have no matchups at Ball Don't Lie, and NBA.com's season totals don't
+have them either, so no number on the site includes them:
+
+- 2018-10-18 CHI @ PHI
+- 2018-11-16 UTA @ PHI
+- 2018-12-13 CHI @ ORL
+- 2018-12-15 UTA @ ORL
+- 2019-01-17 NYK @ WAS
+- 2019-01-19 OKC @ PHI
+- 2019-02-27 HOU @ CHA
+- 2019-12-12 DAL @ DET
+- 2019-12-14 SAS @ PHX
+- 2020-01-24 MIL @ CHA
+- 2020-02-09 MIA @ POR
+- 2021-11-05 CHA @ SAC
+- 2023-12-07 NOP @ LAL
+- 2023-12-22 DEN @ BKN
 
 `data/sources.json` lists the source of every season and of every game of the season in progress,
 and the games still waiting. On Mondays `build_from_totals.py --catch-up` compares Ball Don't Lie
