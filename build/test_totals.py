@@ -171,6 +171,7 @@ check("under 10 possessions is not listed", not any(r["id"] == "3" and r["career
 check("position and country from the PC's list", (one["country"], one["iso"], one["pos"]) == ("Spain", "es", "G"))
 meta = json.loads((REPO / "data/meta.json").read_text())
 check("meta: date and games", (meta["latest_game_date"], meta["games_ytd"], meta["keep"]) == ("2026-12-28", 4, 1), meta)
+check("the waiting game is listed apart", [g["date"] for g in meta["waiting"]] == ["2026-12-23"], meta)
 
 saved = b.SOURCES.read_bytes()
 b.SOURCES.unlink()
@@ -185,6 +186,39 @@ b.SOURCES.write_bytes(saved)
 before = tree()
 rc, out = run()
 check("second run changes nothing", rc == 0 and tree() == before, [k for k, v in tree().items() if before.get(k) != v])
+check("and stops at once", out.strip() == "Nothing new since the last build.", out)
+check("nor does a full build on the same data", run(catch=True)[1].count("Data files changed: 0 player, 0 pair") == 1
+      and {k for k, v in tree().items() if before.get(k) != v} == {"data/sources.json"})      # the check's own date
+
+
+def stops(today="2026-12-29"):
+    return "Nothing new since" in run(today=today)[1]
+
+
+def touched(path, new):
+    """Does a run stop at once after this file changed? Then everything back as it was."""
+    was, all_was = path.read_bytes(), tree()
+    path.write_bytes(new)
+    try:
+        return stops()
+    finally:
+        path.write_bytes(was)
+        for k, v in all_was.items():
+            (REPO / k).write_bytes(v)
+
+
+run()
+check("it stops again", stops())
+meta_now = json.loads((REPO / "data/meta.json").read_text())
+check("not after somebody else published", not touched(REPO / "data/meta.json", json.dumps(dict(meta_now, generated_at=9)).encode()))
+check("not when a past season changed", not touched(TOTALS / "base-2026-27.json", (TOTALS / "base-2026-27.json").read_bytes() + b"\n"))
+m_now = EXPORT / "2026-27" / "manifest.json"
+check("not with a different export", not touched(m_now, m_now.read_bytes() + b"\n"))
+want_now = (TOTALS / "wanted.json").read_bytes()
+t.write_json(TOTALS / "wanted.json", {"games": {}})
+check("not when a waiting game must now be asked for", not stops() and (TOTALS / "wanted.json").read_bytes() == want_now)
+for k, v in before.items():
+    (REPO / k).write_bytes(v)
 
 # ---- 4. a bad export keeps the good data --------------------------------------
 d = make_export()
@@ -223,6 +257,23 @@ now = tree()
 rc, out = run()
 check("never an older last game", rc == 1 and tree() == now, out)
 (REPO / "data/meta.json").write_bytes(before["data/meta.json"])
+
+# The date and the number of games are those in the numbers, never those only known to be over.
+keep_all = {p: p.read_bytes() for p in list((REPO / "data").rglob("*")) if p.is_file()}
+pts = ytd("1", "2")
+make_export()
+m5 = json.loads((d / "manifest.json").read_text())
+m5["waiting"].append(dict(m5["waiting"][0], id="999", nba_id="0022600999", date="2026-12-29"))
+(d / "manifest.json").write_text(json.dumps(m5))
+rc, out = run()
+mt5 = json.loads((REPO / "data/meta.json").read_text())
+inside = {g["date"] for g in sources()["games"]}
+check("a newer game without numbers moves neither the date nor the count", rc == 0 and ytd("1", "2") == pts and
+      (mt5["latest_game_date"], mt5["games_ytd"]) == (max(inside), len(sources()["games"])) == ("2026-12-28", 4), mt5)
+check("it is on the waiting list", [g["date"] for g in mt5["waiting"]] == ["2026-12-23", "2026-12-29"], mt5)
+for p, raw in keep_all.items():
+    p.write_bytes(raw)
+make_export()
 
 # ---- 5. a missing game filled from the PC, then answered by Ball Don't Lie -----
 ROW = [[p[0], p[1]] + [cell(4.1, 8)[k] for k in t.KEYS] for p in PAIRS]
@@ -324,7 +375,7 @@ for n, x in (("after.csv", as_po), ("po.csv", as_after)):
 rc, out = run(export=new, today="2027-10-24")
 check("a game relabelled from regular season to playoffs does not freeze the build", rc == 0 and ytd("1", "2") == 32, out)
 s = sources()
-b.SOURCES.write_text(json.dumps(dict(s, games=s["games"] + [dict(g2, date="2027-10-19", bdl_id="q")])))
+b.SOURCES.write_text(json.dumps(dict(s, made_from="", games=s["games"] + [dict(g2, date="2027-10-19", bdl_id="q")])))
 rc, out = run(export=new, today="2027-10-24")
 check("fewer games in total than the list online: refused", rc == 1 and "from 2 to 1" in out, out)
 b.SOURCES.write_text(json.dumps(s))
@@ -576,7 +627,25 @@ ok = {"games": [g("2026-12-27"), g("2026-12-28")]}
 check("team names and games read", wd.finished_games("2026-12-28", board) == ["NYK @ SAS"])
 check("the Cup final does not count", wd.finished_games("2026-12-24", board) == [])
 check("all in: healthy", kinds(ok) == [])
-check("last night's games not in: late", kinds({"games": [g("2026-12-27")]}) == ["late"])
+check("a night's games not in: late", kinds({"games": [g("2026-12-27")]}) == ["late"])
+TIP = {"2026-12-27": "2026-12-28T01:00Z", "2026-12-28": "2026-12-29T03:30Z"}
+
+
+def timed(url):
+    out = board(url)
+    for e in out["events"]:
+        e["date"] = TIP.get("%s-%s-%s" % (url[-8:-4], url[-4:-2], url[-2:]))
+    return out
+
+
+def at(games, now):
+    now = b.datetime.datetime.fromisoformat(now + "+00:00")
+    return [k for k, _ in wd.data_problems({"season": "2026-27", "through": "x", "games": games}, None, "2026-12-29", "2026-12-28", timed, now)]
+
+
+check("last night's games, under a day old, are not late", at([g("2026-12-27")], "2026-12-29T17:23") == [])
+check("a day after they ended they are", at([g("2026-12-27")], "2026-12-30T17:23") == ["late"])
+check("the night before is late while last night's is not", at([], "2026-12-29T17:23") == ["late"])
 w = [{"date": "2026-12-26", "game": "x", "why": "y"}]
 check("a game missing for 3 days is not an alert yet", kinds(dict(ok, waiting=w)) == [])
 check("for 4 days it is", kinds(dict(ok, waiting=w), today="2026-12-30") == ["game"])

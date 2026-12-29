@@ -4,7 +4,8 @@
 Once the site is built from Ball Don't Lie (data/totals/live.json) it looks at the site's
 data, not at the PC, and opens a GitHub issue in this repo, which emails the owner, when:
 
-  late      a night with finished games (ESPN's public scoreboard) has none of them in the data
+  late      a night with finished games (ESPN's public scoreboard) has none of them in the data,
+            a day or more after they ended. Ball Don't Lie needs hours, so newer games are not late
   game      a finished game is still not in the data 4 days later: Ball Don't Lie does not have
             it and the PC has not supplied it either (it is asked for after 3 days)
 
@@ -25,7 +26,7 @@ green. An issue closes itself, with a comment, on the first run without its prob
 
     python build/refresh_watchdog.py                    # check, act on GitHub
     python build/refresh_watchdog.py --simulate late    # test issue, marked as such
-    python build/refresh_watchdog.py --simulate-late-day # as if last night's games were not in
+    python build/refresh_watchdog.py --simulate-late-day # as if the last two nights' games were not in
     python build/refresh_watchdog.py --dry-run          # print, touch nothing
 
 Needs GITHUB_TOKEN (the workflow's built-in token, issues: write) and
@@ -54,7 +55,7 @@ SIM = "[TEST] DOWN: Matchups data: "
 # 2026). From the day after, a missing status file is itself a problem.
 NO_STATUS_ALERT_FROM = "2026-12-08"
 KINDS = {
-    "late": "last night's games are not in",
+    "late": "a night's games are not in",
     "game": "a finished game is missing",
     "differs": "NBA.com's totals no longer agree with the site",
     "caught-up": "Ball Don't Lie caught up with NBA.com",
@@ -97,6 +98,7 @@ INFO = {"differs", "caught-up"}       # news, not a breakdown: no DOWN in the ti
 INFO_TITLE = "Matchups data: "
 GAME_DAYS = 4
 LOOK_BACK = 5
+LATE_HOURS = 27                 # from tip-off: a game of about 3 hours, plus a day
 DIFFERS_PCT = 99.0
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=%s"
 ESPN_ABBR = {"SA": "SAS", "GS": "GSW", "NY": "NYK", "NO": "NOP", "UTAH": "UTA", "WSH": "WAS"}
@@ -110,8 +112,9 @@ def read_url(url: str):
         return json.loads(r.read().decode("utf-8"))
 
 
-def finished_games(day: str, read=read_url) -> list:
-    """["AAA @ BBB", ...] that count and finished on that date (US Eastern)."""
+def finished_games(day: str, read=read_url, started_by=None) -> list:
+    """["AAA @ BBB", ...] that count and finished on that date (US Eastern); with started_by, only
+    those that began by then (UTC). A game without a readable time counts."""
     out = []
     for e in read(ESPN % day.replace("-", "")).get("events") or []:
         c = (e.get("competitions") or [{}])[0]
@@ -122,6 +125,12 @@ def finished_games(day: str, read=read_url) -> list:
             continue                                   # preseason, All-Star
         if "play-in" in note or ("cup" in note and "championship" in note):
             continue                                   # not in the regular season or the playoffs
+        try:
+            start = datetime.datetime.fromisoformat(str(e.get("date")).replace("Z", "+00:00"))
+            if started_by and start > started_by:
+                continue
+        except (TypeError, ValueError):
+            pass
         if ((e.get("status") or {}).get("type") or {}).get("completed"):
             out.append("%s @ %s" % (away, home))
     return out
@@ -132,9 +141,10 @@ def eastern_yesterday(now=None):
     return et_yesterday(now)
 
 
-def data_problems(sources: dict, compare, today: str, yesterday: str, read=read_url) -> list:
+def data_problems(sources: dict, compare, today: str, yesterday: str, read=read_url, now=None) -> list:
     """[(kind, details)] for the site's data."""
     out = []
+    started_by = (now or datetime.datetime.now(datetime.timezone.utc)) - datetime.timedelta(hours=LATE_HOURS)
     have = {}
     for g in sources.get("games") or []:
         have.setdefault(g["date"], []).append(g["game"])
@@ -143,7 +153,7 @@ def data_problems(sources: dict, compare, today: str, yesterday: str, read=read_
     empty, blind = [], 0
     for day in reversed(nights):
         try:
-            played = finished_games(day, read)
+            played = finished_games(day, read, started_by)
         except Exception as exc:                      # noqa: BLE001 - no scoreboard is not a problem of the data
             print("  scoreboard for %s not read (%s)" % (day, type(exc).__name__))
             blind += 1
@@ -251,13 +261,14 @@ def main() -> int:
     except (OSError, ValueError):
         pass
     if args.simulate_late_day and sources:
-        # The real check on real games, with last night's taken out of the site's list.
-        y = eastern_yesterday()
+        # The real check on real games, as if the last two nights' were not in: last night's
+        # alone are less than a day old, which is not late.
+        y = (datetime.date.fromisoformat(eastern_yesterday()) - datetime.timedelta(days=1)).isoformat()
         sources["games"] = [g for g in sources["games"] if g["date"] < y]
-        found = [(k, d) for k, d in data_problems(sources, None, today, y) if k == "late"]
+        found = [(k, d) for k, d in data_problems(sources, None, today, eastern_yesterday()) if k == "late"]
         args.simulate = "late" if found else None
         if not found:
-            print("no finished games last night, so there is nothing to simulate")
+            print("no finished games the night before last, so there is nothing to simulate")
             return 0
     elif args.simulate:
         found = [(args.simulate, "Simulated %s, requested by hand (workflow_dispatch)." % args.simulate)]
