@@ -1,0 +1,8786 @@
+{
+"1713": [
+"Vince Carter",
+"USA",
+"",
+"G"
+],
+"1717": [
+"Dirk Nowitzki",
+"Germany",
+"de",
+"F"
+],
+"1891": [
+"Jason Terry",
+"USA",
+"",
+"G"
+],
+"1938": [
+"Manu Ginobili",
+"Argentina",
+"ar",
+"G"
+],
+"2037": [
+"Jamal Crawford",
+"USA",
+"",
+"G"
+],
+"2199": [
+"Tyson Chandler",
+"USA",
+"",
+"C"
+],
+"2200": [
+"Pau Gasol",
+"Spain",
+"es",
+"C"
+],
+"2207": [
+"Joe Johnson",
+"USA",
+"",
+"G"
+],
+"2210": [
+"Richard Jefferson",
+"USA",
+"",
+"F"
+],
+"2216": [
+"Zach Randolph",
+"USA",
+"",
+"F"
+],
+"2225": [
+"Tony Parker",
+"France",
+"fr",
+"G"
+],
+"2403": [
+"Nene Hilario",
+"Brazil",
+"br",
+"C"
+],
+"2544": [
+"LeBron James",
+"USA",
+"",
+"F"
+],
+"2546": [
+"Carmelo Anthony",
+"USA",
+"",
+"F"
+],
+"2548": [
+"Dwyane Wade",
+"USA",
+"",
+"G"
+],
+"2555": [
+"Nick Collison",
+"USA",
+"",
+"F"
+],
+"2561": [
+"David West",
+"USA",
+"",
+"F"
+],
+"2570": [
+"Kendrick Perkins",
+"USA",
+"",
+"C"
+],
+"2585": [
+"Zaza Pachulia",
+"Georgia",
+"",
+"C"
+],
+"2594": [
+"Kyle Korver",
+"USA",
+"",
+"G"
+],
+"2617": [
+"Udonis Haslem",
+"USA",
+"",
+"F"
+],
+"2730": [
+"Dwight Howard",
+"USA",
+"",
+"C"
+],
+"2731": [
+"Emeka Okafor",
+"USA",
+"",
+"C"
+],
+"2733": [
+"Shaun Livingston",
+"USA",
+"",
+"G"
+],
+"2734": [
+"Devin Harris",
+"USA",
+"",
+"G"
+],
+"2736": [
+"Luol Deng",
+"United Kingdom",
+"",
+"F"
+],
+"2738": [
+"Andre Iguodala",
+"USA",
+"",
+"G"
+],
+"2744": [
+"Al Jefferson",
+"USA",
+"",
+"C"
+],
+"2746": [
+"Josh Smith",
+"USA",
+"",
+"F"
+],
+"2747": [
+"JR Smith",
+"USA",
+"",
+"G"
+],
+"2749": [
+"Jameer Nelson",
+"USA",
+"",
+"G"
+],
+"2754": [
+"Tony Allen",
+"USA",
+"",
+"G"
+],
+"2760": [
+"Anderson Varejao",
+"Brazil",
+"br",
+"F"
+],
+"2772": [
+"Trevor Ariza",
+"USA",
+"",
+"F"
+],
+"2863": [
+"Damien Wilkins",
+"USA",
+"",
+"G"
+],
+"101106": [
+"Andrew Bogut",
+"Australia",
+"au",
+"C"
+],
+"101107": [
+"Marvin Williams",
+"USA",
+"",
+"F"
+],
+"101108": [
+"Chris Paul",
+"USA",
+"",
+"G"
+],
+"101109": [
+"Raymond Felton",
+"USA",
+"",
+"G"
+],
+"101112": [
+"Channing Frye",
+"USA",
+"",
+"F"
+],
+"101123": [
+"Gerald Green",
+"USA",
+"",
+"G"
+],
+"101127": [
+"Jarrett Jack",
+"USA",
+"",
+"G"
+],
+"101133": [
+"Ian Mahinmi",
+"France",
+"fr",
+"C"
+],
+"101139": [
+"CJ Miles",
+"USA",
+"",
+"F"
+],
+"101141": [
+"Ersan Ilyasova",
+"Turkey",
+"tr",
+"F"
+],
+"101150": [
+"Lou Williams",
+"USA",
+"",
+"G"
+],
+"101161": [
+"Amir Johnson",
+"USA",
+"",
+"C"
+],
+"101162": [
+"Marcin Gortat",
+"Poland",
+"pl",
+"C"
+],
+"101181": [
+"Jose Calderon",
+"Spain",
+"es",
+"G"
+],
+"200746": [
+"LaMarcus Aldridge",
+"USA",
+"",
+"C"
+],
+"200752": [
+"Rudy Gay",
+"USA",
+"",
+"F"
+],
+"200755": [
+"JJ Redick",
+"USA",
+"",
+"G"
+],
+"200757": [
+"Thabo Sefolosha",
+"Switzerland",
+"ch",
+"F"
+],
+"200765": [
+"Rajon Rondo",
+"USA",
+"",
+"G"
+],
+"200768": [
+"Kyle Lowry",
+"USA",
+"",
+"G"
+],
+"200782": [
+"P.J. Tucker",
+"USA",
+"",
+"F"
+],
+"200794": [
+"Paul Millsap",
+"USA",
+"",
+"F"
+],
+"200826": [
+"J.J. Barea",
+"Puerto Rico",
+"pr",
+"G"
+],
+"201142": [
+"Kevin Durant",
+"USA",
+"",
+"F"
+],
+"201143": [
+"Al Horford",
+"Dominican Republic",
+"do",
+"C"
+],
+"201144": [
+"Mike Conley",
+"USA",
+"",
+"G"
+],
+"201145": [
+"Jeff Green",
+"USA",
+"",
+"F"
+],
+"201147": [
+"Corey Brewer",
+"USA",
+"",
+"G"
+],
+"201148": [
+"Brandan Wright",
+"USA",
+"",
+"F"
+],
+"201149": [
+"Joakim Noah",
+"USA",
+"",
+"F"
+],
+"201152": [
+"Thaddeus Young",
+"USA",
+"",
+"F"
+],
+"201156": [
+"Nick Young",
+"USA",
+"",
+"G"
+],
+"201158": [
+"Marco Belinelli",
+"Italy",
+"it",
+"G"
+],
+"201160": [
+"Jason Smith",
+"USA",
+"",
+"F"
+],
+"201162": [
+"Jared Dudley",
+"USA",
+"",
+"F"
+],
+"201163": [
+"Wilson Chandler",
+"USA",
+"",
+"F"
+],
+"201166": [
+"Aaron Brooks",
+"USA",
+"",
+"G"
+],
+"201167": [
+"Arron Afflalo",
+"USA",
+"",
+"G"
+],
+"201177": [
+"Josh McRoberts",
+"USA",
+"",
+"F"
+],
+"201188": [
+"Marc Gasol",
+"Spain",
+"es",
+"C"
+],
+"201196": [
+"Ramon Sessions",
+"USA",
+"",
+"G"
+],
+"201229": [
+"Anthony Tolliver",
+"USA",
+"",
+"F"
+],
+"201281": [
+"Andre Ingram",
+"USA",
+"",
+"G"
+],
+"201563": [
+"Michael Beasley",
+"USA",
+"",
+"F"
+],
+"201565": [
+"Derrick Rose",
+"USA",
+"",
+"G"
+],
+"201566": [
+"Russell Westbrook",
+"USA",
+"",
+"G"
+],
+"201567": [
+"Kevin Love",
+"USA",
+"",
+"F"
+],
+"201568": [
+"Danilo Gallinari",
+"Italy",
+"it",
+"F"
+],
+"201569": [
+"Eric Gordon",
+"USA",
+"",
+"G"
+],
+"201571": [
+"D.J. Augustin",
+"USA",
+"",
+"G"
+],
+"201572": [
+"Brook Lopez",
+"USA",
+"",
+"C"
+],
+"201573": [
+"Jerryd Bayless",
+"USA",
+"",
+"G"
+],
+"201577": [
+"Robin Lopez",
+"USA",
+"",
+"C"
+],
+"201578": [
+"Marreese Speights",
+"USA",
+"",
+"F"
+],
+"201580": [
+"JaVale McGee",
+"USA",
+"",
+"C"
+],
+"201583": [
+"Ryan Anderson",
+"USA",
+"",
+"F"
+],
+"201584": [
+"Courtney Lee",
+"USA",
+"",
+"G"
+],
+"201585": [
+"Kosta Koufos",
+"USA",
+"",
+"C"
+],
+"201586": [
+"Serge Ibaka",
+"Democratic Republic of the Congo",
+"",
+"F"
+],
+"201587": [
+"Nicolas Batum",
+"France",
+"fr",
+"G"
+],
+"201588": [
+"George Hill",
+"USA",
+"",
+"G"
+],
+"201589": [
+"Darrell Arthur",
+"USA",
+"",
+"F"
+],
+"201596": [
+"Mario Chalmers",
+"USA",
+"",
+"G"
+],
+"201599": [
+"DeAndre Jordan",
+"USA",
+"",
+"C"
+],
+"201600": [
+"Omer Asik",
+"Turkey",
+"tr",
+"C"
+],
+"201601": [
+"Luc Mbah a Moute",
+"Cameroon",
+"cm",
+"F"
+],
+"201609": [
+"Goran Dragic",
+"Slovenia",
+"si",
+"G"
+],
+"201628": [
+"Bobby Brown",
+"USA",
+"",
+"G"
+],
+"201933": [
+"Blake Griffin",
+"USA",
+"",
+"F"
+],
+"201935": [
+"James Harden",
+"USA",
+"",
+"G"
+],
+"201936": [
+"Tyreke Evans",
+"USA",
+"",
+"G"
+],
+"201937": [
+"Ricky Rubio",
+"Spain",
+"es",
+"G"
+],
+"201939": [
+"Stephen Curry",
+"USA",
+"",
+"G"
+],
+"201942": [
+"DeMar DeRozan",
+"USA",
+"",
+"G"
+],
+"201943": [
+"Brandon Jennings",
+"USA",
+"",
+"G"
+],
+"201949": [
+"James Johnson",
+"USA",
+"",
+"F"
+],
+"201950": [
+"Jrue Holiday",
+"USA",
+"",
+"G"
+],
+"201951": [
+"Ty Lawson",
+"USA",
+"",
+"G"
+],
+"201952": [
+"Jeff Teague",
+"USA",
+"",
+"G"
+],
+"201954": [
+"Darren Collison",
+"USA",
+"",
+"G"
+],
+"201956": [
+"Omri Casspi",
+"Israel",
+"il",
+"F"
+],
+"201959": [
+"Taj Gibson",
+"USA",
+"",
+"F"
+],
+"201960": [
+"DeMarre Carroll",
+"USA",
+"",
+"F"
+],
+"201961": [
+"Wayne Ellington",
+"USA",
+"",
+"G"
+],
+"201967": [
+"Dante Cunningham",
+"USA",
+"",
+"F"
+],
+"201973": [
+"Jonas Jerebko",
+"Sweden",
+"se",
+"F"
+],
+"201975": [
+"Jodie Meeks",
+"USA",
+"",
+"G"
+],
+"201976": [
+"Patrick Beverley",
+"USA",
+"",
+"G"
+],
+"201980": [
+"Danny Green",
+"USA",
+"",
+"G"
+],
+"201988": [
+"Patty Mills",
+"Australia",
+"au",
+"G"
+],
+"202066": [
+"Garrett Temple",
+"USA",
+"",
+"G"
+],
+"202083": [
+"Wesley Matthews",
+"USA",
+"",
+"G"
+],
+"202322": [
+"John Wall",
+"USA",
+"",
+"G"
+],
+"202323": [
+"Evan Turner",
+"USA",
+"",
+"G"
+],
+"202324": [
+"Derrick Favors",
+"USA",
+"",
+"F"
+],
+"202325": [
+"Wesley Johnson",
+"USA",
+"",
+"F"
+],
+"202326": [
+"DeMarcus Cousins",
+"USA",
+"",
+"C"
+],
+"202327": [
+"Ekpe Udoh",
+"USA",
+"",
+"C"
+],
+"202328": [
+"Greg Monroe",
+"USA",
+"",
+"F"
+],
+"202329": [
+"Al-Farouq Aminu",
+"USA",
+"",
+"F"
+],
+"202330": [
+"Gordon Hayward",
+"USA",
+"",
+"F"
+],
+"202331": [
+"Paul George",
+"USA",
+"",
+"F"
+],
+"202332": [
+"Cole Aldrich",
+"USA",
+"",
+"C"
+],
+"202334": [
+"Ed Davis",
+"USA",
+"",
+"C"
+],
+"202335": [
+"Patrick Patterson",
+"USA",
+"",
+"F"
+],
+"202337": [
+"Luke Babbitt",
+"USA",
+"",
+"F"
+],
+"202339": [
+"Eric Bledsoe",
+"USA",
+"",
+"G"
+],
+"202340": [
+"Avery Bradley",
+"USA",
+"",
+"G"
+],
+"202344": [
+"Trevor Booker",
+"USA",
+"",
+"F"
+],
+"202347": [
+"Quincy Pondexter",
+"USA",
+"",
+"F"
+],
+"202348": [
+"Jordan Crawford",
+"USA",
+"",
+"G"
+],
+"202355": [
+"Hassan Whiteside",
+"USA",
+"",
+"C"
+],
+"202357": [
+"Nemanja Bjelica",
+"Serbia",
+"rs",
+"F"
+],
+"202362": [
+"Lance Stephenson",
+"USA",
+"",
+"F"
+],
+"202379": [
+"Jeremy Evans",
+"USA",
+"",
+"F"
+],
+"202389": [
+"Timofey Mozgov",
+"Russia",
+"ru",
+"C"
+],
+"202391": [
+"Jeremy Lin",
+"USA",
+"",
+"G"
+],
+"202397": [
+"Ish Smith",
+"USA",
+"",
+"G"
+],
+"202498": [
+"Lance Thomas",
+"USA",
+"",
+"F"
+],
+"202681": [
+"Kyrie Irving",
+"Australia",
+"au",
+"G"
+],
+"202682": [
+"Derrick Williams",
+"USA",
+"",
+"F"
+],
+"202683": [
+"Enes Freedom",
+"Turkey",
+"tr",
+"C"
+],
+"202684": [
+"Tristan Thompson",
+"Canada",
+"ca",
+"C"
+],
+"202685": [
+"Jonas Valanciunas",
+"Lithuania",
+"lt",
+"C"
+],
+"202687": [
+"Bismack Biyombo",
+"DRC",
+"",
+"C"
+],
+"202688": [
+"Brandon Knight",
+"USA",
+"",
+"G"
+],
+"202689": [
+"Kemba Walker",
+"USA",
+"",
+"G"
+],
+"202690": [
+"Jimmer Fredette",
+"USA",
+"",
+"G"
+],
+"202691": [
+"Klay Thompson",
+"USA",
+"",
+"G"
+],
+"202692": [
+"Alec Burks",
+"USA",
+"",
+"G"
+],
+"202693": [
+"Markieff Morris",
+"USA",
+"",
+"F"
+],
+"202694": [
+"Marcus Morris Sr.",
+"USA",
+"",
+"F"
+],
+"202695": [
+"Kawhi Leonard",
+"USA",
+"",
+"F"
+],
+"202696": [
+"Nikola Vučević",
+"Montenegro",
+"me",
+"C"
+],
+"202697": [
+"Iman Shumpert",
+"USA",
+"",
+"G"
+],
+"202699": [
+"Tobias Harris",
+"USA",
+"",
+"F"
+],
+"202700": [
+"Donatas Motiejunas",
+"Lithuania",
+"lt",
+"F"
+],
+"202702": [
+"Kenneth Faried",
+"USA",
+"",
+"F"
+],
+"202703": [
+"Nikola Mirotic",
+"Montenegro",
+"me",
+"F"
+],
+"202704": [
+"Reggie Jackson",
+"USA",
+"",
+"G"
+],
+"202705": [
+"MarShon Brooks",
+"USA",
+"",
+"G"
+],
+"202709": [
+"Cory Joseph",
+"Canada",
+"ca",
+"G"
+],
+"202710": [
+"Jimmy Butler III",
+"USA",
+"",
+"F"
+],
+"202711": [
+"Bojan Bogdanovic",
+"Croatia",
+"hr",
+"F"
+],
+"202713": [
+"Kyle Singler",
+"USA",
+"",
+"F"
+],
+"202714": [
+"Shelvin Mack",
+"USA",
+"",
+"G"
+],
+"202718": [
+"Chandler Parsons",
+"USA",
+"",
+"F"
+],
+"202720": [
+"Jon Leuer",
+"USA",
+"",
+"F"
+],
+"202722": [
+"Davis Bertans",
+"Latvia",
+"lv",
+"F"
+],
+"202732": [
+"DeAndre Liggins",
+"USA",
+"",
+"G"
+],
+"202734": [
+"E'Twaun Moore",
+"USA",
+"",
+"G"
+],
+"202738": [
+"Isaiah Thomas",
+"USA",
+"",
+"G"
+],
+"202779": [
+"Dwight Buycks",
+"USA",
+"",
+"G"
+],
+"202918": [
+"Xavier Silas",
+"USA",
+"",
+"G"
+],
+"202933": [
+"Julyan Stone",
+"USA",
+"",
+"G"
+],
+"202951": [
+"Jeremy Pargo",
+"USA",
+"",
+"G"
+],
+"202954": [
+"Brad Wanamaker",
+"USA",
+"",
+"G"
+],
+"203076": [
+"Anthony Davis",
+"USA",
+"",
+"F"
+],
+"203077": [
+"Michael Kidd-Gilchrist",
+"USA",
+"",
+"F"
+],
+"203078": [
+"Bradley Beal",
+"USA",
+"",
+"G"
+],
+"203079": [
+"Dion Waiters",
+"USA",
+"",
+"G"
+],
+"203081": [
+"Damian Lillard",
+"USA",
+"",
+"G"
+],
+"203082": [
+"Terrence Ross",
+"USA",
+"",
+"G"
+],
+"203083": [
+"Andre Drummond",
+"USA",
+"",
+"C"
+],
+"203084": [
+"Harrison Barnes",
+"USA",
+"",
+"F"
+],
+"203085": [
+"Austin Rivers",
+"USA",
+"",
+"G"
+],
+"203086": [
+"Meyers Leonard",
+"USA",
+"",
+"F"
+],
+"203087": [
+"Jeremy Lamb",
+"USA",
+"",
+"G"
+],
+"203089": [
+"John Henson",
+"USA",
+"",
+"F"
+],
+"203090": [
+"Maurice Harkless",
+"USA",
+"",
+"F"
+],
+"203092": [
+"Tyler Zeller",
+"USA",
+"",
+"F"
+],
+"203093": [
+"Terrence Jones",
+"USA",
+"",
+"F"
+],
+"203095": [
+"Evan Fournier",
+"France",
+"fr",
+"G"
+],
+"203098": [
+"John Jenkins",
+"USA",
+"",
+"G"
+],
+"203101": [
+"Miles Plumlee",
+"USA",
+"",
+"C"
+],
+"203104": [
+"Marquis Teague",
+"USA",
+"",
+"G"
+],
+"203107": [
+"Tomas Satoransky",
+"Czech Republic",
+"cz",
+"G"
+],
+"203109": [
+"Jae Crowder",
+"USA",
+"",
+"F"
+],
+"203110": [
+"Draymond Green",
+"USA",
+"",
+"F"
+],
+"203112": [
+"Quincy Acy",
+"USA",
+"",
+"F"
+],
+"203114": [
+"Khris Middleton",
+"USA",
+"",
+"F"
+],
+"203115": [
+"Will Barton",
+"USA",
+"",
+"G"
+],
+"203118": [
+"Mike Scott",
+"USA",
+"",
+"F"
+],
+"203121": [
+"Darius Miller",
+"USA",
+"",
+"F"
+],
+"203124": [
+"Kyle O'Quinn",
+"USA",
+"",
+"C"
+],
+"203141": [
+"Mirza Teletovic",
+"Bosnia and Herzegovina",
+"",
+"F"
+],
+"203145": [
+"Kent Bazemore",
+"USA",
+"",
+"G"
+],
+"203159": [
+"Scott Machado",
+"USA",
+"",
+"G"
+],
+"203186": [
+"Willie Reed",
+"USA",
+"",
+"F"
+],
+"203200": [
+"Justin Holiday",
+"USA",
+"",
+"F"
+],
+"203210": [
+"JaMychal Green",
+"USA",
+"",
+"F"
+],
+"203263": [
+"James Nunnally",
+"USA",
+"",
+"F"
+],
+"203382": [
+"Aron Baynes",
+"Australia",
+"au",
+"C"
+],
+"203457": [
+"Nerlens Noel",
+"USA",
+"",
+"C"
+],
+"203458": [
+"Alex Len",
+"Ukraine",
+"ua",
+"C"
+],
+"203459": [
+"Allen Crabbe",
+"USA",
+"",
+"G"
+],
+"203460": [
+"Andre Roberson",
+"USA",
+"",
+"G"
+],
+"203463": [
+"Ben McLemore",
+"USA",
+"",
+"G"
+],
+"203464": [
+"Brandon Paul",
+"USA",
+"",
+"G"
+],
+"203468": [
+"CJ McCollum",
+"USA",
+"",
+"G"
+],
+"203469": [
+"Cody Zeller",
+"USA",
+"",
+"F"
+],
+"203471": [
+"Dennis Schröder",
+"Germany",
+"de",
+"G"
+],
+"203473": [
+"Dewayne Dedmon",
+"USA",
+"",
+"C"
+],
+"203474": [
+"DJ Stephens",
+"USA",
+"",
+"G"
+],
+"203476": [
+"Gorgui Dieng",
+"Senegal",
+"sn",
+"C"
+],
+"203477": [
+"Isaiah Canaan",
+"USA",
+"",
+"G"
+],
+"203481": [
+"Jeff Withey",
+"USA",
+"",
+"C"
+],
+"203482": [
+"Kelly Olynyk",
+"Canada",
+"ca",
+"F"
+],
+"203484": [
+"Kentavious Caldwell-Pope",
+"USA",
+"",
+"G"
+],
+"203485": [
+"Lorenzo Brown",
+"USA",
+"",
+"G"
+],
+"203486": [
+"Mason Plumlee",
+"USA",
+"",
+"F"
+],
+"203487": [
+"Michael Carter-Williams",
+"USA",
+"",
+"G"
+],
+"203488": [
+"Mike Muscala",
+"USA",
+"",
+"F"
+],
+"203489": [
+"Nate Wolters",
+"USA",
+"",
+"G"
+],
+"203490": [
+"Otto Porter Jr.",
+"USA",
+"",
+"F"
+],
+"203493": [
+"Reggie Bullock Jr.",
+"USA",
+"",
+"G"
+],
+"203496": [
+"Robert Covington",
+"USA",
+"",
+"F"
+],
+"203497": [
+"Rudy Gobert",
+"France",
+"fr",
+"C"
+],
+"203498": [
+"Shabazz Muhammad",
+"USA",
+"",
+"G"
+],
+"203499": [
+"Shane Larkin",
+"USA",
+"",
+"G"
+],
+"203500": [
+"Steven Adams",
+"New Zealand",
+"nz",
+"C"
+],
+"203501": [
+"Tim Hardaway Jr.",
+"USA",
+"",
+"G"
+],
+"203503": [
+"Tony Snell",
+"USA",
+"",
+"G"
+],
+"203504": [
+"Trey Burke",
+"USA",
+"",
+"G"
+],
+"203505": [
+"Vander Blue",
+"USA",
+"",
+"G"
+],
+"203506": [
+"Victor Oladipo",
+"USA",
+"",
+"G"
+],
+"203507": [
+"Giannis Antetokounmpo",
+"Greece",
+"gr",
+"F"
+],
+"203512": [
+"Lucas Nogueira",
+"Brazil",
+"br",
+"C"
+],
+"203516": [
+"James Ennis III",
+"USA",
+"",
+"F"
+],
+"203518": [
+"Alex Abrines",
+"Spain",
+"es",
+"G"
+],
+"203521": [
+"Matthew Dellavedova",
+"Australia",
+"au",
+"G"
+],
+"203524": [
+"Solomon Hill",
+"USA",
+"",
+"F"
+],
+"203526": [
+"Raul Neto",
+"Brazil",
+"br",
+"G"
+],
+"203530": [
+"Joffrey Lauvergne",
+"France",
+"fr",
+"C"
+],
+"203546": [
+"Ian Clark",
+"USA",
+"",
+"G"
+],
+"203552": [
+"Seth Curry",
+"USA",
+"",
+"G"
+],
+"203564": [
+"Kalin Lucas",
+"USA",
+"",
+"G"
+],
+"203580": [
+"Larry Drew II",
+"USA",
+"",
+"G"
+],
+"203584": [
+"Troy Daniels",
+"USA",
+"",
+"G"
+],
+"203585": [
+"Rodney McGruder",
+"USA",
+"",
+"G"
+],
+"203590": [
+"Trey McKinney-Jones",
+"USA",
+"",
+"G"
+],
+"203613": [
+"Jonathon Simmons",
+"USA",
+"",
+"F"
+],
+"203648": [
+"Thanasis Antetokounmpo",
+"Greece",
+"gr",
+"F"
+],
+"203658": [
+"Norvel Pelle",
+"Antigua and Barbuda",
+"",
+"C"
+],
+"203687": [
+"Reggie Hearn",
+"USA",
+"",
+"G"
+],
+"203705": [
+"Josh Magette",
+"USA",
+"",
+"G"
+],
+"203710": [
+"C.J. Williams",
+"USA",
+"",
+"G"
+],
+"203816": [
+"Scotty Hopson",
+"USA",
+"",
+"G"
+],
+"203894": [
+"Shabazz Napier",
+"USA",
+"",
+"G"
+],
+"203895": [
+"Jordan McRae",
+"USA",
+"",
+"G"
+],
+"203897": [
+"Zach LaVine",
+"USA",
+"",
+"G"
+],
+"203898": [
+"Tyler Ennis",
+"Canada",
+"ca",
+"G"
+],
+"203900": [
+"Markel Brown",
+"USA",
+"",
+"G"
+],
+"203901": [
+"Elfrid Payton",
+"USA",
+"",
+"G"
+],
+"203903": [
+"Jordan Clarkson",
+"USA",
+"",
+"G"
+],
+"203912": [
+"C.J. Wilcox",
+"USA",
+"",
+"G"
+],
+"203914": [
+"Gary Harris",
+"USA",
+"",
+"G"
+],
+"203915": [
+"Spencer Dinwiddie",
+"USA",
+"",
+"G"
+],
+"203917": [
+"Nik Stauskas",
+"Canada",
+"ca",
+"G"
+],
+"203918": [
+"Rodney Hood",
+"USA",
+"",
+"G"
+],
+"203920": [
+"Khem Birch",
+"Canada",
+"ca",
+"C"
+],
+"203922": [
+"Glenn Robinson III",
+"USA",
+"",
+"F"
+],
+"203923": [
+"James Young",
+"USA",
+"",
+"G"
+],
+"203924": [
+"Jerami Grant",
+"USA",
+"",
+"F"
+],
+"203925": [
+"Joe Harris",
+"USA",
+"",
+"G"
+],
+"203926": [
+"Doug McDermott",
+"USA",
+"",
+"F"
+],
+"203930": [
+"Sean Kilpatrick",
+"USA",
+"",
+"G"
+],
+"203932": [
+"Aaron Gordon",
+"USA",
+"",
+"F"
+],
+"203933": [
+"T.J. Warren",
+"USA",
+"",
+"F"
+],
+"203935": [
+"Marcus Smart",
+"USA",
+"",
+"G"
+],
+"203937": [
+"Kyle Anderson",
+"USA",
+"",
+"F"
+],
+"203939": [
+"Dwight Powell",
+"Canada",
+"ca",
+"F"
+],
+"203940": [
+"Adreian Payne",
+"USA",
+"",
+"F"
+],
+"203943": [
+"Noah Vonleh",
+"USA",
+"",
+"F"
+],
+"203944": [
+"Julius Randle",
+"USA",
+"",
+"F"
+],
+"203948": [
+"Johnny O'Bryant III",
+"USA",
+"",
+"F"
+],
+"203949": [
+"James Michael McAdoo",
+"USA",
+"",
+"F"
+],
+"203952": [
+"Andrew Wiggins",
+"Canada",
+"ca",
+"F"
+],
+"203953": [
+"Jabari Parker",
+"USA",
+"",
+"F"
+],
+"203954": [
+"Joel Embiid",
+"Cameroon",
+"cm",
+"C"
+],
+"203957": [
+"Dante Exum",
+"Australia",
+"au",
+"G"
+],
+"203960": [
+"JaKarr Sampson",
+"USA",
+"",
+"F"
+],
+"203961": [
+"Eric Moreland",
+"USA",
+"",
+"F"
+],
+"203962": [
+"Josh Huestis",
+"USA",
+"",
+"G"
+],
+"203966": [
+"Jamil Wilson",
+"USA",
+"",
+"F"
+],
+"203967": [
+"Dario Saric",
+"Croatia",
+"hr",
+"F"
+],
+"203991": [
+"Clint Capela",
+"Switzerland",
+"ch",
+"C"
+],
+"203992": [
+"Bogdan Bogdanović",
+"Serbia",
+"rs",
+"G"
+],
+"203994": [
+"Jusuf Nurkić",
+"Bosnia and Herzegovina",
+"",
+"C"
+],
+"203995": [
+"Vasilije Micic",
+"Serbia",
+"rs",
+"G"
+],
+"203998": [
+"Bruno Caboclo",
+"Brazil",
+"br",
+"F"
+],
+"203999": [
+"Nikola Jokić",
+"Serbia",
+"rs",
+"C"
+],
+"204001": [
+"Kristaps Porziņģis",
+"Latvia",
+"lv",
+"F"
+],
+"204020": [
+"Tyler Johnson",
+"USA",
+"",
+"G"
+],
+"204022": [
+"Jack Cooley",
+"USA",
+"",
+"C"
+],
+"204025": [
+"Tim Frazier",
+"USA",
+"",
+"G"
+],
+"204028": [
+"Tarik Black",
+"USA",
+"",
+"F"
+],
+"204037": [
+"Travis Wear",
+"USA",
+"",
+"F"
+],
+"204038": [
+"Langston Galloway",
+"USA",
+"",
+"G"
+],
+"204060": [
+"Joe Ingles",
+"Australia",
+"au",
+"F"
+],
+"204065": [
+"David Stockton",
+"USA",
+"",
+"G"
+],
+"204066": [
+"John Holland",
+"USA",
+"",
+"G"
+],
+"204067": [
+"Jarell Eddie",
+"USA",
+"",
+"G"
+],
+"204098": [
+"Xavier Munford",
+"USA",
+"",
+"G"
+],
+"204179": [
+"Omari Johnson",
+"Jamaica",
+"jm",
+"F"
+],
+"204222": [
+"Greg Whittington",
+"USA",
+"",
+"F"
+],
+"204456": [
+"T.J. McConnell",
+"USA",
+"",
+"G"
+],
+"1626143": [
+"Jahlil Okafor",
+"USA",
+"",
+"C"
+],
+"1626144": [
+"Emmanuel Mudiay",
+"Democratic Republic of the Congo",
+"",
+"G"
+],
+"1626145": [
+"Tyus Jones",
+"USA",
+"",
+"G"
+],
+"1626147": [
+"Justin Anderson",
+"USA",
+"",
+"F"
+],
+"1626148": [
+"Anthony Brown",
+"USA",
+"",
+"F"
+],
+"1626149": [
+"Montrezl Harrell",
+"USA",
+"",
+"F"
+],
+"1626150": [
+"Andrew Harrison",
+"USA",
+"",
+"G"
+],
+"1626151": [
+"Aaron Harrison",
+"USA",
+"",
+"G"
+],
+"1626153": [
+"Delon Wright",
+"USA",
+"",
+"G"
+],
+"1626154": [
+"RJ Hunter",
+"USA",
+"",
+"G"
+],
+"1626155": [
+"Sam Dekker",
+"USA",
+"",
+"F"
+],
+"1626156": [
+"D'Angelo Russell",
+"USA",
+"",
+"G"
+],
+"1626157": [
+"Karl-Anthony Towns",
+"USA",
+"",
+"C"
+],
+"1626158": [
+"Richaun Holmes",
+"USA",
+"",
+"F"
+],
+"1626159": [
+"Justise Winslow",
+"USA",
+"",
+"F"
+],
+"1626161": [
+"Willie Cauley-Stein",
+"USA",
+"",
+"C"
+],
+"1626162": [
+"Kelly Oubre Jr.",
+"USA",
+"",
+"F"
+],
+"1626163": [
+"Frank Kaminsky",
+"USA",
+"",
+"F"
+],
+"1626164": [
+"Devin Booker",
+"USA",
+"",
+"G"
+],
+"1626166": [
+"Cameron Payne",
+"USA",
+"",
+"G"
+],
+"1626167": [
+"Myles Turner",
+"USA",
+"",
+"C"
+],
+"1626168": [
+"Trey Lyles",
+"Canada",
+"ca",
+"F"
+],
+"1626169": [
+"Stanley Johnson",
+"USA",
+"",
+"F"
+],
+"1626170": [
+"Jerian Grant",
+"USA",
+"",
+"G"
+],
+"1626171": [
+"Bobby Portis",
+"USA",
+"",
+"F"
+],
+"1626172": [
+"Kevon Looney",
+"USA",
+"",
+"F"
+],
+"1626173": [
+"Rashad Vaughn",
+"USA",
+"",
+"G"
+],
+"1626174": [
+"Christian Wood",
+"USA",
+"",
+"F"
+],
+"1626175": [
+"Jordan Mickey",
+"USA",
+"",
+"C"
+],
+"1626177": [
+"Dakari Johnson",
+"USA",
+"",
+"C"
+],
+"1626178": [
+"Rondae Hollis-Jefferson",
+"USA",
+"",
+"F"
+],
+"1626179": [
+"Terry Rozier",
+"USA",
+"",
+"G"
+],
+"1626181": [
+"Norman Powell",
+"USA",
+"",
+"G"
+],
+"1626184": [
+"Chasson Randle",
+"USA",
+"",
+"G"
+],
+"1626185": [
+"Jarell Martin",
+"USA",
+"",
+"F"
+],
+"1626187": [
+"Michael Frazier II",
+"USA",
+"",
+"G"
+],
+"1626188": [
+"Quinn Cook",
+"USA",
+"",
+"G"
+],
+"1626191": [
+"Chris McCullough",
+"USA",
+"",
+"F"
+],
+"1626192": [
+"Pat Connaughton",
+"USA",
+"",
+"G"
+],
+"1626195": [
+"Willy Hernangomez",
+"Spain",
+"es",
+"C"
+],
+"1626196": [
+"Josh Richardson",
+"USA",
+"",
+"G"
+],
+"1626199": [
+"Darrun Hilliard",
+"USA",
+"",
+"G"
+],
+"1626202": [
+"Joe Young",
+"USA",
+"",
+"G"
+],
+"1626203": [
+"Treveon Graham",
+"USA",
+"",
+"G"
+],
+"1626204": [
+"Larry Nance Jr.",
+"USA",
+"",
+"F"
+],
+"1626205": [
+"Vincent Hunter",
+"USA",
+"",
+"F"
+],
+"1626208": [
+"Keifer Sykes",
+"USA",
+"",
+"G"
+],
+"1626209": [
+"Mario Hezonja",
+"Croatia",
+"hr",
+"F"
+],
+"1626210": [
+"Alan Williams",
+"USA",
+"",
+"F"
+],
+"1626220": [
+"Royce O'Neale",
+"USA",
+"",
+"F"
+],
+"1626224": [
+"Cedi Osman",
+"Turkey",
+"tr",
+"F"
+],
+"1626242": [
+"Luis Montero",
+"Dominican Republic",
+"do",
+"G"
+],
+"1626245": [
+"Cristiano Felicio",
+"Brazil",
+"br",
+"F"
+],
+"1626246": [
+"Boban Marjanovic",
+"Serbia",
+"rs",
+"C"
+],
+"1626253": [
+"Axel Toupane",
+"France",
+"fr",
+"G"
+],
+"1626257": [
+"Salah Mejri",
+"Tunisia",
+"tn",
+"C"
+],
+"1626259": [
+"Malcolm Miller",
+"USA",
+"",
+"G"
+],
+"1626296": [
+"Jordan Sibert",
+"USA",
+"",
+"G"
+],
+"1626643": [
+"Jacob Pullen",
+"USA",
+"",
+"G"
+],
+"1626780": [
+"Jonathan Gibson",
+"USA",
+"",
+"G"
+],
+"1627098": [
+"Malcolm Delaney",
+"USA",
+"",
+"G"
+],
+"1627215": [
+"Walt Lemon Jr.",
+"USA",
+"",
+"G"
+],
+"1627362": [
+"Briante Weber",
+"USA",
+"",
+"G"
+],
+"1627395": [
+"Julian Washburn",
+"USA",
+"",
+"F"
+],
+"1627732": [
+"Ben Simmons",
+"Australia",
+"au",
+"G"
+],
+"1627733": [
+"Dragan Bender",
+"Croatia",
+"hr",
+"F"
+],
+"1627734": [
+"Domantas Sabonis",
+"Lithuania",
+"lt",
+"F"
+],
+"1627735": [
+"Wade Baldwin IV",
+"USA",
+"",
+"G"
+],
+"1627736": [
+"Malik Beasley",
+"USA",
+"",
+"G"
+],
+"1627737": [
+"Marquese Chriss",
+"USA",
+"",
+"F"
+],
+"1627738": [
+"Deyonta Davis",
+"USA",
+"",
+"C"
+],
+"1627739": [
+"Kris Dunn",
+"USA",
+"",
+"G"
+],
+"1627740": [
+"Henry Ellenson",
+"USA",
+"",
+"F"
+],
+"1627741": [
+"Buddy Hield",
+"Bahamas",
+"bs",
+"G"
+],
+"1627742": [
+"Brandon Ingram",
+"USA",
+"",
+"F"
+],
+"1627743": [
+"Demetrius Jackson",
+"USA",
+"",
+"G"
+],
+"1627744": [
+"Brice Johnson",
+"USA",
+"",
+"F"
+],
+"1627745": [
+"Damian Jones",
+"USA",
+"",
+"C"
+],
+"1627746": [
+"Skal Labissiere",
+"Haiti",
+"ht",
+"F"
+],
+"1627747": [
+"Caris LeVert",
+"USA",
+"",
+"G"
+],
+"1627748": [
+"Thon Maker",
+"South Sudan",
+"ss",
+"F"
+],
+"1627749": [
+"Dejounte Murray",
+"USA",
+"",
+"G"
+],
+"1627750": [
+"Jamal Murray",
+"Canada",
+"ca",
+"G"
+],
+"1627751": [
+"Jakob Poeltl",
+"Austria",
+"at",
+"C"
+],
+"1627752": [
+"Taurean Prince",
+"USA",
+"",
+"F"
+],
+"1627753": [
+"Zhou Qi",
+"China",
+"cn",
+"F"
+],
+"1627755": [
+"Tyler Ulis",
+"USA",
+"",
+"G"
+],
+"1627756": [
+"Denzel Valentine",
+"USA",
+"",
+"G"
+],
+"1627758": [
+"Ron Baker",
+"USA",
+"",
+"G"
+],
+"1627759": [
+"Jaylen Brown",
+"USA",
+"",
+"G"
+],
+"1627760": [
+"Cat Barber",
+"USA",
+"",
+"G"
+],
+"1627761": [
+"DeAndre' Bembry",
+"USA",
+"",
+"G"
+],
+"1627762": [
+"Joel Bolomboy",
+"Ukraine",
+"ua",
+"F"
+],
+"1627763": [
+"Malcolm Brogdon",
+"USA",
+"",
+"G"
+],
+"1627767": [
+"Cheick Diallo",
+"Mali",
+"ml",
+"F"
+],
+"1627770": [
+"Kay Felder",
+"USA",
+"",
+"G"
+],
+"1627772": [
+"Daniel Hamilton",
+"USA",
+"",
+"G"
+],
+"1627774": [
+"Jake Layman",
+"USA",
+"",
+"F"
+],
+"1627775": [
+"Patrick McCaw",
+"USA",
+"",
+"G"
+],
+"1627777": [
+"Georges Niang",
+"USA",
+"",
+"F"
+],
+"1627778": [
+"Chinanu Onuaku",
+"USA",
+"",
+"C"
+],
+"1627779": [
+"Marcus Paige",
+"USA",
+"",
+"G"
+],
+"1627780": [
+"Gary Payton II",
+"USA",
+"",
+"G"
+],
+"1627781": [
+"Malachi Richardson",
+"USA",
+"",
+"G"
+],
+"1627782": [
+"Wayne Selden",
+"USA",
+"",
+"G"
+],
+"1627783": [
+"Pascal Siakam",
+"Cameroon",
+"cm",
+"F"
+],
+"1627784": [
+"Jarrod Uthoff",
+"USA",
+"",
+"F"
+],
+"1627785": [
+"Isaiah Whitehead",
+"USA",
+"",
+"G"
+],
+"1627786": [
+"Troy Williams",
+"USA",
+"",
+"F"
+],
+"1627788": [
+"Furkan Korkmaz",
+"Turkey",
+"tr",
+"G"
+],
+"1627789": [
+"Timothe Luwawu-Cabarrot",
+"France",
+"fr",
+"G"
+],
+"1627790": [
+"Ante Zizic",
+"Croatia",
+"hr",
+"C"
+],
+"1627812": [
+"Yogi Ferrell",
+"USA",
+"",
+"G"
+],
+"1627814": [
+"Damion Lee",
+"USA",
+"",
+"G"
+],
+"1627816": [
+"Alex Poythress",
+"USA",
+"",
+"F"
+],
+"1627817": [
+"Tim Quarterman",
+"USA",
+"",
+"G"
+],
+"1627819": [
+"Isaiah Taylor",
+"USA",
+"",
+"G"
+],
+"1627820": [
+"Tyrone Wallace",
+"USA",
+"",
+"G"
+],
+"1627821": [
+"James Webb III",
+"USA",
+"",
+"F"
+],
+"1627822": [
+"Petr Cornelie",
+"France",
+"fr",
+"F"
+],
+"1627823": [
+"Juancho Hernangomez",
+"Spain",
+"es",
+"F"
+],
+"1627824": [
+"Guerschon Yabusele",
+"France",
+"fr",
+"F"
+],
+"1627826": [
+"Ivica Zubac",
+"Croatia",
+"hr",
+"C"
+],
+"1627827": [
+"Dorian Finney-Smith",
+"USA",
+"",
+"F"
+],
+"1627832": [
+"Fred VanVleet",
+"USA",
+"",
+"G"
+],
+"1627834": [
+"Georgios Papagiannis",
+"Greece",
+"gr",
+"C"
+],
+"1627835": [
+"Paul Zipser",
+"Germany",
+"de",
+"F"
+],
+"1627846": [
+"Abdel Nader",
+"Egypt",
+"eg",
+"F"
+],
+"1627850": [
+"Marshall Plumlee",
+"USA",
+"",
+"C"
+],
+"1627851": [
+"Mindaugas Kuzminskas",
+"Lithuania",
+"lt",
+"F"
+],
+"1627852": [
+"Nicolas Brussino",
+"Argentina",
+"ar",
+"F"
+],
+"1627853": [
+"Ryan Arcidiacono",
+"USA",
+"",
+"G"
+],
+"1627854": [
+"Bryn Forbes",
+"USA",
+"",
+"G"
+],
+"1627855": [
+"Okaro White",
+"USA",
+"",
+"F"
+],
+"1627856": [
+"Matt Costello",
+"USA",
+"",
+"F"
+],
+"1627858": [
+"Kyle Collinsworth",
+"USA",
+"",
+"G"
+],
+"1627863": [
+"Danuel House Jr.",
+"USA",
+"",
+"F"
+],
+"1627866": [
+"Jameel Warney",
+"USA",
+"",
+"F"
+],
+"1627875": [
+"Marcus Georges-Hunt",
+"USA",
+"",
+"G"
+],
+"1627883": [
+"Jalen Jones",
+"USA",
+"",
+"F"
+],
+"1627884": [
+"Derrick Jones Jr.",
+"USA",
+"",
+"F"
+],
+"1627885": [
+"Shaquille Harrison",
+"USA",
+"",
+"G"
+],
+"1627936": [
+"Alex Caruso",
+"USA",
+"",
+"G"
+],
+"1627982": [
+"Josh Gray",
+"USA",
+"",
+"G"
+],
+"1627988": [
+"Myke Henry",
+"USA",
+"",
+"F"
+],
+"1628021": [
+"David Nwaba",
+"USA",
+"",
+"G"
+],
+"1628035": [
+"Alfonzo McKinnie",
+"USA",
+"",
+"F"
+],
+"1628070": [
+"Jordan Loyd",
+"USA",
+"",
+"G"
+],
+"1628221": [
+"Gabe York",
+"USA",
+"",
+"G"
+],
+"1628238": [
+"Paris Bass",
+"USA",
+"",
+"F"
+],
+"1628249": [
+"Mitchell Creek",
+"Australia",
+"au",
+"F"
+],
+"1628365": [
+"Markelle Fultz",
+"USA",
+"",
+"G"
+],
+"1628366": [
+"Lonzo Ball",
+"USA",
+"",
+"G"
+],
+"1628367": [
+"Josh Jackson",
+"USA",
+"",
+"G"
+],
+"1628368": [
+"De'Aaron Fox",
+"USA",
+"",
+"G"
+],
+"1628369": [
+"Jayson Tatum",
+"USA",
+"",
+"F"
+],
+"1628370": [
+"Malik Monk",
+"USA",
+"",
+"G"
+],
+"1628371": [
+"Jonathan Isaac",
+"USA",
+"",
+"F"
+],
+"1628372": [
+"Dennis Smith Jr.",
+"USA",
+"",
+"G"
+],
+"1628373": [
+"Frank Ntilikina",
+"France",
+"fr",
+"G"
+],
+"1628374": [
+"Lauri Markkanen",
+"Finland",
+"fi",
+"F"
+],
+"1628378": [
+"Donovan Mitchell",
+"USA",
+"",
+"G"
+],
+"1628379": [
+"Luke Kennard",
+"USA",
+"",
+"G"
+],
+"1628380": [
+"Zach Collins",
+"USA",
+"",
+"F"
+],
+"1628381": [
+"John Collins",
+"USA",
+"",
+"F"
+],
+"1628382": [
+"Justin Jackson",
+"USA",
+"",
+"F"
+],
+"1628383": [
+"Justin Patton",
+"USA",
+"",
+"C"
+],
+"1628384": [
+"OG Anunoby",
+"United Kingdom",
+"",
+"F"
+],
+"1628385": [
+"Harry Giles III",
+"USA",
+"",
+"F"
+],
+"1628386": [
+"Jarrett Allen",
+"USA",
+"",
+"C"
+],
+"1628387": [
+"Ike Anigbogu",
+"USA",
+"",
+"C"
+],
+"1628388": [
+"T.J. Leaf",
+"USA",
+"",
+"F"
+],
+"1628389": [
+"Bam Adebayo",
+"USA",
+"",
+"C"
+],
+"1628390": [
+"Terrance Ferguson",
+"USA",
+"",
+"G"
+],
+"1628391": [
+"D.J. Wilson",
+"USA",
+"",
+"F"
+],
+"1628392": [
+"Isaiah Hartenstein",
+"Germany",
+"de",
+"C"
+],
+"1628393": [
+"Jawun Evans",
+"USA",
+"",
+"G"
+],
+"1628394": [
+"Anžejs Pasečņiks",
+"Latvia",
+"lv",
+"C"
+],
+"1628395": [
+"Jordan Bell",
+"USA",
+"",
+"F"
+],
+"1628396": [
+"Tony Bradley",
+"USA",
+"",
+"C"
+],
+"1628397": [
+"Ivan Rabb",
+"USA",
+"",
+"F"
+],
+"1628398": [
+"Kyle Kuzma",
+"USA",
+"",
+"F"
+],
+"1628399": [
+"Tyler Lydon",
+"USA",
+"",
+"F"
+],
+"1628400": [
+"Semi Ojeleye",
+"USA",
+"",
+"F"
+],
+"1628401": [
+"Derrick White",
+"USA",
+"",
+"G"
+],
+"1628402": [
+"Frank Jackson",
+"USA",
+"",
+"G"
+],
+"1628403": [
+"Caleb Swanigan",
+"USA",
+"",
+"F"
+],
+"1628404": [
+"Josh Hart",
+"USA",
+"",
+"G"
+],
+"1628405": [
+"Johnathan Motley",
+"USA",
+"",
+"F"
+],
+"1628407": [
+"Dwayne Bacon",
+"USA",
+"",
+"G"
+],
+"1628408": [
+"PJ Dozier",
+"USA",
+"",
+"G"
+],
+"1628409": [
+"Alec Peters",
+"USA",
+"",
+"F"
+],
+"1628410": [
+"Edmond Sumner",
+"USA",
+"",
+"G"
+],
+"1628411": [
+"Wes Iwundu",
+"USA",
+"",
+"F"
+],
+"1628412": [
+"Frank Mason III",
+"USA",
+"",
+"G"
+],
+"1628413": [
+"Jonah Bolden",
+"Australia",
+"au",
+"F"
+],
+"1628414": [
+"Sindarius Thornwell",
+"USA",
+"",
+"G"
+],
+"1628415": [
+"Dillon Brooks",
+"Canada",
+"ca",
+"G"
+],
+"1628416": [
+"Tyler Dorsey",
+"USA",
+"",
+"G"
+],
+"1628417": [
+"Jaron Blossomgame",
+"USA",
+"",
+"F"
+],
+"1628418": [
+"Thomas Bryant",
+"USA",
+"",
+"C"
+],
+"1628419": [
+"Cameron Oliver",
+"USA",
+"",
+"F"
+],
+"1628420": [
+"Monte Morris",
+"USA",
+"",
+"G"
+],
+"1628421": [
+"Devin Robinson",
+"USA",
+"",
+"F"
+],
+"1628422": [
+"Damyean Dotson",
+"USA",
+"",
+"G"
+],
+"1628424": [
+"Kobi Simmons",
+"USA",
+"",
+"G"
+],
+"1628425": [
+"Sterling Brown",
+"USA",
+"",
+"G"
+],
+"1628426": [
+"Sasha Vezenkov",
+"Bulgaria",
+"bg",
+"F"
+],
+"1628427": [
+"Vlatko Cancar",
+"Slovenia",
+"si",
+"F"
+],
+"1628429": [
+"Charles Cooke",
+"USA",
+"",
+"G"
+],
+"1628430": [
+"Nigel Williams-Goss",
+"USA",
+"",
+"G"
+],
+"1628432": [
+"Davon Reed",
+"USA",
+"",
+"G"
+],
+"1628435": [
+"Chance Comanche",
+"USA",
+"",
+"C"
+],
+"1628436": [
+"Luke Kornet",
+"USA",
+"",
+"C"
+],
+"1628439": [
+"Isaiah Hicks",
+"USA",
+"",
+"F"
+],
+"1628443": [
+"Kadeem Allen",
+"USA",
+"",
+"G"
+],
+"1628444": [
+"Jabari Bird",
+"USA",
+"",
+"G"
+],
+"1628449": [
+"Chris Boucher",
+"Saint Lucia",
+"",
+"F"
+],
+"1628450": [
+"Eric Mika",
+"USA",
+"",
+"C"
+],
+"1628451": [
+"Jacob Wiley",
+"USA",
+"",
+"F"
+],
+"1628455": [
+"Mike James",
+"USA",
+"",
+"G"
+],
+"1628462": [
+"Milos Teodosic",
+"Serbia",
+"rs",
+"G"
+],
+"1628463": [
+"Tyler Cavanaugh",
+"USA",
+"",
+"F"
+],
+"1628464": [
+"Daniel Theis",
+"Germany",
+"de",
+"F"
+],
+"1628467": [
+"Maxi Kleber",
+"Germany",
+"de",
+"F"
+],
+"1628469": [
+"Antonio Blakeney",
+"USA",
+"",
+"G"
+],
+"1628470": [
+"Torrey Craig",
+"USA",
+"",
+"F"
+],
+"1628475": [
+"Matt Williams Jr.",
+"USA",
+"",
+"G"
+],
+"1628476": [
+"Derrick Walton Jr.",
+"USA",
+"",
+"G"
+],
+"1628492": [
+"Gian Clavell",
+"Puerto Rico",
+"pr",
+"G"
+],
+"1628493": [
+"Mangok Mathiang",
+"Australia",
+"au",
+"F"
+],
+"1628495": [
+"Milton Doyle",
+"USA",
+"",
+"G"
+],
+"1628499": [
+"Antonius Cleveland",
+"USA",
+"",
+"G"
+],
+"1628500": [
+"Ben Moore",
+"USA",
+"",
+"F"
+],
+"1628502": [
+"Nigel Hayes-Davis",
+"USA",
+"",
+"F"
+],
+"1628503": [
+"Jamel Artis",
+"USA",
+"",
+"G"
+],
+"1628504": [
+"Xavier Rathan-Mayes",
+"Canada",
+"ca",
+"G"
+],
+"1628505": [
+"Troy Caupain",
+"USA",
+"",
+"G"
+],
+"1628506": [
+"London Perrantes",
+"USA",
+"",
+"G"
+],
+"1628510": [
+"Andrew White III",
+"USA",
+"",
+"F"
+],
+"1628513": [
+"Naz Mitrou-Long",
+"Canada",
+"ca",
+"G"
+],
+"1628515": [
+"Isaiah Briscoe",
+"USA",
+"",
+"G"
+],
+"1628518": [
+"Amile Jefferson",
+"USA",
+"",
+"F"
+],
+"1628537": [
+"Jaylen Morris",
+"USA",
+"",
+"G"
+],
+"1628539": [
+"Mychal Mulder",
+"Canada",
+"ca",
+"G"
+],
+"1628571": [
+"Erik McCree",
+"USA",
+"",
+"F"
+],
+"1628578": [
+"Amida Brimah",
+"USA",
+"",
+"C"
+],
+"1628591": [
+"Craig Sword",
+"USA",
+"",
+"G"
+],
+"1628605": [
+"Dusty Hannahs",
+"USA",
+"",
+"G"
+],
+"1628656": [
+"Billy Garrett",
+"USA",
+"",
+"G"
+],
+"1628681": [
+"Rodney Purvis",
+"USA",
+"",
+"G"
+],
+"1628769": [
+"Tahjere McCall",
+"USA",
+"",
+"G"
+],
+"1628778": [
+"Paul Watson",
+"USA",
+"",
+"G"
+],
+"1628935": [
+"Aaron Jackson",
+"USA",
+"",
+"G"
+],
+"1628959": [
+"Rawle Alkins",
+"USA",
+"",
+"G"
+],
+"1628960": [
+"Grayson Allen",
+"USA",
+"",
+"G"
+],
+"1628961": [
+"Kostas Antetokounmpo",
+"Greece",
+"gr",
+"F"
+],
+"1628962": [
+"Udoka Azubuike",
+"Nigeria",
+"ng",
+"C"
+],
+"1628963": [
+"Marvin Bagley III",
+"USA",
+"",
+"F"
+],
+"1628964": [
+"Mo Bamba",
+"USA",
+"",
+"C"
+],
+"1628966": [
+"Keita Bates-Diop",
+"USA",
+"",
+"F"
+],
+"1628968": [
+"Brian Bowen II",
+"USA",
+"",
+"F"
+],
+"1628969": [
+"Mikal Bridges",
+"USA",
+"",
+"G"
+],
+"1628970": [
+"Miles Bridges",
+"USA",
+"",
+"F"
+],
+"1628971": [
+"Bruce Brown",
+"USA",
+"",
+"G"
+],
+"1628972": [
+"Troy Brown Jr.",
+"USA",
+"",
+"G"
+],
+"1628973": [
+"Jalen Brunson",
+"USA",
+"",
+"G"
+],
+"1628975": [
+"Jevon Carter",
+"USA",
+"",
+"G"
+],
+"1628976": [
+"Wendell Carter Jr.",
+"USA",
+"",
+"C"
+],
+"1628977": [
+"Hamidou Diallo",
+"USA",
+"",
+"G"
+],
+"1628978": [
+"Donte DiVincenzo",
+"USA",
+"",
+"G"
+],
+"1628979": [
+"Trevon Duval",
+"USA",
+"",
+"G"
+],
+"1628980": [
+"Jacob Evans",
+"USA",
+"",
+"G"
+],
+"1628981": [
+"Bruno Fernando",
+"Angola",
+"ao",
+"F"
+],
+"1628982": [
+"Melvin Frazier Jr.",
+"USA",
+"",
+"G"
+],
+"1628983": [
+"Shai Gilgeous-Alexander",
+"Canada",
+"ca",
+"G"
+],
+"1628984": [
+"Devonte' Graham",
+"USA",
+"",
+"G"
+],
+"1628985": [
+"Devon Hall",
+"USA",
+"",
+"G"
+],
+"1628987": [
+"Kevin Hervey",
+"USA",
+"",
+"F"
+],
+"1628988": [
+"Aaron Holiday",
+"USA",
+"",
+"G"
+],
+"1628989": [
+"Kevin Huerter",
+"USA",
+"",
+"G"
+],
+"1628990": [
+"Chandler Hutchison",
+"USA",
+"",
+"F"
+],
+"1628991": [
+"Jaren Jackson Jr.",
+"USA",
+"",
+"F"
+],
+"1628993": [
+"Alize Johnson",
+"USA",
+"",
+"F"
+],
+"1628994": [
+"George King",
+"USA",
+"",
+"F"
+],
+"1628995": [
+"Kevin Knox II",
+"USA",
+"",
+"F"
+],
+"1628997": [
+"Caleb Martin",
+"USA",
+"",
+"F"
+],
+"1628998": [
+"Cody Martin",
+"USA",
+"",
+"F"
+],
+"1628999": [
+"Yante Maten",
+"USA",
+"",
+"F"
+],
+"1629001": [
+"De'Anthony Melton",
+"USA",
+"",
+"G"
+],
+"1629002": [
+"Chimezie Metu",
+"USA",
+"",
+"F"
+],
+"1629003": [
+"Shake Milton",
+"USA",
+"",
+"G"
+],
+"1629004": [
+"Svi Mykhailiuk",
+"Ukraine",
+"ua",
+"G"
+],
+"1629005": [
+"Malik Newman",
+"USA",
+"",
+"G"
+],
+"1629006": [
+"Josh Okogie",
+"Nigeria",
+"ng",
+"G"
+],
+"1629007": [
+"Jontay Porter",
+"USA",
+"",
+"C"
+],
+"1629008": [
+"Michael Porter Jr.",
+"USA",
+"",
+"F"
+],
+"1629010": [
+"Jerome Robinson",
+"USA",
+"",
+"G"
+],
+"1629011": [
+"Mitchell Robinson",
+"USA",
+"",
+"C"
+],
+"1629012": [
+"Collin Sexton",
+"USA",
+"",
+"G"
+],
+"1629013": [
+"Landry Shamet",
+"USA",
+"",
+"G"
+],
+"1629014": [
+"Anfernee Simons",
+"USA",
+"",
+"G"
+],
+"1629015": [
+"Zhaire Smith",
+"USA",
+"",
+"G"
+],
+"1629016": [
+"Omari Spellman",
+"USA",
+"",
+"F"
+],
+"1629017": [
+"Khyri Thomas",
+"USA",
+"",
+"G"
+],
+"1629018": [
+"Gary Trent Jr.",
+"USA",
+"",
+"G"
+],
+"1629019": [
+"Allonzo Trier",
+"USA",
+"",
+"G"
+],
+"1629020": [
+"Jarred Vanderbilt",
+"USA",
+"",
+"F"
+],
+"1629021": [
+"Moritz Wagner",
+"Germany",
+"de",
+"F"
+],
+"1629022": [
+"Lonnie Walker IV",
+"USA",
+"",
+"G"
+],
+"1629023": [
+"P.J. Washington",
+"USA",
+"",
+"F"
+],
+"1629026": [
+"Kenrich Williams",
+"USA",
+"",
+"G"
+],
+"1629027": [
+"Trae Young",
+"USA",
+"",
+"G"
+],
+"1629028": [
+"Deandre Ayton",
+"Bahamas",
+"bs",
+"C"
+],
+"1629029": [
+"Luka Dončić",
+"Slovenia",
+"si",
+"F"
+],
+"1629033": [
+"Theo Pinson",
+"USA",
+"",
+"G"
+],
+"1629034": [
+"Ray Spalding",
+"USA",
+"",
+"F"
+],
+"1629035": [
+"Carsen Edwards",
+"USA",
+"",
+"G"
+],
+"1629044": [
+"Shamorie Ponds",
+"USA",
+"",
+"G"
+],
+"1629045": [
+"Bonzie Colson",
+"USA",
+"",
+"F"
+],
+"1629048": [
+"Goga Bitadze",
+"Georgia",
+"",
+"C"
+],
+"1629052": [
+"Oshae Brissett",
+"Canada",
+"ca",
+"F"
+],
+"1629053": [
+"Vincent Edwards",
+"USA",
+"",
+"F"
+],
+"1629055": [
+"Donte Grantham",
+"USA",
+"",
+"F"
+],
+"1629056": [
+"Terence Davis",
+"USA",
+"",
+"G"
+],
+"1629057": [
+"Robert Williams III",
+"USA",
+"",
+"C"
+],
+"1629058": [
+"Dzanan Musa",
+"Bosnia and Herzegovina",
+"",
+"G"
+],
+"1629059": [
+"Elie Okobo",
+"France",
+"fr",
+"F"
+],
+"1629060": [
+"Rui Hachimura",
+"Japan",
+"jp",
+"F"
+],
+"1629061": [
+"Deng Adel",
+"South Sudan",
+"ss",
+"F"
+],
+"1629065": [
+"Ky Bowman",
+"USA",
+"",
+"G"
+],
+"1629066": [
+"Rodions Kurucs",
+"Latvia",
+"lv",
+"F"
+],
+"1629067": [
+"Isaac Bonga",
+"Germany",
+"de",
+"G"
+],
+"1629076": [
+"Tyler Cook",
+"USA",
+"",
+"F"
+],
+"1629083": [
+"Arnoldas Kulboka",
+"Lithuania",
+"lt",
+"F"
+],
+"1629091": [
+"Elijah Bryant",
+"USA",
+"",
+"G"
+],
+"1629093": [
+"Tyler Davis",
+"USA",
+"",
+"C"
+],
+"1629094": [
+"Marcus Derrickson",
+"USA",
+"",
+"F"
+],
+"1629098": [
+"Jack McVeigh",
+"Australia",
+"au",
+"G"
+],
+"1629102": [
+"Brandon Sampson",
+"USA",
+"",
+"G"
+],
+"1629103": [
+"Kelan Martin",
+"USA",
+"",
+"F"
+],
+"1629109": [
+"Gary Clark",
+"USA",
+"",
+"F"
+],
+"1629111": [
+"Jock Landale",
+"Australia",
+"au",
+"C"
+],
+"1629116": [
+"Angel Delgado",
+"Dominican Republic",
+"do",
+"C"
+],
+"1629117": [
+"Wenyen Gabriel",
+"South Sudan",
+"ss",
+"F"
+],
+"1629118": [
+"Thomas Welsh",
+"USA",
+"",
+"C"
+],
+"1629121": [
+"Jaylen Adams",
+"USA",
+"",
+"G"
+],
+"1629122": [
+"J.P. Macura",
+"USA",
+"",
+"G"
+],
+"1629123": [
+"Jared Terrell",
+"USA",
+"",
+"G"
+],
+"1629126": [
+"Deonte Burton",
+"USA",
+"",
+"G"
+],
+"1629130": [
+"Duncan Robinson",
+"USA",
+"",
+"F"
+],
+"1629133": [
+"Daryl Macon",
+"USA",
+"",
+"G"
+],
+"1629134": [
+"Kendrick Nunn",
+"USA",
+"",
+"G"
+],
+"1629139": [
+"Yuta Watanabe",
+"Japan",
+"jp",
+"G"
+],
+"1629140": [
+"Johnathan Williams",
+"USA",
+"",
+"F"
+],
+"1629147": [
+"Joe Chealey",
+"USA",
+"",
+"G"
+],
+"1629150": [
+"Emanuel Terry",
+"USA",
+"",
+"F"
+],
+"1629151": [
+"Ryan Broekhoff",
+"Australia",
+"au",
+"G"
+],
+"1629152": [
+"DeVaughn Akoon-Purcell",
+"Trinidad and Tobago",
+"",
+"G"
+],
+"1629155": [
+"Zach Lofton",
+"USA",
+"",
+"G"
+],
+"1629162": [
+"Jordan McLaughlin",
+"USA",
+"",
+"G"
+],
+"1629164": [
+"Brandon Goodwin",
+"USA",
+"",
+"G"
+],
+"1629168": [
+"BJ Johnson",
+"USA",
+"",
+"F"
+],
+"1629185": [
+"Chris Chiozza",
+"USA",
+"",
+"G"
+],
+"1629203": [
+"Jemerrio Jones",
+"USA",
+"",
+"F"
+],
+"1629216": [
+"Gabe Vincent",
+"USA",
+"",
+"G"
+],
+"1629232": [
+"Kaiser Gates",
+"USA",
+"",
+"F"
+],
+"1629234": [
+"Drew Eubanks",
+"USA",
+"",
+"F"
+],
+"1629244": [
+"Cam Reynolds",
+"USA",
+"",
+"G"
+],
+"1629308": [
+"Juan Toscano-Anderson",
+"USA",
+"",
+"F"
+],
+"1629309": [
+"Trayvon Palmer",
+"USA",
+"",
+"G"
+],
+"1629312": [
+"Haywood Highsmith",
+"USA",
+"",
+"F"
+],
+"1629346": [
+"Alen Smailagic",
+"Serbia",
+"rs",
+"F"
+],
+"1629353": [
+"Isaac Humphries",
+"Australia",
+"au",
+"C"
+],
+"1629541": [
+"Dairis Bertans",
+"Latvia",
+"lv",
+"G"
+],
+"1629597": [
+"Zylan Cheatham",
+"USA",
+"",
+"F"
+],
+"1629598": [
+"Chris Clemons",
+"USA",
+"",
+"G"
+],
+"1629599": [
+"Amir Coffey",
+"USA",
+"",
+"G"
+],
+"1629600": [
+"Jarron Cumberland",
+"USA",
+"",
+"G"
+],
+"1629602": [
+"Javin DeLaurier",
+"USA",
+"",
+"C"
+],
+"1629603": [
+"Mamadi Diakite",
+"Guinea",
+"gn",
+"F"
+],
+"1629604": [
+"CJ Elleby",
+"USA",
+"",
+"F"
+],
+"1629605": [
+"Tacko Fall",
+"Senegal",
+"sn",
+"C"
+],
+"1629606": [
+"Robert Franks",
+"USA",
+"",
+"F"
+],
+"1629607": [
+"Jared Harper",
+"USA",
+"",
+"G"
+],
+"1629608": [
+"Dewan Hernandez",
+"USA",
+"",
+"C"
+],
+"1629610": [
+"DaQuan Jeffries",
+"USA",
+"",
+"G"
+],
+"1629611": [
+"Terance Mann",
+"USA",
+"",
+"G"
+],
+"1629614": [
+"Andrew Nembhard",
+"Canada",
+"ca",
+"G"
+],
+"1629617": [
+"Reggie Perry",
+"USA",
+"",
+"F"
+],
+"1629618": [
+"Jalen Pickett",
+"USA",
+"",
+"G"
+],
+"1629619": [
+"Myles Powell",
+"USA",
+"",
+"G"
+],
+"1629620": [
+"Justin Robinson",
+"USA",
+"",
+"G"
+],
+"1629621": [
+"Marial Shayok",
+"Canada",
+"ca",
+"G"
+],
+"1629622": [
+"Max Strus",
+"USA",
+"",
+"G"
+],
+"1629623": [
+"Lindell Wigginton",
+"Canada",
+"ca",
+"G"
+],
+"1629625": [
+"Justin Wright-Foreman",
+"USA",
+"",
+"G"
+],
+"1629626": [
+"Bol Bol",
+"Sudan",
+"",
+"C"
+],
+"1629627": [
+"Zion Williamson",
+"USA",
+"",
+"F"
+],
+"1629628": [
+"RJ Barrett",
+"Canada",
+"ca",
+"F"
+],
+"1629629": [
+"Cam Reddish",
+"USA",
+"",
+"F"
+],
+"1629630": [
+"Ja Morant",
+"USA",
+"",
+"G"
+],
+"1629631": [
+"De'Andre Hunter",
+"USA",
+"",
+"F"
+],
+"1629632": [
+"Coby White",
+"USA",
+"",
+"G"
+],
+"1629633": [
+"Jarrett Culver",
+"USA",
+"",
+"G"
+],
+"1629634": [
+"Brandon Clarke",
+"Canada",
+"ca",
+"F"
+],
+"1629635": [
+"Sekou Doumbouya",
+"France",
+"fr",
+"F"
+],
+"1629636": [
+"Darius Garland",
+"USA",
+"",
+"G"
+],
+"1629637": [
+"Jaxson Hayes",
+"USA",
+"",
+"C"
+],
+"1629638": [
+"Nickeil Alexander-Walker",
+"Canada",
+"ca",
+"G"
+],
+"1629639": [
+"Tyler Herro",
+"USA",
+"",
+"G"
+],
+"1629640": [
+"Keldon Johnson",
+"USA",
+"",
+"F"
+],
+"1629641": [
+"Romeo Langford",
+"USA",
+"",
+"G"
+],
+"1629642": [
+"Nassir Little",
+"USA",
+"",
+"F"
+],
+"1629643": [
+"Chuma Okeke",
+"USA",
+"",
+"F"
+],
+"1629644": [
+"KZ Okpala",
+"USA",
+"",
+"F"
+],
+"1629645": [
+"Kevin Porter Jr.",
+"USA",
+"",
+"G"
+],
+"1629646": [
+"Charles Bassey",
+"Nigeria",
+"ng",
+"F"
+],
+"1629647": [
+"Darius Bazley",
+"USA",
+"",
+"F"
+],
+"1629648": [
+"Jordan Bone",
+"USA",
+"",
+"G"
+],
+"1629649": [
+"Ignas Brazdeikis",
+"Canada",
+"ca",
+"F"
+],
+"1629650": [
+"Moses Brown",
+"USA",
+"",
+"C"
+],
+"1629651": [
+"Nic Claxton",
+"USA",
+"",
+"C"
+],
+"1629652": [
+"Luguentz Dort",
+"Canada",
+"ca",
+"G"
+],
+"1629653": [
+"Devon Dotson",
+"USA",
+"",
+"G"
+],
+"1629655": [
+"Daniel Gafford",
+"USA",
+"",
+"F"
+],
+"1629656": [
+"Quentin Grimes",
+"USA",
+"",
+"G"
+],
+"1629657": [
+"Kyle Guy",
+"USA",
+"",
+"G"
+],
+"1629658": [
+"Jaylen Hoard",
+"France",
+"fr",
+"F"
+],
+"1629659": [
+"Talen Horton-Tucker",
+"USA",
+"",
+"G"
+],
+"1629660": [
+"Ty Jerome",
+"USA",
+"",
+"G"
+],
+"1629661": [
+"Cameron Johnson",
+"USA",
+"",
+"F"
+],
+"1629662": [
+"Mfiondu Kabengele",
+"Canada",
+"ca",
+"C"
+],
+"1629663": [
+"Louis King",
+"USA",
+"",
+"F"
+],
+"1629665": [
+"Jalen Lecque",
+"USA",
+"",
+"G"
+],
+"1629667": [
+"Jalen McDaniels",
+"USA",
+"",
+"F"
+],
+"1629668": [
+"Zach Norvell Jr.",
+"USA",
+"",
+"G"
+],
+"1629669": [
+"Jaylen Nowell",
+"USA",
+"",
+"G"
+],
+"1629670": [
+"Jordan Nwora",
+"USA",
+"",
+"F"
+],
+"1629671": [
+"Miye Oni",
+"USA",
+"",
+"G"
+],
+"1629672": [
+"Eric Paschall",
+"USA",
+"",
+"F"
+],
+"1629673": [
+"Jordan Poole",
+"USA",
+"",
+"G"
+],
+"1629674": [
+"Neemias Queta",
+"Portugal",
+"pt",
+"C"
+],
+"1629675": [
+"Naz Reid",
+"USA",
+"",
+"C"
+],
+"1629676": [
+"Isaiah Roby",
+"USA",
+"",
+"F"
+],
+"1629677": [
+"Luka Samanic",
+"Croatia",
+"hr",
+"F"
+],
+"1629678": [
+"Admiral Schofield",
+"United Kingdom",
+"",
+"F"
+],
+"1629680": [
+"Matisse Thybulle",
+"USA",
+"",
+"G"
+],
+"1629681": [
+"Killian Tillie",
+"France",
+"fr",
+"F"
+],
+"1629682": [
+"Tremont Waters",
+"USA",
+"",
+"G"
+],
+"1629683": [
+"Quinndary Weatherspoon",
+"USA",
+"",
+"G"
+],
+"1629684": [
+"Grant Williams",
+"USA",
+"",
+"F"
+],
+"1629685": [
+"Dylan Windler",
+"USA",
+"",
+"G"
+],
+"1629686": [
+"Deividas Sirvydis",
+"Lithuania",
+"lt",
+"F"
+],
+"1629690": [
+"Adam Mokoka",
+"France",
+"fr",
+"G"
+],
+"1629712": [
+"Didi Louzada",
+"Brazil",
+"br",
+"G"
+],
+"1629713": [
+"Justin James",
+"USA",
+"",
+"G"
+],
+"1629714": [
+"Jarrell Brantley",
+"USA",
+"",
+"F"
+],
+"1629716": [
+"Marques Bolden",
+"USA",
+"",
+"C"
+],
+"1629717": [
+"Armoni Brooks",
+"USA",
+"",
+"G"
+],
+"1629718": [
+"Charlie Brown Jr.",
+"USA",
+"",
+"G"
+],
+"1629719": [
+"Devontae Cacok",
+"USA",
+"",
+"F"
+],
+"1629723": [
+"John Konchar",
+"USA",
+"",
+"G"
+],
+"1629724": [
+"Vic Law",
+"USA",
+"",
+"F"
+],
+"1629725": [
+"Jeremiah Martin",
+"USA",
+"",
+"G"
+],
+"1629726": [
+"Garrison Mathews",
+"USA",
+"",
+"G"
+],
+"1629729": [
+"Josh Reaves",
+"USA",
+"",
+"G"
+],
+"1629730": [
+"Rayjon Tucker",
+"USA",
+"",
+"G"
+],
+"1629731": [
+"Dean Wade",
+"USA",
+"",
+"F"
+],
+"1629734": [
+"Kyle Alexander",
+"Canada",
+"ca",
+"F"
+],
+"1629735": [
+"Chris Silva",
+"Gabon",
+"ga",
+"F"
+],
+"1629738": [
+"Vincent Poirier",
+"France",
+"fr",
+"C"
+],
+"1629739": [
+"William Howard",
+"France",
+"fr",
+"F"
+],
+"1629740": [
+"Nicolo Melli",
+"Italy",
+"it",
+"F"
+],
+"1629741": [
+"Marko Guduric",
+"Serbia",
+"rs",
+"G"
+],
+"1629742": [
+"Stanton Kidd",
+"USA",
+"",
+"F"
+],
+"1629743": [
+"Donta Hall",
+"USA",
+"",
+"F"
+],
+"1629744": [
+"Matt Thomas",
+"USA",
+"",
+"G"
+],
+"1629745": [
+"Tariq Owens",
+"USA",
+"",
+"F"
+],
+"1629750": [
+"Javonte Green",
+"USA",
+"",
+"G"
+],
+"1629751": [
+"Dakota Mathias",
+"USA",
+"",
+"G"
+],
+"1629752": [
+"Juwan Morgan",
+"USA",
+"",
+"F"
+],
+"1629755": [
+"Hassani Gravett",
+"USA",
+"",
+"G"
+],
+"1629760": [
+"Matt Mooney",
+"USA",
+"",
+"G"
+],
+"1629783": [
+"Shaq Buchanan",
+"USA",
+"",
+"G"
+],
+"1629788": [
+"Tyler Hall",
+"USA",
+"",
+"G"
+],
+"1629833": [
+"Keljin Blevins",
+"USA",
+"",
+"G"
+],
+"1629873": [
+"Jaysean Paige",
+"USA",
+"",
+"G"
+],
+"1629875": [
+"Xavier Moon",
+"USA",
+"",
+"G"
+],
+"1629958": [
+"Ahmad Caver",
+"USA",
+"",
+"G"
+],
+"1629962": [
+"Devin Cannady",
+"USA",
+"",
+"G"
+],
+"1630162": [
+"Anthony Edwards",
+"USA",
+"",
+"G"
+],
+"1630163": [
+"LaMelo Ball",
+"USA",
+"",
+"G"
+],
+"1630164": [
+"James Wiseman",
+"USA",
+"",
+"C"
+],
+"1630165": [
+"Killian Hayes",
+"France",
+"fr",
+"G"
+],
+"1630166": [
+"Deni Avdija",
+"Israel",
+"il",
+"F"
+],
+"1630167": [
+"Obi Toppin",
+"USA",
+"",
+"F"
+],
+"1630168": [
+"Onyeka Okongwu",
+"USA",
+"",
+"F"
+],
+"1630169": [
+"Tyrese Haliburton",
+"USA",
+"",
+"G"
+],
+"1630170": [
+"Devin Vassell",
+"USA",
+"",
+"G"
+],
+"1630171": [
+"Isaac Okoro",
+"USA",
+"",
+"F"
+],
+"1630172": [
+"Patrick Williams",
+"USA",
+"",
+"F"
+],
+"1630173": [
+"Precious Achiuwa",
+"Nigeria",
+"ng",
+"F"
+],
+"1630174": [
+"Aaron Nesmith",
+"USA",
+"",
+"G"
+],
+"1630175": [
+"Cole Anthony",
+"USA",
+"",
+"G"
+],
+"1630176": [
+"Vernon Carey Jr.",
+"USA",
+"",
+"C"
+],
+"1630177": [
+"Theo Maledon",
+"France",
+"fr",
+"G"
+],
+"1630178": [
+"Tyrese Maxey",
+"USA",
+"",
+"G"
+],
+"1630179": [
+"Tyrell Terry",
+"USA",
+"",
+"G"
+],
+"1630180": [
+"Saddiq Bey",
+"USA",
+"",
+"F"
+],
+"1630181": [
+"R.J. Hampton",
+"USA",
+"",
+"G"
+],
+"1630182": [
+"Josh Green",
+"Australia",
+"au",
+"G"
+],
+"1630183": [
+"Jaden McDaniels",
+"USA",
+"",
+"F"
+],
+"1630184": [
+"Kira Lewis Jr.",
+"USA",
+"",
+"G"
+],
+"1630185": [
+"Nico Mannion",
+"Italy",
+"it",
+"G"
+],
+"1630186": [
+"Jahmi'us Ramsey",
+"USA",
+"",
+"G"
+],
+"1630187": [
+"Daniel Oturu",
+"USA",
+"",
+"C"
+],
+"1630188": [
+"Jalen Smith",
+"USA",
+"",
+"F"
+],
+"1630189": [
+"Tyler Bey",
+"USA",
+"",
+"F"
+],
+"1630190": [
+"Elijah Hughes",
+"USA",
+"",
+"G"
+],
+"1630191": [
+"Isaiah Stewart",
+"USA",
+"",
+"F"
+],
+"1630192": [
+"Zeke Nnaji",
+"USA",
+"",
+"F"
+],
+"1630193": [
+"Immanuel Quickley",
+"USA",
+"",
+"G"
+],
+"1630194": [
+"Paul Reed",
+"USA",
+"",
+"F"
+],
+"1630195": [
+"Leandro Bolmaro",
+"Argentina",
+"ar",
+"F"
+],
+"1630196": [
+"Filip Petrusev",
+"Serbia",
+"rs",
+"C"
+],
+"1630197": [
+"Aleksej Pokusevski",
+"Serbia",
+"rs",
+"F"
+],
+"1630198": [
+"Isaiah Joe",
+"USA",
+"",
+"G"
+],
+"1630199": [
+"Cassius Stanley",
+"USA",
+"",
+"G"
+],
+"1630200": [
+"Tre Jones",
+"USA",
+"",
+"G"
+],
+"1630201": [
+"Malachi Flynn",
+"USA",
+"",
+"G"
+],
+"1630202": [
+"Payton Pritchard",
+"USA",
+"",
+"G"
+],
+"1630203": [
+"Grant Riller",
+"USA",
+"",
+"G"
+],
+"1630204": [
+"Ashton Hagans",
+"USA",
+"",
+"G"
+],
+"1630205": [
+"Lamar Stevens",
+"USA",
+"",
+"F"
+],
+"1630206": [
+"Jay Scrubb",
+"USA",
+"",
+"G"
+],
+"1630207": [
+"Nate Hinton",
+"USA",
+"",
+"G"
+],
+"1630208": [
+"Nick Richards",
+"Jamaica",
+"jm",
+"C"
+],
+"1630209": [
+"Omer Yurtseven",
+"Turkey",
+"tr",
+"C"
+],
+"1630210": [
+"Markus Howard",
+"USA",
+"",
+"G"
+],
+"1630211": [
+"Karim Mane",
+"Senegal",
+"sn",
+"G"
+],
+"1630214": [
+"Xavier Tillman",
+"USA",
+"",
+"F"
+],
+"1630215": [
+"Jared Butler",
+"USA",
+"",
+"G"
+],
+"1630216": [
+"Cassius Winston",
+"USA",
+"",
+"G"
+],
+"1630217": [
+"Desmond Bane",
+"USA",
+"",
+"G"
+],
+"1630218": [
+"Robert Woodard II",
+"USA",
+"",
+"F"
+],
+"1630219": [
+"Skylar Mays",
+"USA",
+"",
+"G"
+],
+"1630221": [
+"Josh Hall",
+"USA",
+"",
+"F"
+],
+"1630222": [
+"Mason Jones",
+"USA",
+"",
+"G"
+],
+"1630223": [
+"Jalen Harris",
+"USA",
+"",
+"G"
+],
+"1630224": [
+"Jalen Green",
+"USA",
+"",
+"G"
+],
+"1630225": [
+"Isaiah Todd",
+"USA",
+"",
+"F"
+],
+"1630227": [
+"Daishen Nix",
+"USA",
+"",
+"G"
+],
+"1630228": [
+"Jonathan Kuminga",
+"DRC",
+"",
+"F"
+],
+"1630230": [
+"Naji Marshall",
+"USA",
+"",
+"F"
+],
+"1630231": [
+"KJ Martin",
+"USA",
+"",
+"F"
+],
+"1630233": [
+"Nathan Knight",
+"USA",
+"",
+"F"
+],
+"1630234": [
+"Ty-Shon Alexander",
+"USA",
+"",
+"G"
+],
+"1630235": [
+"Trent Forrest",
+"USA",
+"",
+"G"
+],
+"1630237": [
+"Anthony Lamb",
+"USA",
+"",
+"F"
+],
+"1630238": [
+"Malik Fitts",
+"USA",
+"",
+"F"
+],
+"1630240": [
+"Saben Lee",
+"USA",
+"",
+"G"
+],
+"1630241": [
+"Sam Merrill",
+"USA",
+"",
+"G"
+],
+"1630243": [
+"Trevelin Queen",
+"USA",
+"",
+"G"
+],
+"1630245": [
+"Ayo Dosunmu",
+"USA",
+"",
+"G"
+],
+"1630249": [
+"Vít Krejčí",
+"Czech Republic",
+"cz",
+"G"
+],
+"1630250": [
+"Marko Simonovic",
+"Montenegro",
+"me",
+"C"
+],
+"1630253": [
+"Sean McDermott",
+"USA",
+"",
+"F"
+],
+"1630256": [
+"Jae'Sean Tate",
+"USA",
+"",
+"F"
+],
+"1630257": [
+"Jon Teske",
+"USA",
+"",
+"C"
+],
+"1630259": [
+"Jordan Ford",
+"USA",
+"",
+"G"
+],
+"1630264": [
+"Anthony Gill",
+"USA",
+"",
+"F"
+],
+"1630266": [
+"Will Magnay",
+"Australia",
+"au",
+"C"
+],
+"1630267": [
+"Facundo Campazzo",
+"Argentina",
+"ar",
+"G"
+],
+"1630268": [
+"Nate Darling",
+"Canada",
+"ca",
+"G"
+],
+"1630270": [
+"Xavier Sneed",
+"USA",
+"",
+"F"
+],
+"1630271": [
+"Brodric Thomas",
+"USA",
+"",
+"G"
+],
+"1630273": [
+"Freddie Gillespie",
+"USA",
+"",
+"F"
+],
+"1630278": [
+"Ade Murkey",
+"USA",
+"",
+"G"
+],
+"1630283": [
+"Kylor Kelley",
+"USA",
+"",
+"C"
+],
+"1630284": [
+"Kevon Harris",
+"USA",
+"",
+"G"
+],
+"1630285": [
+"Zavier Simpson",
+"USA",
+"",
+"G"
+],
+"1630286": [
+"Trevon Scott",
+"USA",
+"",
+"F"
+],
+"1630288": [
+"Jeff Dowtin Jr.",
+"USA",
+"",
+"G"
+],
+"1630296": [
+"Braxton Key",
+"USA",
+"",
+"F"
+],
+"1630306": [
+"Rob Edwards",
+"USA",
+"",
+"G"
+],
+"1630311": [
+"Pat Spencer",
+"USA",
+"",
+"G"
+],
+"1630314": [
+"Brandon Williams",
+"USA",
+"",
+"G"
+],
+"1630322": [
+"Lindy Waters III",
+"USA",
+"",
+"F"
+],
+"1630346": [
+"Matt Ryan",
+"USA",
+"",
+"F"
+],
+"1630466": [
+"Gabriel Deck",
+"Argentina",
+"ar",
+"F"
+],
+"1630492": [
+"Luca Vildoza",
+"Argentina",
+"ar",
+"G"
+],
+"1630525": [
+"David Johnson",
+"USA",
+"",
+"G"
+],
+"1630526": [
+"Jeremiah Robinson-Earl",
+"USA",
+"",
+"F"
+],
+"1630527": [
+"Brandon Boston",
+"USA",
+"",
+"G"
+],
+"1630528": [
+"Josh Christopher",
+"USA",
+"",
+"G"
+],
+"1630529": [
+"Herbert Jones",
+"USA",
+"",
+"F"
+],
+"1630530": [
+"Trey Murphy III",
+"USA",
+"",
+"F"
+],
+"1630531": [
+"Jaden Springer",
+"USA",
+"",
+"G"
+],
+"1630532": [
+"Franz Wagner",
+"Germany",
+"de",
+"F"
+],
+"1630533": [
+"Ziaire Williams",
+"USA",
+"",
+"F"
+],
+"1630534": [
+"Ochai Agbaji",
+"USA",
+"",
+"G"
+],
+"1630535": [
+"Greg Brown III",
+"USA",
+"",
+"F"
+],
+"1630536": [
+"Sharife Cooper",
+"USA",
+"",
+"G"
+],
+"1630537": [
+"Chris Duarte",
+"Dominican Republic",
+"do",
+"G"
+],
+"1630538": [
+"Bones Hyland",
+"USA",
+"",
+"G"
+],
+"1630539": [
+"Kai Jones",
+"Bahamas",
+"bs",
+"C"
+],
+"1630540": [
+"Miles McBride",
+"USA",
+"",
+"G"
+],
+"1630541": [
+"Moses Moody",
+"USA",
+"",
+"G"
+],
+"1630542": [
+"Marcus Bagley",
+"USA",
+"",
+"F"
+],
+"1630543": [
+"Isaiah Jackson",
+"USA",
+"",
+"F"
+],
+"1630544": [
+"Tre Mann",
+"USA",
+"",
+"G"
+],
+"1630545": [
+"Terrence Shannon Jr",
+"USA",
+"",
+"G"
+],
+"1630547": [
+"James Bouknight",
+"USA",
+"",
+"G"
+],
+"1630548": [
+"Johnny Juzang",
+"USA",
+"",
+"G"
+],
+"1630549": [
+"Day'Ron Sharpe",
+"USA",
+"",
+"C"
+],
+"1630550": [
+"JT Thor",
+"USA",
+"",
+"F"
+],
+"1630551": [
+"Justin Champagnie",
+"USA",
+"",
+"G"
+],
+"1630552": [
+"Jalen Johnson",
+"USA",
+"",
+"F"
+],
+"1630553": [
+"Keon Johnson",
+"USA",
+"",
+"G"
+],
+"1630554": [
+"Jason Preston",
+"USA",
+"",
+"G"
+],
+"1630555": [
+"Joel Ayayi",
+"France",
+"fr",
+"G"
+],
+"1630556": [
+"Kessler Edwards",
+"USA",
+"",
+"F"
+],
+"1630557": [
+"Corey Kispert",
+"USA",
+"",
+"F"
+],
+"1630558": [
+"Davion Mitchell",
+"USA",
+"",
+"G"
+],
+"1630559": [
+"Austin Reaves",
+"USA",
+"",
+"G"
+],
+"1630560": [
+"Cam Thomas",
+"Japan",
+"jp",
+"G"
+],
+"1630561": [
+"David Duke Jr.",
+"USA",
+"",
+"G"
+],
+"1630562": [
+"Matt Hurt",
+"USA",
+"",
+"F"
+],
+"1630563": [
+"Joshua Primo",
+"Canada",
+"ca",
+"G"
+],
+"1630564": [
+"RaiQuan Gray",
+"USA",
+"",
+"F"
+],
+"1630565": [
+"Aaron Henry",
+"USA",
+"",
+"F"
+],
+"1630567": [
+"Scottie Barnes",
+"USA",
+"",
+"F"
+],
+"1630568": [
+"Luka Garza",
+"USA",
+"",
+"C"
+],
+"1630570": [
+"Trendon Watford",
+"USA",
+"",
+"G"
+],
+"1630572": [
+"Sandro Mamukelashvili",
+"Georgia",
+"",
+"F"
+],
+"1630573": [
+"Sam Hauser",
+"USA",
+"",
+"F"
+],
+"1630574": [
+"Ariel Hukporti",
+"Germany",
+"de",
+"C"
+],
+"1630575": [
+"Scottie Lewis",
+"USA",
+"",
+"G"
+],
+"1630577": [
+"Julian Champagnie",
+"USA",
+"",
+"F"
+],
+"1630578": [
+"Alperen Sengun",
+"Turkey",
+"tr",
+"C"
+],
+"1630579": [
+"Jericho Sims",
+"USA",
+"",
+"C"
+],
+"1630580": [
+"Joe Wieskamp",
+"USA",
+"",
+"G"
+],
+"1630581": [
+"Josh Giddey",
+"Australia",
+"au",
+"G"
+],
+"1630582": [
+"Yves Pons",
+"France",
+"fr",
+"F"
+],
+"1630583": [
+"Santi Aldama",
+"Spain",
+"es",
+"F"
+],
+"1630585": [
+"Marcus Garrett",
+"USA",
+"",
+"G"
+],
+"1630586": [
+"Usman Garuba",
+"Spain",
+"es",
+"F"
+],
+"1630587": [
+"Isaiah Livers",
+"USA",
+"",
+"F"
+],
+"1630589": [
+"Moses Wright",
+"USA",
+"",
+"F"
+],
+"1630590": [
+"Scotty Pippen Jr.",
+"USA",
+"",
+"G"
+],
+"1630591": [
+"Jalen Suggs",
+"USA",
+"",
+"G"
+],
+"1630592": [
+"Jalen Wilson",
+"USA",
+"",
+"F"
+],
+"1630593": [
+"McKinley Wright IV",
+"USA",
+"",
+"G"
+],
+"1630595": [
+"Cade Cunningham",
+"USA",
+"",
+"G"
+],
+"1630596": [
+"Evan Mobley",
+"USA",
+"",
+"C"
+],
+"1630598": [
+"Aaron Wiggins",
+"USA",
+"",
+"G"
+],
+"1630600": [
+"Isaiah Mobley",
+"USA",
+"",
+"F"
+],
+"1630602": [
+"Chaundee Brown Jr.",
+"USA",
+"",
+"F"
+],
+"1630604": [
+"E.J. Liddell",
+"USA",
+"",
+"F"
+],
+"1630605": [
+"JaQuori McLaughlin",
+"USA",
+"",
+"G"
+],
+"1630606": [
+"Javonte Smart",
+"USA",
+"",
+"G"
+],
+"1630608": [
+"Malcolm Cazalon",
+"France",
+"fr",
+"G"
+],
+"1630610": [
+"DeJon Jarreau",
+"USA",
+"",
+"G"
+],
+"1630611": [
+"Gui Santos",
+"Brazil",
+"br",
+"F"
+],
+"1630612": [
+"Ruben Nembhard Jr.",
+"USA",
+"",
+"G"
+],
+"1630613": [
+"Duane Washington Jr.",
+"Germany",
+"de",
+"G"
+],
+"1630618": [
+"D.J. Carton",
+"USA",
+"",
+"G"
+],
+"1630619": [
+"Moussa Cisse",
+"Guinea",
+"gn",
+"C"
+],
+"1630620": [
+"Darius Days",
+"USA",
+"",
+"F"
+],
+"1630621": [
+"Hunter Dickinson",
+"USA",
+"",
+"C"
+],
+"1630622": [
+"Jalen Crutcher",
+"USA",
+"",
+"G"
+],
+"1630623": [
+"Tyson Etienne",
+"USA",
+"",
+"G"
+],
+"1630624": [
+"Feron Hunt",
+"USA",
+"",
+"F"
+],
+"1630625": [
+"Dalano Banton",
+"Canada",
+"ca",
+"F"
+],
+"1630631": [
+"Jose Alvarado",
+"USA",
+"",
+"G"
+],
+"1630637": [
+"Carlik Jones",
+"USA",
+"",
+"G"
+],
+"1630639": [
+"A.J. Lawson",
+"Canada",
+"ca",
+"G"
+],
+"1630640": [
+"MJ Walker",
+"USA",
+"",
+"G"
+],
+"1630641": [
+"Ibou Badji",
+"Senegal",
+"sn",
+"C"
+],
+"1630643": [
+"Jay Huff",
+"USA",
+"",
+"C"
+],
+"1630644": [
+"Mac McClung",
+"USA",
+"",
+"G"
+],
+"1630647": [
+"Eugene Omoruyi",
+"Nigeria",
+"ng",
+"F"
+],
+"1630648": [
+"Jordan Schakel",
+"USA",
+"",
+"G"
+],
+"1630649": [
+"Stanley Umude",
+"USA",
+"",
+"G"
+],
+"1630658": [
+"Colin Castleton",
+"USA",
+"",
+"C"
+],
+"1630678": [
+"Terry Taylor",
+"USA",
+"",
+"F"
+],
+"1630679": [
+"Ethan Thompson",
+"Puerto Rico",
+"pr",
+"G"
+],
+"1630686": [
+"Georgios Kalaitzakis",
+"Greece",
+"gr",
+"F"
+],
+"1630688": [
+"Ish Wainright",
+"USA",
+"",
+"F"
+],
+"1630691": [
+"Jamorko Pickett",
+"USA",
+"",
+"F"
+],
+"1630692": [
+"Jordan Goodwin",
+"USA",
+"",
+"G"
+],
+"1630693": [
+"Jaime Echenique",
+"Colombia",
+"",
+"C"
+],
+"1630695": [
+"Micah Potter",
+"USA",
+"",
+"C"
+],
+"1630696": [
+"Dru Smith",
+"USA",
+"",
+"G"
+],
+"1630698": [
+"Kevin Pangos",
+"Canada",
+"ca",
+"G"
+],
+"1630699": [
+"MarJon Beauchamp",
+"USA",
+"",
+"F"
+],
+"1630700": [
+"Dyson Daniels",
+"Australia",
+"au",
+"G"
+],
+"1630701": [
+"Michael Foster Jr.",
+"USA",
+"",
+"F"
+],
+"1630702": [
+"Jaden Hardy",
+"USA",
+"",
+"G"
+],
+"1630703": [
+"Scoot Henderson",
+"USA",
+"",
+"G"
+],
+"1630758": [
+"Aleem Ford",
+"USA",
+"",
+"F"
+],
+"1630762": [
+"Phillip Wheeler",
+"USA",
+"",
+"F"
+],
+"1630787": [
+"Cameron McGriff",
+"USA",
+"",
+"F"
+],
+"1630792": [
+"Malcolm Hill",
+"USA",
+"",
+"F"
+],
+"1630811": [
+"Keaton Wallace",
+"USA",
+"",
+"G"
+],
+"1630828": [
+"Alex Antetokounmpo",
+"Greece",
+"gr",
+"F"
+],
+"1630846": [
+"Olivier Sarr",
+"France",
+"fr",
+"C"
+],
+"1630929": [
+"Henri Drell",
+"Estonia",
+"",
+"F"
+],
+"1630994": [
+"Gabriel Lundberg",
+"Denmark",
+"",
+"G"
+],
+"1631093": [
+"Jaden Ivey",
+"USA",
+"",
+"G"
+],
+"1631094": [
+"Paolo Banchero",
+"USA",
+"",
+"F"
+],
+"1631095": [
+"Jabari Smith Jr.",
+"USA",
+"",
+"F"
+],
+"1631096": [
+"Chet Holmgren",
+"USA",
+"",
+"C"
+],
+"1631097": [
+"Bennedict Mathurin",
+"Canada",
+"ca",
+"G"
+],
+"1631098": [
+"Johnny Davis",
+"USA",
+"",
+"G"
+],
+"1631099": [
+"Keegan Murray",
+"USA",
+"",
+"F"
+],
+"1631100": [
+"AJ Griffin",
+"USA",
+"",
+"F"
+],
+"1631101": [
+"Shaedon Sharpe",
+"Canada",
+"ca",
+"G"
+],
+"1631102": [
+"TyTy Washington Jr.",
+"USA",
+"",
+"G"
+],
+"1631103": [
+"Malaki Branham",
+"USA",
+"",
+"F"
+],
+"1631104": [
+"Blake Wesley",
+"USA",
+"",
+"G"
+],
+"1631105": [
+"Jalen Duren",
+"USA",
+"",
+"C"
+],
+"1631106": [
+"Tari Eason",
+"USA",
+"",
+"F"
+],
+"1631107": [
+"Nikola Jović",
+"Serbia",
+"rs",
+"F"
+],
+"1631108": [
+"Max Christie",
+"USA",
+"",
+"G"
+],
+"1631109": [
+"Mark Williams",
+"USA",
+"",
+"C"
+],
+"1631110": [
+"Jeremy Sochan",
+"Poland",
+"pl",
+"F"
+],
+"1631111": [
+"Wendell Moore Jr.",
+"USA",
+"",
+"G"
+],
+"1631112": [
+"Kendall Brown",
+"USA",
+"",
+"G"
+],
+"1631113": [
+"Kennedy Chandler",
+"USA",
+"",
+"G"
+],
+"1631114": [
+"Jalen Williams",
+"USA",
+"",
+"G"
+],
+"1631115": [
+"Orlando Robinson",
+"USA",
+"",
+"C"
+],
+"1631116": [
+"Patrick Baldwin Jr.",
+"USA",
+"",
+"F"
+],
+"1631117": [
+"Walker Kessler",
+"USA",
+"",
+"C"
+],
+"1631119": [
+"Jaylin Williams",
+"USA",
+"",
+"F"
+],
+"1631120": [
+"JD Davison",
+"USA",
+"",
+"G"
+],
+"1631121": [
+"Bryce McGowens",
+"USA",
+"",
+"G"
+],
+"1631123": [
+"Jamaree Bouyea",
+"USA",
+"",
+"G"
+],
+"1631124": [
+"Julian Strawther",
+"USA",
+"",
+"G"
+],
+"1631126": [
+"Caleb Love",
+"USA",
+"",
+"G"
+],
+"1631127": [
+"Harrison Ingram",
+"USA",
+"",
+"F"
+],
+"1631128": [
+"Christian Braun",
+"USA",
+"",
+"G"
+],
+"1631131": [
+"Oscar Tshiebwe",
+"DRC",
+"",
+"F"
+],
+"1631132": [
+"Christian Koloko",
+"Cameroon",
+"cm",
+"C"
+],
+"1631133": [
+"Jabari Walker",
+"USA",
+"",
+"F"
+],
+"1631157": [
+"Ryan Rollins",
+"USA",
+"",
+"G"
+],
+"1631159": [
+"Leonard Miller",
+"Canada",
+"ca",
+"F"
+],
+"1631160": [
+"Jordan Hall",
+"USA",
+"",
+"G"
+],
+"1631165": [
+"Keon Ellis",
+"USA",
+"",
+"G"
+],
+"1631166": [
+"Drew Timme",
+"USA",
+"",
+"F"
+],
+"1631167": [
+"Izaiah Brockington",
+"USA",
+"",
+"G"
+],
+"1631169": [
+"Josh Minott",
+"USA",
+"",
+"F"
+],
+"1631170": [
+"Jaime Jaquez Jr.",
+"USA",
+"",
+"G"
+],
+"1631172": [
+"Ousmane Dieng",
+"France",
+"fr",
+"F"
+],
+"1631173": [
+"Terquavion Smith",
+"USA",
+"",
+"G"
+],
+"1631174": [
+"Tyler Burton",
+"USA",
+"",
+"F"
+],
+"1631197": [
+"Jared Rhoden",
+"USA",
+"",
+"G"
+],
+"1631199": [
+"Ron Harper Jr.",
+"USA",
+"",
+"G"
+],
+"1631200": [
+"Kris Murray",
+"USA",
+"",
+"F"
+],
+"1631204": [
+"Marcus Sasser",
+"USA",
+"",
+"G"
+],
+"1631205": [
+"Buddy Boeheim",
+"USA",
+"",
+"F"
+],
+"1631207": [
+"Dalen Terry",
+"USA",
+"",
+"F"
+],
+"1631209": [
+"Isaiah Wong",
+"USA",
+"",
+"G"
+],
+"1631210": [
+"Jacob Toppin",
+"USA",
+"",
+"F"
+],
+"1631211": [
+"Trevor Keels",
+"USA",
+"",
+"G"
+],
+"1631212": [
+"Peyton Watson",
+"USA",
+"",
+"G"
+],
+"1631213": [
+"Tyrese Martin",
+"USA",
+"",
+"F"
+],
+"1631214": [
+"Alondes Williams",
+"USA",
+"",
+"G"
+],
+"1631215": [
+"Khalifa Diop",
+"Senegal",
+"sn",
+"C"
+],
+"1631216": [
+"Caleb Houstan",
+"Canada",
+"ca",
+"G"
+],
+"1631217": [
+"Moussa Diabaté",
+"France",
+"fr",
+"F"
+],
+"1631218": [
+"Trayce Jackson-Davis",
+"USA",
+"",
+"F"
+],
+"1631219": [
+"John Butler Jr.",
+"USA",
+"",
+"F"
+],
+"1631220": [
+"Dereon Seabron",
+"USA",
+"",
+"G"
+],
+"1631221": [
+"Collin Gillespie",
+"USA",
+"",
+"G"
+],
+"1631222": [
+"Jake LaRavia",
+"USA",
+"",
+"F"
+],
+"1631223": [
+"David Roddy",
+"USA",
+"",
+"F"
+],
+"1631230": [
+"Dominick Barlow",
+"USA",
+"",
+"F"
+],
+"1631232": [
+"Keion Brooks Jr.",
+"USA",
+"",
+"F"
+],
+"1631241": [
+"Javon Freeman-Liberty",
+"USA",
+"",
+"G"
+],
+"1631243": [
+"Mouhamed Gueye",
+"Senegal",
+"sn",
+"F"
+],
+"1631245": [
+"Quenton Jackson",
+"USA",
+"",
+"G"
+],
+"1631246": [
+"Vince Williams Jr.",
+"USA",
+"",
+"G"
+],
+"1631247": [
+"Luke Travers",
+"Australia",
+"au",
+"F"
+],
+"1631248": [
+"Baylor Scheierman",
+"USA",
+"",
+"G"
+],
+"1631250": [
+"Pete Nance",
+"USA",
+"",
+"F"
+],
+"1631254": [
+"Kenneth Lofton Jr.",
+"USA",
+"",
+"F"
+],
+"1631255": [
+"Karlo Matković",
+"Bosnia and Herzegovina",
+"",
+"F"
+],
+"1631257": [
+"Jermaine Samuels Jr.",
+"USA",
+"",
+"F"
+],
+"1631260": [
+"AJ Green",
+"USA",
+"",
+"G"
+],
+"1631262": [
+"Jules Bernard",
+"USA",
+"",
+"G"
+],
+"1631288": [
+"Jamal Cain",
+"USA",
+"",
+"F"
+],
+"1631298": [
+"Jack White",
+"Australia",
+"au",
+"F"
+],
+"1631301": [
+"Jaylen Sims",
+"USA",
+"",
+"G"
+],
+"1631303": [
+"Justin Minaya",
+"USA",
+"",
+"F"
+],
+"1631306": [
+"Cole Swider",
+"USA",
+"",
+"F"
+],
+"1631309": [
+"Trevor Hudgins",
+"USA",
+"",
+"G"
+],
+"1631311": [
+"Lester Quiñones",
+"USA",
+"",
+"G"
+],
+"1631320": [
+"Chima Moneke",
+"Nigeria",
+"ng",
+"F"
+],
+"1631321": [
+"Sidy Cissoko",
+"France",
+"fr",
+"G"
+],
+"1631323": [
+"Simone Fontecchio",
+"Italy",
+"it",
+"F"
+],
+"1631338": [
+"Mouhamadou Gueye",
+"USA",
+"",
+"F"
+],
+"1631342": [
+"Daeqwon Plowden",
+"USA",
+"",
+"G"
+],
+"1631351": [
+"Lucas Williamson",
+"USA",
+"",
+"G"
+],
+"1631367": [
+"Jacob Gilyard",
+"USA",
+"",
+"G"
+],
+"1631376": [
+"Dmytro Skapintsev",
+"Ukraine",
+"ua",
+"C"
+],
+"1631386": [
+"Taze Moore",
+"USA",
+"",
+"G"
+],
+"1631451": [
+"Javonte Cooke",
+"USA",
+"",
+"G"
+],
+"1631457": [
+"Alex Morales",
+"USA",
+"",
+"G"
+],
+"1631466": [
+"Nate Williams",
+"USA",
+"",
+"G"
+],
+"1631495": [
+"Donovan Williams",
+"USA",
+"",
+"G"
+],
+"1641645": [
+"Xavier Cooks",
+"Australia",
+"au",
+"F"
+],
+"1641705": [
+"Victor Wembanyama",
+"France",
+"fr",
+"F"
+],
+"1641706": [
+"Brandon Miller",
+"USA",
+"",
+"F"
+],
+"1641707": [
+"Taylor Hendricks",
+"USA",
+"",
+"F"
+],
+"1641708": [
+"Amen Thompson",
+"USA",
+"",
+"G"
+],
+"1641709": [
+"Ausar Thompson",
+"USA",
+"",
+"G"
+],
+"1641710": [
+"Anthony Black",
+"USA",
+"",
+"G"
+],
+"1641711": [
+"Gradey Dick",
+"USA",
+"",
+"G"
+],
+"1641712": [
+"Rayan Rupert",
+"France",
+"fr",
+"G"
+],
+"1641713": [
+"GG Jackson",
+"USA",
+"",
+"F"
+],
+"1641715": [
+"Cam Whitmore",
+"USA",
+"",
+"F"
+],
+"1641716": [
+"Jarace Walker",
+"USA",
+"",
+"F"
+],
+"1641717": [
+"Cason Wallace",
+"USA",
+"",
+"G"
+],
+"1641718": [
+"Keyonte George",
+"USA",
+"",
+"G"
+],
+"1641720": [
+"Jalen Hood-Schifino",
+"USA",
+"",
+"G"
+],
+"1641721": [
+"Maxwell Lewis",
+"USA",
+"",
+"F"
+],
+"1641722": [
+"Jordan Hawkins",
+"USA",
+"",
+"G"
+],
+"1641723": [
+"Kobe Bufkin",
+"USA",
+"",
+"G"
+],
+"1641724": [
+"Jett Howard",
+"USA",
+"",
+"G"
+],
+"1641725": [
+"Trey Alexander",
+"USA",
+"",
+"G"
+],
+"1641726": [
+"Dereck Lively II",
+"USA",
+"",
+"C"
+],
+"1641727": [
+"Dariq Whitehead",
+"USA",
+"",
+"G"
+],
+"1641729": [
+"Brice Sensabaugh",
+"USA",
+"",
+"F"
+],
+"1641730": [
+"Noah Clowney",
+"USA",
+"",
+"F"
+],
+"1641731": [
+"Bilal Coulibaly",
+"France",
+"fr",
+"G"
+],
+"1641732": [
+"Colby Jones",
+"USA",
+"",
+"G"
+],
+"1641733": [
+"Nick Smith Jr.",
+"USA",
+"",
+"G"
+],
+"1641734": [
+"Emoni Bates",
+"USA",
+"",
+"F"
+],
+"1641735": [
+"Amari Bailey",
+"USA",
+"",
+"G"
+],
+"1641736": [
+"Reece Beekman",
+"USA",
+"",
+"G"
+],
+"1641737": [
+"Adem Bona",
+"Nigeria",
+"ng",
+"F"
+],
+"1641738": [
+"Kobe Brown",
+"USA",
+"",
+"F"
+],
+"1641739": [
+"Toumani Camara",
+"Belgium",
+"be",
+"F"
+],
+"1641740": [
+"Jaylen Clark",
+"USA",
+"",
+"G"
+],
+"1641741": [
+"Ricky Council IV",
+"USA",
+"",
+"G"
+],
+"1641744": [
+"Zach Edey",
+"Canada",
+"ca",
+"C"
+],
+"1641745": [
+"Adam Flagler",
+"USA",
+"",
+"G"
+],
+"1641747": [
+"DaRon Holmes II",
+"USA",
+"",
+"F"
+],
+"1641748": [
+"Andre Jackson Jr.",
+"USA",
+"",
+"G"
+],
+"1641749": [
+"Keyontae Johnson",
+"USA",
+"",
+"F"
+],
+"1641750": [
+"Ryan Kalkbrenner",
+"USA",
+"",
+"C"
+],
+"1641752": [
+"Bobi Klintman",
+"Sweden",
+"se",
+"F"
+],
+"1641753": [
+"Chris Livingston",
+"USA",
+"",
+"F"
+],
+"1641754": [
+"Seth Lundy",
+"USA",
+"",
+"G"
+],
+"1641755": [
+"Kevin McCullar Jr.",
+"USA",
+"",
+"G"
+],
+"1641757": [
+"Jordan Miller",
+"USA",
+"",
+"G"
+],
+"1641759": [
+"Dillon Mitchell",
+"USA",
+"",
+"F"
+],
+"1641761": [
+"Grant Nelson",
+"USA",
+"",
+"F"
+],
+"1641763": [
+"Julian Phillips",
+"USA",
+"",
+"F"
+],
+"1641764": [
+"Brandin Podziemski",
+"USA",
+"",
+"G"
+],
+"1641765": [
+"Olivier-Maxence Prosper",
+"Canada",
+"ca",
+"F"
+],
+"1641766": [
+"Adama Sanogo",
+"Mali",
+"ml",
+"F"
+],
+"1641767": [
+"Ben Sheppard",
+"USA",
+"",
+"G"
+],
+"1641771": [
+"Jalen Slawson",
+"USA",
+"",
+"F"
+],
+"1641772": [
+"Nae'Qwan Tomlin",
+"USA",
+"",
+"F"
+],
+"1641774": [
+"Tristan Vukcevic",
+"Italy",
+"it",
+"F"
+],
+"1641775": [
+"Jordan Walsh",
+"USA",
+"",
+"G"
+],
+"1641778": [
+"Leaky Black",
+"USA",
+"",
+"F"
+],
+"1641779": [
+"Jalen Bridges",
+"USA",
+"",
+"F"
+],
+"1641780": [
+"Johni Broome",
+"USA",
+"",
+"F"
+],
+"1641783": [
+"Tristan da Silva",
+"Germany",
+"de",
+"F"
+],
+"1641787": [
+"Tosan Evbuomwan",
+"United Kingdom",
+"",
+"F"
+],
+"1641788": [
+"Alex Fudge",
+"USA",
+"",
+"F"
+],
+"1641789": [
+"Jazian Gortman",
+"USA",
+"",
+"G"
+],
+"1641790": [
+"PJ Hall",
+"USA",
+"",
+"C"
+],
+"1641793": [
+"D'Moi Hodge",
+"British Virgin Islands",
+"",
+"G"
+],
+"1641794": [
+"Dillon Jones",
+"USA",
+"",
+"F"
+],
+"1641796": [
+"Pelle Larsson",
+"Sweden",
+"se",
+"G"
+],
+"1641798": [
+"Jaylen Martin",
+"USA",
+"",
+"G"
+],
+"1641801": [
+"Emanuel Miller",
+"Canada",
+"ca",
+"F"
+],
+"1641803": [
+"Tristen Newton",
+"USA",
+"",
+"G"
+],
+"1641806": [
+"Markquis Nowell",
+"USA",
+"",
+"G"
+],
+"1641807": [
+"Norchad Omier",
+"Nicaragua",
+"",
+"F"
+],
+"1641809": [
+"Drew Peterson",
+"USA",
+"",
+"F"
+],
+"1641810": [
+"Antonio Reeves",
+"USA",
+"",
+"G"
+],
+"1641813": [
+"Mark Sears",
+"USA",
+"",
+"G"
+],
+"1641815": [
+"Isaiah Stevens",
+"USA",
+"",
+"G"
+],
+"1641816": [
+"Hunter Tyson",
+"USA",
+"",
+"F"
+],
+"1641817": [
+"Anton Watson",
+"USA",
+"",
+"F"
+],
+"1641824": [
+"Matas Buzelis",
+"USA",
+"",
+"F"
+],
+"1641842": [
+"Ronald Holland II",
+"USA",
+"",
+"F"
+],
+"1641847": [
+"Andrew Funk",
+"USA",
+"",
+"G"
+],
+"1641851": [
+"Timmy Allen",
+"USA",
+"",
+"F"
+],
+"1641854": [
+"Craig Porter Jr.",
+"USA",
+"",
+"G"
+],
+"1641857": [
+"Liam Robbins",
+"USA",
+"",
+"C"
+],
+"1641869": [
+"Malachi Smith",
+"USA",
+"",
+"G"
+],
+"1641871": [
+"Duop Reath",
+"South Sudan",
+"ss",
+"C"
+],
+"1641877": [
+"Nathan Mensah",
+"Ghana",
+"gh",
+"C"
+],
+"1641878": [
+"Damion Baugh",
+"USA",
+"",
+"G"
+],
+"1641879": [
+"Yuri Collins",
+"USA",
+"",
+"G"
+],
+"1641890": [
+"Tyler Smith",
+"USA",
+"",
+"F"
+],
+"1641926": [
+"Dexter Dennis",
+"USA",
+"",
+"G"
+],
+"1641931": [
+"Onuralp Bitim",
+"Turkey",
+"tr",
+"F"
+],
+"1641936": [
+"Miles Norris",
+"USA",
+"",
+"F"
+],
+"1641970": [
+"Maozinha Pereira",
+"Brazil",
+"br",
+"F"
+],
+"1641989": [
+"Elijah Harkless",
+"USA",
+"",
+"G"
+],
+"1641998": [
+"Trey Jemison III",
+"USA",
+"",
+"C"
+],
+"1642013": [
+"Malik Williams",
+"USA",
+"",
+"C"
+],
+"1642024": [
+"Alex Reese",
+"USA",
+"",
+"F"
+],
+"1642050": [
+"Jackson Rowe",
+"Canada",
+"ca",
+"F"
+],
+"1642066": [
+"Myron Gardner",
+"USA",
+"",
+"F"
+],
+"1642258": [
+"Zaccharie Risacher",
+"France",
+"fr",
+"F"
+],
+"1642259": [
+"Alex Sarr",
+"France",
+"fr",
+"C"
+],
+"1642260": [
+"Nikola Topić",
+"Serbia",
+"rs",
+"G"
+],
+"1642261": [
+"Dalton Knecht",
+"USA",
+"",
+"F"
+],
+"1642262": [
+"Cody Williams",
+"USA",
+"",
+"F"
+],
+"1642263": [
+"Reed Sheppard",
+"USA",
+"",
+"G"
+],
+"1642264": [
+"Stephon Castle",
+"USA",
+"",
+"G"
+],
+"1642265": [
+"Rob Dillingham",
+"USA",
+"",
+"G"
+],
+"1642266": [
+"Ja'Kobe Walter",
+"USA",
+"",
+"G"
+],
+"1642267": [
+"Bub Carrington",
+"USA",
+"",
+"G"
+],
+"1642268": [
+"Isaiah Collier",
+"USA",
+"",
+"G"
+],
+"1642269": [
+"Devin Carter",
+"USA",
+"",
+"G"
+],
+"1642270": [
+"Donovan Clingan",
+"USA",
+"",
+"C"
+],
+"1642271": [
+"Kyle Filipowski",
+"USA",
+"",
+"C"
+],
+"1642272": [
+"Jared McCain",
+"USA",
+"",
+"G"
+],
+"1642273": [
+"Kyshawn George",
+"Switzerland",
+"ch",
+"F"
+],
+"1642274": [
+"Yves Missi",
+"Cameroon",
+"cm",
+"C"
+],
+"1642275": [
+"Tidjane Salaün",
+"France",
+"fr",
+"F"
+],
+"1642276": [
+"Kel'el Ware",
+"USA",
+"",
+"C"
+],
+"1642277": [
+"Johnny Furphy",
+"Australia",
+"au",
+"G"
+],
+"1642278": [
+"Tyler Kolek",
+"USA",
+"",
+"G"
+],
+"1642279": [
+"Ulrich Chomche",
+"Cameroon",
+"cm",
+"C"
+],
+"1642280": [
+"Trentyn Flowers",
+"USA",
+"",
+"F"
+],
+"1642281": [
+"Jaylon Tyson",
+"USA",
+"",
+"G"
+],
+"1642282": [
+"Hunter Sallis",
+"USA",
+"",
+"G"
+],
+"1642284": [
+"Alex Karaban",
+"USA",
+"",
+"F"
+],
+"1642285": [
+"Cam Spencer",
+"USA",
+"",
+"G"
+],
+"1642345": [
+"Oso Ighodaro",
+"USA",
+"",
+"F"
+],
+"1642346": [
+"Ryan Dunn",
+"USA",
+"",
+"F"
+],
+"1642347": [
+"Jamal Shead",
+"USA",
+"",
+"G"
+],
+"1642348": [
+"Justin Edwards",
+"USA",
+"",
+"F"
+],
+"1642349": [
+"Ajay Mitchell",
+"Belgium",
+"be",
+"G"
+],
+"1642350": [
+"Trevon Brazile",
+"USA",
+"",
+"F"
+],
+"1642352": [
+"Keshad Johnson",
+"USA",
+"",
+"F"
+],
+"1642353": [
+"Cam Christie",
+"USA",
+"",
+"G"
+],
+"1642354": [
+"KJ Simpson",
+"USA",
+"",
+"G"
+],
+"1642355": [
+"Bronny James",
+"USA",
+"",
+"G"
+],
+"1642357": [
+"David Jones Garcia",
+"Dominican Republic",
+"do",
+"G"
+],
+"1642358": [
+"AJ Johnson",
+"USA",
+"",
+"G"
+],
+"1642359": [
+"Pacôme Dadiet",
+"France",
+"fr",
+"F"
+],
+"1642362": [
+"Payton Sandfort",
+"USA",
+"",
+"F"
+],
+"1642363": [
+"Nique Clifford",
+"USA",
+"",
+"G"
+],
+"1642364": [
+"Jamir Watkins",
+"USA",
+"",
+"F"
+],
+"1642366": [
+"Quinten Post",
+"Netherlands",
+"nl",
+"C"
+],
+"1642367": [
+"Jonathan Mogbo",
+"USA",
+"",
+"F"
+],
+"1642368": [
+"N'Faly Dante",
+"Mali",
+"ml",
+"C"
+],
+"1642377": [
+"Jaylen Wells",
+"USA",
+"",
+"F"
+],
+"1642380": [
+"Adama Bal",
+"France",
+"fr",
+"G"
+],
+"1642382": [
+"Branden Carlson",
+"USA",
+"",
+"C"
+],
+"1642383": [
+"Walter Clayton Jr.",
+"USA",
+"",
+"G"
+],
+"1642384": [
+"Isaiah Crawford",
+"USA",
+"",
+"F"
+],
+"1642385": [
+"Cui Cui",
+"China",
+"cn",
+"F"
+],
+"1642389": [
+"Zyon Pullin",
+"USA",
+"",
+"G"
+],
+"1642394": [
+"Baba Miller",
+"Spain",
+"es",
+"F"
+],
+"1642396": [
+"Blake Hinson",
+"USA",
+"",
+"F"
+],
+"1642399": [
+"Jesse Edwards",
+"Netherlands",
+"nl",
+"C"
+],
+"1642400": [
+"Tristan Enaruna",
+"Netherlands",
+"nl",
+"F"
+],
+"1642402": [
+"Enrique Freeman",
+"USA",
+"",
+"F"
+],
+"1642403": [
+"Isaac Jones",
+"USA",
+"",
+"F"
+],
+"1642404": [
+"Chaz Lanier",
+"USA",
+"",
+"G"
+],
+"1642419": [
+"Jamison Battle",
+"USA",
+"",
+"F"
+],
+"1642422": [
+"Armel Traore",
+"France",
+"fr",
+"F"
+],
+"1642434": [
+"Riley Minix",
+"USA",
+"",
+"F"
+],
+"1642439": [
+"Quincy Olivari",
+"USA",
+"",
+"G"
+],
+"1642443": [
+"Jahmir Young",
+"USA",
+"",
+"G"
+],
+"1642449": [
+"Tolu Smith",
+"USA",
+"",
+"F"
+],
+"1642450": [
+"Daniss Jenkins",
+"USA",
+"",
+"G"
+],
+"1642461": [
+"Spencer Jones",
+"USA",
+"",
+"F"
+],
+"1642468": [
+"Darius Brown II",
+"USA",
+"",
+"G"
+],
+"1642484": [
+"RayJ Dennis",
+"USA",
+"",
+"G"
+],
+"1642490": [
+"Josh Oduro",
+"USA",
+"",
+"C"
+],
+"1642502": [
+"Malevy Leons",
+"Netherlands",
+"nl",
+"F"
+],
+"1642504": [
+"Cormac Ryan",
+"USA",
+"",
+"G"
+],
+"1642505": [
+"Alex Ducas",
+"Australia",
+"au",
+"G"
+],
+"1642530": [
+"Yuki Kawamura",
+"Japan",
+"jp",
+"G"
+],
+"1642578": [
+"John Ukomadu",
+"USA",
+"",
+"F"
+],
+"1642615": [
+"Tyreke Key",
+"USA",
+"",
+"G"
+],
+"1642843": [
+"Cooper Flagg",
+"USA",
+"",
+"F"
+],
+"1642844": [
+"Dylan Harper",
+"USA",
+"",
+"G"
+],
+"1642845": [
+"VJ Edgecombe",
+"USA",
+"",
+"G"
+],
+"1642846": [
+"Ace Bailey",
+"USA",
+"",
+"F"
+],
+"1642847": [
+"Jeremiah Fears",
+"USA",
+"",
+"G"
+],
+"1642848": [
+"Tre Johnson",
+"USA",
+"",
+"G"
+],
+"1642849": [
+"Nolan Traore",
+"France",
+"fr",
+"G"
+],
+"1642851": [
+"Kon Knueppel",
+"USA",
+"",
+"G"
+],
+"1642852": [
+"Derik Queen",
+"USA",
+"",
+"C"
+],
+"1642853": [
+"Rasheer Fleming",
+"USA",
+"",
+"F"
+],
+"1642854": [
+"Asa Newell",
+"USA",
+"",
+"F"
+],
+"1642855": [
+"Noa Essengue",
+"France",
+"fr",
+"F"
+],
+"1642856": [
+"Egor Dëmin",
+"Russia",
+"ru",
+"G"
+],
+"1642857": [
+"Kasparas Jakučionis",
+"Lithuania",
+"lt",
+"G"
+],
+"1642859": [
+"Jase Richardson",
+"USA",
+"",
+"G"
+],
+"1642860": [
+"Will Riley",
+"USA",
+"",
+"F"
+],
+"1642862": [
+"Liam McNeeley",
+"USA",
+"",
+"F"
+],
+"1642863": [
+"Khaman Maluach",
+"South Sudan",
+"ss",
+"C"
+],
+"1642864": [
+"Hugo González",
+"Spain",
+"es",
+"G"
+],
+"1642865": [
+"Yaxel Lendeborg",
+"USA",
+"",
+"F"
+],
+"1642866": [
+"Joan Beringer",
+"France",
+"fr",
+"F"
+],
+"1642867": [
+"Collin Murray-Boyles",
+"USA",
+"",
+"F"
+],
+"1642868": [
+"Carter Bryant",
+"USA",
+"",
+"F"
+],
+"1642869": [
+"Noah Penda",
+"France",
+"fr",
+"G"
+],
+"1642873": [
+"Amari Williams",
+"United Kingdom",
+"",
+"F"
+],
+"1642874": [
+"Danny Wolf",
+"USA",
+"",
+"F"
+],
+"1642875": [
+"Maxime Raynaud",
+"France",
+"fr",
+"C"
+],
+"1642876": [
+"Adou Thiero",
+"USA",
+"",
+"G"
+],
+"1642877": [
+"Micah Peavy",
+"USA",
+"",
+"G"
+],
+"1642878": [
+"Tyrese Proctor",
+"Australia",
+"au",
+"G"
+],
+"1642879": [
+"Ben Saraf",
+"Israel",
+"il",
+"G"
+],
+"1642880": [
+"Kam Jones",
+"USA",
+"",
+"G"
+],
+"1642881": [
+"Bogoljub Marković",
+"Serbia",
+"rs",
+"F"
+],
+"1642882": [
+"Julian Reese",
+"USA",
+"",
+"F"
+],
+"1642883": [
+"Sion James",
+"USA",
+"",
+"G"
+],
+"1642884": [
+"Vladislav Goldin",
+"Russia",
+"ru",
+"C"
+],
+"1642885": [
+"Mohamed Diawara",
+"France",
+"fr",
+"F"
+],
+"1642886": [
+"Koby Brea",
+"USA",
+"",
+"G"
+],
+"1642889": [
+"Labaron Philon Jr.",
+"USA",
+"",
+"G"
+],
+"1642892": [
+"Bennett Stirtz",
+"USA",
+"",
+"G"
+],
+"1642905": [
+"Hansen Yang",
+"China",
+"cn",
+"C"
+],
+"1642907": [
+"Cedric Coward",
+"USA",
+"",
+"G"
+],
+"1642910": [
+"John Tonje",
+"USA",
+"",
+"G"
+],
+"1642911": [
+"Rocco Zikarsky",
+"Australia",
+"au",
+"C"
+],
+"1642912": [
+"Isaiah Evans",
+"USA",
+"",
+"F"
+],
+"1642914": [
+"Javon Small",
+"USA",
+"",
+"G"
+],
+"1642917": [
+"Max Shulga",
+"Ukraine",
+"ua",
+"G"
+],
+"1642918": [
+"Alijah Martin",
+"USA",
+"",
+"G"
+],
+"1642920": [
+"Kobe Sanders",
+"USA",
+"",
+"G"
+],
+"1642927": [
+"Nate Bittle",
+"USA",
+"",
+"C"
+],
+"1642928": [
+"Dylan Cardwell",
+"USA",
+"",
+"C"
+],
+"1642933": [
+"Keshon Gilbert",
+"USA",
+"",
+"G"
+],
+"1642935": [
+"Chucky Hepburn",
+"USA",
+"",
+"G"
+],
+"1642938": [
+"Curtis Jones",
+"USA",
+"",
+"G"
+],
+"1642939": [
+"Miles Kelly",
+"USA",
+"",
+"G"
+],
+"1642942": [
+"Jahmai Mashack",
+"USA",
+"",
+"G"
+],
+"1642948": [
+"Ryan Nembhard",
+"Canada",
+"ca",
+"G"
+],
+"1642949": [
+"Yanic Konan Niederhäuser",
+"Switzerland",
+"ch",
+"C"
+],
+"1642950": [
+"Lachlan Olbrich",
+"Australia",
+"au",
+"C"
+],
+"1642951": [
+"Sean Pedulla",
+"USA",
+"",
+"G"
+],
+"1642954": [
+"Will Richard",
+"USA",
+"",
+"G"
+],
+"1642955": [
+"Kadary Richmond",
+"USA",
+"",
+"G"
+],
+"1642959": [
+"Chris Youngblood",
+"USA",
+"",
+"G"
+],
+"1642962": [
+"Drake Powell",
+"USA",
+"",
+"G"
+],
+"1642964": [
+"Brooks Barnhizer",
+"USA",
+"",
+"G"
+],
+"1642967": [
+"John Poulakidas",
+"USA",
+"",
+"G"
+],
+"1643007": [
+"Taelon Peter",
+"USA",
+"",
+"G"
+],
+"1643016": [
+"Bez Mbeng",
+"USA",
+"",
+"G"
+],
+"1643018": [
+"LJ Cryer",
+"USA",
+"",
+"G"
+],
+"1643022": [
+"Jaden Akins",
+"USA",
+"",
+"G"
+],
+"1643024": [
+"Chris Mañon",
+"USA",
+"",
+"G"
+],
+"1643047": [
+"CJ Huntley",
+"USA",
+"",
+"F"
+],
+"1643052": [
+"Chaney Johnson",
+"USA",
+"",
+"G"
+],
+"1643060": [
+"Hayden Gray",
+"USA",
+"",
+"G"
+],
+"1643113": [
+"Zack Austin",
+"USA",
+"",
+"G"
+],
+"1643133": [
+"Lawson Lovering",
+"USA",
+"",
+"C"
+],
+"1643141": [
+"Jahmyl Telfort",
+"Canada",
+"ca",
+"G"
+],
+"1643158": [
+"Andersson Garcia",
+"Dominican Republic",
+"do",
+"F"
+],
+"1643253": [
+"Toby Okani",
+"USA",
+"",
+"F"
+],
+"1643257": [
+"Jayson Kent",
+"USA",
+"",
+"F"
+],
+"1643265": [
+"Jonas Aidoo",
+"USA",
+"",
+"C"
+],
+"1643407": [
+"AJ Dybantsa",
+"USA",
+"",
+"F"
+],
+"1643408": [
+"Darryn Peterson",
+"USA",
+"",
+"G"
+],
+"1643409": [
+"Cameron Boozer",
+"USA",
+"",
+"F"
+],
+"1643410": [
+"Caleb Wilson",
+"USA",
+"",
+"F"
+],
+"1643411": [
+"Darius Acuff Jr.",
+"USA",
+"",
+"G"
+],
+"1643412": [
+"Kingston Flemings",
+"USA",
+"",
+"G"
+],
+"1643413": [
+"Keaton Wagler",
+"USA",
+"",
+"G"
+],
+"1643414": [
+"Mikel Brown Jr.",
+"USA",
+"",
+"G"
+],
+"1643415": [
+"Brayden Burries",
+"USA",
+"",
+"G"
+],
+"1643416": [
+"Chris Cenac Jr.",
+"USA",
+"",
+"F"
+],
+"1643417": [
+"Nate Ament",
+"USA",
+"",
+"F"
+],
+"1643418": [
+"Cameron Carr",
+"USA",
+"",
+"G"
+],
+"1643419": [
+"Hannes Steinbach",
+"Germany",
+"de",
+"F"
+],
+"1643509": [
+"Meleek Thomas",
+"USA",
+"",
+"G"
+],
+"1643510": [
+"Karim López",
+"Mexico",
+"mx",
+"F"
+],
+"1643512": [
+"Allen Graves",
+"USA",
+"",
+"F"
+],
+"1643515": [
+"Christian Anderson",
+"USA",
+"",
+"G"
+],
+"1643516": [
+"Morez Johnson Jr.",
+"USA",
+"",
+"F"
+],
+"1643517": [
+"Dailyn Swain",
+"USA",
+"",
+"F"
+],
+"1643520": [
+"Koa Peat",
+"USA",
+"",
+"F"
+],
+"1643530": [
+"Aday Mara",
+"Spain",
+"es",
+"C"
+],
+"1643536": [
+"Ebuka Okorie",
+"Nigeria",
+"ng",
+"G"
+],
+"1643538": [
+"Joshua Jefferson",
+"USA",
+"",
+"F"
+],
+"1643542": [
+"Tarris Reed Jr.",
+"USA",
+"",
+"C"
+],
+"1643544": [
+"Zuby Ejiofor",
+"USA",
+"",
+"F"
+],
+"1643547": [
+"Sergio de Larrea",
+"Spain",
+"es",
+"G"
+],
+"1643548": [
+"Tyler Bilodeau",
+"USA",
+"",
+"F"
+],
+"1643551": [
+"Ja'Kobi Gillespie",
+"USA",
+"",
+"G"
+],
+"1643552": [
+"Braden Smith",
+"USA",
+"",
+"G"
+],
+"1643553": [
+"Ryan Conwell",
+"USA",
+"",
+"G"
+],
+"1643555": [
+"Jaron Pierre Jr.",
+"USA",
+"",
+"G"
+],
+"1643558": [
+"Jaden Bradley",
+"USA",
+"",
+"G"
+],
+"1643567": [
+"Emanuel Sharp",
+"Israel",
+"il",
+"G"
+],
+"1643568": [
+"Nick Martinelli",
+"USA",
+"",
+"F"
+],
+"1643570": [
+"Bruce Thornton",
+"USA",
+"",
+"G"
+],
+"1643572": [
+"Rafael Castro",
+"USA",
+"",
+"C"
+],
+"1643576": [
+"Maliq Brown",
+"USA",
+"",
+"F"
+],
+"1643588": [
+"Tobi Lawal",
+"United Kingdom",
+"",
+"F"
+],
+"1643589": [
+"Tyler Nickel",
+"USA",
+"",
+"F"
+],
+"1643590": [
+"Felix Okpara",
+"Nigeria",
+"ng",
+"C"
+],
+"1643591": [
+"Tobe Awaka",
+"USA",
+"",
+"F"
+],
+"1643595": [
+"Quadir Copeland",
+"USA",
+"",
+"G"
+],
+"1643621": [
+"Tre Donaldson",
+"USA",
+"",
+"G"
+],
+"1643624": [
+"Bryce Hopkins",
+"USA",
+"",
+"F"
+],
+"1643633": [
+"Graham Ike",
+"USA",
+"",
+"F"
+],
+"1643637": [
+"Jaylin Sellers",
+"USA",
+"",
+"G"
+],
+"1643640": [
+"Ernest Udeh Jr.",
+"USA",
+"",
+"C"
+],
+"1643717": [
+"Josh Dix",
+"USA",
+"",
+"G"
+],
+"1643721": [
+"Carson Cooper",
+"USA",
+"",
+"F"
+],
+"1643738": [
+"Malik Dia",
+"USA",
+"",
+"F"
+],
+"1643813": [
+"Alpha Diallo",
+"USA",
+"",
+"G"
+]
+}
