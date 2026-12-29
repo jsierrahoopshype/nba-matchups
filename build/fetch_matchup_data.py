@@ -2598,6 +2598,7 @@ def update_meta(seasons: list, n_index: int, n_pages: int,
     if latest_date:
         meta["latest_game_date"] = latest_date
         meta["games_ytd"] = games_ytd
+    meta.pop("waiting", None)          # build_from_totals.py puts it back when games are waiting
     path.write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8", newline="\n")
 
 

@@ -228,8 +228,9 @@ def build_players(pairs: dict, export_players: dict, extra_names: dict) -> dict:
     return out
 
 
-def write_site(pairs: dict, players: dict, seasons: list, latest: str, n_games: int) -> dict:
-    """data/p, data/m, player_index.json, sitemap.xml, meta.json."""
+def write_site(pairs: dict, players: dict, seasons: list, latest: str, n_games: int, waiting=()) -> dict:
+    """data/p, data/m, player_index.json, sitemap.xml, meta.json. latest and n_games are of the games
+    in the numbers; finished games still waiting are listed apart, for the line on the homepage."""
     f.pin_existing_names(players, REPO / "data" / "p")
     by_off, by_def = {}, {}
     for (o, d), cells in pairs.items():
@@ -273,6 +274,9 @@ def write_site(pairs: dict, players: dict, seasons: list, latest: str, n_games: 
     before = t.load_json(meta_path) or {}
     f.update_meta(seasons, n_index, len(list((REPO / "data" / "p").glob("*.json"))), latest, n_games)
     after = t.load_json(meta_path)
+    if waiting:
+        after["waiting"] = [{"date": g["date"], "game": g["game"]} for g in waiting]
+        meta_path.write_text(json.dumps(after, indent=2, ensure_ascii=False), encoding="utf-8", newline="\n")
     changed = done["p"] or done["m"] or done["new"] or {k: v for k, v in before.items() if k != "generated_at"} != \
         {k: v for k, v in after.items() if k != "generated_at"}
     if not changed:                       # nothing new: not even the build time moves
@@ -392,7 +396,7 @@ def run(export_dir, check_catch_up: bool, today: str) -> int:
     # 4. write
     pairs, seasons = build_pairs(cur, season)
     players = build_players(pairs, use["players"], cur["names"])
-    done = write_site(pairs, players, seasons, latest, n_rs)
+    done = write_site(pairs, players, seasons, latest, n_rs, cur["waiting"])
     if new:
         stored.mkdir(parents=True, exist_ok=True)
         for name, text in new["text"].items():

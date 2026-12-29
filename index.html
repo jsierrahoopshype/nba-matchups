@@ -45,6 +45,7 @@ if (!document.querySelector("base") && ROOT + "assets/mu.css" !== new URL("asset
     <h1>NBA Matchup Database</h1>
     <div id="hdrMeasure"><p class="measure"><b>Tracked matchups</b>: who guarded whom, possession by possession, from NBA tracking since 2017-18. Pick a scorer and a defender. For every game two players played against each other, open <a href="https://hoopsmatic.com/head-to-head/">Full game head to head</a>.</p></div>
     <p class="updated" id="updatedLine" hidden></p>
+    <p class="updated" id="waitingLine" hidden></p>
   </header>
   <div id="picker"><form class="picker" data-picker="pair" autocomplete="off" role="search" aria-label="Pick a matchup"><div class="pk-row"><div class="pk-field"><label for="pkOff">Offensive player</label><input class="pk-in" id="pkOff" name="off" placeholder="The scorer" spellcheck="false"><ul class="sugg" role="listbox" aria-label="Offensive player suggestions"></ul></div><div class="pk-field"><label for="pkDef">Defender</label><input class="pk-in" id="pkDef" name="def" placeholder="The player guarding him" spellcheck="false"><ul class="sugg" role="listbox" aria-label="Defender suggestions"></ul></div><div class="pk-acts"><button type="button" class="btn ghost" data-swap aria-label="Swap offensive player and defender">⇄ Swap</button><button type="submit" class="btn go">Show matchup</button></div></div><p class="pk-msg" aria-live="polite"></p><div id="chips" class="chips" data-prerendered="1"><span class="lbl">Common pairs</span><a class="chip" href="/matchups/?off=zion-williamson&def=precious-achiuwa">Williamson · Achiuwa</a><a class="chip" href="/matchups/m/aaron-gordon-vs-zion-williamson.html?off=zion-williamson">Williamson · Gordon</a><a class="chip" href="/matchups/?off=jeremiah-fears&def=darius-acuff-jr">Fears · Acuff</a><a class="chip" href="/matchups/?off=julius-randle&def=zion-williamson">Randle · Williamson</a><a class="chip" href="/matchups/?off=julius-randle&def=naz-reid">Randle · Reid</a><a class="chip" href="/matchups/m/dillon-brooks-vs-kevin-durant.html?off=kevin-durant">Durant · Brooks</a><a class="chip" href="/matchups/m/shai-gilgeous-alexander-vs-toumani-camara.html?off=shai-gilgeous-alexander">Gilgeous-Alexander · Camara</a><a class="chip" href="/matchups/m/jaden-mcdaniels-vs-shai-gilgeous-alexander.html?off=shai-gilgeous-alexander">Gilgeous-Alexander · McDaniels</a></div><!--/chips--></form></div>
   <div id="pairview" hidden></div>
@@ -65,6 +66,19 @@ fetch(ROOT + META_URL).then(r => r.ok ? r.json() : null).then(m => {
   const el = document.getElementById("updatedLine");
   el.textContent = "Updated " + d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
   el.hidden = false;
+  // Finished games whose numbers are not in yet: one plain line, gone once they are.
+  const wait = (m.waiting || []).filter(g => /^\d{4}-\d{2}-\d{2}$/.test(g.date || "")).map(g => g.date).sort();
+  if (!wait.length) return;
+  const day = s => new Date(s + "T12:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+  const last = new Date(Date.parse(today + "T12:00:00Z") - 864e5).toISOString().slice(0, 10);
+  const first = wait[0], end = wait[wait.length - 1], n = wait.length;
+  const who = first === last ? (m.latest_game_date >= last ? (n === 1 ? "One of last night's games is" : "Some of last night's games are") : "Last night's games are")
+    : n === 1 ? "One finished game (" + day(first) + ") is"
+    : n + " finished games (" + day(first) + (end === first ? "" : " to " + day(end)) + ") are";
+  const w = document.getElementById("waitingLine");
+  w.textContent = who + " added when " + (n === 1 ? "its" : "their") + " matchup data is ready.";
+  w.hidden = false;
 }).catch(() => {});
 </script>
 <script>
