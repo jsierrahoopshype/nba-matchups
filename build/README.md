@@ -15,7 +15,8 @@ day, and the PC only stands by:
 | games | source |
 |---|---|
 | 2017-18 | NBA.com (Ball Don't Lie does not have it) |
-| other finished seasons | the source `data/sources.json` names for each; stored once in `data/totals/`, not downloaded again |
+| 2020-21, 2022-23, 2024-25, 2025-26 | Ball Don't Lie: at least 99.9% of pair totals identical to NBA.com's, no game missing, every player matched |
+| 2018-19, 2019-20, 2021-22, 2023-24 | NBA.com: Ball Don't Lie has no matchups for 14 of their games (nor do NBA.com's season totals) |
 | 2026-27 up to December 21, 2026 | a frozen NBA.com base, because NBA.com rewrote those numbers on December 21-22 and Ball Don't Lie still had the old ones; Ball Don't Lie from the day it agrees |
 | 2026-27 after that date | Ball Don't Lie |
 | a game Ball Don't Lie still lacks after 3 days | NBA.com, that game only |
@@ -43,6 +44,10 @@ Ball Don't Lie has a night's matchups in the afternoon (UTC) of the next day, so
 publishes them and the 20:22 one is the backup. The morning build brings late corrections. The date
 and the number of games only count games whose numbers are in; `meta.json` lists the finished games
 still waiting, and the homepage says so in one line.
+
+The finished seasons are stored once in `data/totals/` and not downloaded again.
+**nba-stat-streaks**, `matchups-past.yml`, asks Ball Don't Lie for one of them again every Wednesday;
+if its totals changed the run fails and reports it, and nothing is applied until it is reviewed.
 
 `data/sources.json` lists the source of every season and of every game of the season in progress,
 and the games still waiting. On Mondays `build_from_totals.py --catch-up` compares Ball Don't Lie
