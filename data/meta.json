@@ -1,8 +1,8 @@
 {
-  "generated_at": 1798628224,
+  "generated_at": 1798648069,
   "archive_rows_seen": 1253508,
-  "qualifying_players": 1278,
-  "pages_written": 1278,
+  "qualifying_players": 1280,
+  "pages_written": 1280,
   "top_pairs_kept": 2013,
   "h2h_pairs_written": 1319,
   "qualify_min_poss": 100,
@@ -19,44 +19,6 @@
     "2018-19",
     "2017-18"
   ],
-  "latest_game_date": "2026-12-28",
-  "games_ytd": 481,
-  "waiting": [
-    {
-      "date": "2026-12-29",
-      "game": "CHI @ ATL"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "ORL @ CHA"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "LAC @ IND"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "MIA @ DAL"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "SAS @ MEM"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "MIL @ OKC"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "BKN @ POR"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "PHI @ SAC"
-    },
-    {
-      "date": "2026-12-29",
-      "game": "HOU @ LAL"
-    }
-  ]
+  "latest_game_date": "2026-12-29",
+  "games_ytd": 490
 }

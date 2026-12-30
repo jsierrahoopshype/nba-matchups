@@ -2,8 +2,8 @@
  "about": "Who guarded whom: season totals per pair (offensive player, defender) in NBA.com ids, for hoopsmatic.com/matchups/. Added up from Ball Don't Lie by bdl_matchups.py.",
  "season": "2026-27",
  "cutoff": "2026-12-21",
- "through": "2026-12-28",
- "games_counted": 478,
+ "through": "2026-12-29",
+ "games_counted": 487,
  "games": [
   {
    "id": "21717855",
@@ -4306,6 +4306,87 @@
    "phase": "RS",
    "part": "after",
    "rows": 197
+  },
+  {
+   "id": "21718381",
+   "nba_id": "0022600462",
+   "date": "2026-12-29",
+   "game": "CHI @ ATL",
+   "phase": "RS",
+   "part": "after",
+   "rows": 190
+  },
+  {
+   "id": "21718382",
+   "nba_id": "0022600463",
+   "date": "2026-12-29",
+   "game": "ORL @ CHA",
+   "phase": "RS",
+   "part": "after",
+   "rows": 197
+  },
+  {
+   "id": "21718383",
+   "nba_id": "0022600464",
+   "date": "2026-12-29",
+   "game": "LAC @ IND",
+   "phase": "RS",
+   "part": "after",
+   "rows": 209
+  },
+  {
+   "id": "21718384",
+   "nba_id": "0022600465",
+   "date": "2026-12-29",
+   "game": "MIA @ DAL",
+   "phase": "RS",
+   "part": "after",
+   "rows": 198
+  },
+  {
+   "id": "21718385",
+   "nba_id": "0022600466",
+   "date": "2026-12-29",
+   "game": "SAS @ MEM",
+   "phase": "RS",
+   "part": "after",
+   "rows": 208
+  },
+  {
+   "id": "21718386",
+   "nba_id": "0022600467",
+   "date": "2026-12-29",
+   "game": "MIL @ OKC",
+   "phase": "RS",
+   "part": "after",
+   "rows": 183
+  },
+  {
+   "id": "21718387",
+   "nba_id": "0022600468",
+   "date": "2026-12-29",
+   "game": "BKN @ POR",
+   "phase": "RS",
+   "part": "after",
+   "rows": 234
+  },
+  {
+   "id": "21718388",
+   "nba_id": "0022600469",
+   "date": "2026-12-29",
+   "game": "PHI @ SAC",
+   "phase": "RS",
+   "part": "after",
+   "rows": 232
+  },
+  {
+   "id": "21718389",
+   "nba_id": "0022600470",
+   "date": "2026-12-29",
+   "game": "HOU @ LAL",
+   "phase": "RS",
+   "part": "after",
+   "rows": 203
   }
  ],
  "waiting": [
@@ -4332,78 +4413,6 @@
    "game": "DEN @ LAL",
    "phase": "RS",
    "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718381",
-   "nba_id": "0022600462",
-   "date": "2026-12-29",
-   "game": "CHI @ ATL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718382",
-   "nba_id": "0022600463",
-   "date": "2026-12-29",
-   "game": "ORL @ CHA",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718383",
-   "nba_id": "0022600464",
-   "date": "2026-12-29",
-   "game": "LAC @ IND",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718384",
-   "nba_id": "0022600465",
-   "date": "2026-12-29",
-   "game": "MIA @ DAL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718385",
-   "nba_id": "0022600466",
-   "date": "2026-12-29",
-   "game": "SAS @ MEM",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718386",
-   "nba_id": "0022600467",
-   "date": "2026-12-29",
-   "game": "MIL @ OKC",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718387",
-   "nba_id": "0022600468",
-   "date": "2026-12-29",
-   "game": "BKN @ POR",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718388",
-   "nba_id": "0022600469",
-   "date": "2026-12-29",
-   "game": "PHI @ SAC",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718389",
-   "nba_id": "0022600470",
-   "date": "2026-12-29",
-   "game": "HOU @ LAL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
   }
  ],
  "left_out": [
@@ -4423,8 +4432,8 @@
    "sha256": "5cbb32ea731a89d1ca6996318d66a555d29034b4fc09d6bb6c5878d6a4b313be"
   },
   "after.csv": {
-   "pairs": 9287,
-   "sha256": "9ccf04ea89934f2085bdc532b8e16206a34f7f18e936354ac8f092d6cb87253c"
+   "pairs": 11004,
+   "sha256": "2e8c001061a22755cb163284553e8dabb766fdb3c347fedcb98c624d8c90e2b5"
   },
   "po.csv": {
    "pairs": 0,

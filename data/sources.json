@@ -1,10 +1,10 @@
 {
  "about": "Where the numbers on hoopsmatic.com/matchups/ come from. Written by build/build_from_totals.py.",
  "season": "2026-27",
- "through": "2026-12-28",
+ "through": "2026-12-29",
  "finished_games": 490,
  "games_by_source": {
-  "Ball Don't Lie": 46,
+  "Ball Don't Lie": 55,
   "NBA.com": 434,
   "NBA.com (this game only)": 1
  },
@@ -41,71 +41,7 @@
    "source": "Ball Don't Lie"
   }
  },
- "waiting": [
-  {
-   "nba_id": "0022600462",
-   "date": "2026-12-29",
-   "game": "CHI @ ATL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600463",
-   "date": "2026-12-29",
-   "game": "ORL @ CHA",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600464",
-   "date": "2026-12-29",
-   "game": "LAC @ IND",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600465",
-   "date": "2026-12-29",
-   "game": "MIA @ DAL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600466",
-   "date": "2026-12-29",
-   "game": "SAS @ MEM",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600467",
-   "date": "2026-12-29",
-   "game": "MIL @ OKC",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600468",
-   "date": "2026-12-29",
-   "game": "BKN @ POR",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600469",
-   "date": "2026-12-29",
-   "game": "PHI @ SAC",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600470",
-   "date": "2026-12-29",
-   "game": "HOU @ LAL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  }
- ],
+ "waiting": [],
  "games": [
   {
    "nba_id": "0022600001",
@@ -3520,7 +3456,79 @@
    "game": "MIN @ DEN",
    "phase": "RS",
    "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600462",
+   "bdl_id": "21718381",
+   "date": "2026-12-29",
+   "game": "CHI @ ATL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600463",
+   "bdl_id": "21718382",
+   "date": "2026-12-29",
+   "game": "ORL @ CHA",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600464",
+   "bdl_id": "21718383",
+   "date": "2026-12-29",
+   "game": "LAC @ IND",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600465",
+   "bdl_id": "21718384",
+   "date": "2026-12-29",
+   "game": "MIA @ DAL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600466",
+   "bdl_id": "21718385",
+   "date": "2026-12-29",
+   "game": "SAS @ MEM",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600467",
+   "bdl_id": "21718386",
+   "date": "2026-12-29",
+   "game": "MIL @ OKC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600468",
+   "bdl_id": "21718387",
+   "date": "2026-12-29",
+   "game": "BKN @ POR",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600469",
+   "bdl_id": "21718388",
+   "date": "2026-12-29",
+   "game": "PHI @ SAC",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600470",
+   "bdl_id": "21718389",
+   "date": "2026-12-29",
+   "game": "HOU @ LAL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
   }
  ],
- "made_from": "41476f791150a1a2464dd5d8478ebb3cceca3f2aa317525cd89db277c744f782"
+ "made_from": "eecc9b9fe9e542642d9fe582b24f5e071f721dce2aeebec4af3b7ef262f707f2"
 }
