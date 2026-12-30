@@ -4332,6 +4332,78 @@
    "game": "DEN @ LAL",
    "phase": "RS",
    "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718381",
+   "nba_id": "0022600462",
+   "date": "2026-12-29",
+   "game": "CHI @ ATL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718382",
+   "nba_id": "0022600463",
+   "date": "2026-12-29",
+   "game": "ORL @ CHA",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718383",
+   "nba_id": "0022600464",
+   "date": "2026-12-29",
+   "game": "LAC @ IND",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718384",
+   "nba_id": "0022600465",
+   "date": "2026-12-29",
+   "game": "MIA @ DAL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718385",
+   "nba_id": "0022600466",
+   "date": "2026-12-29",
+   "game": "SAS @ MEM",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718386",
+   "nba_id": "0022600467",
+   "date": "2026-12-29",
+   "game": "MIL @ OKC",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718387",
+   "nba_id": "0022600468",
+   "date": "2026-12-29",
+   "game": "BKN @ POR",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718388",
+   "nba_id": "0022600469",
+   "date": "2026-12-29",
+   "game": "PHI @ SAC",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718389",
+   "nba_id": "0022600470",
+   "date": "2026-12-29",
+   "game": "HOU @ LAL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
   }
  ],
  "left_out": [

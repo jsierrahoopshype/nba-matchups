@@ -2,7 +2,7 @@
  "about": "Where the numbers on hoopsmatic.com/matchups/ come from. Written by build/build_from_totals.py.",
  "season": "2026-27",
  "through": "2026-12-28",
- "finished_games": 481,
+ "finished_games": 490,
  "games_by_source": {
   "Ball Don't Lie": 46,
   "NBA.com": 434,
@@ -41,7 +41,71 @@
    "source": "Ball Don't Lie"
   }
  },
- "waiting": [],
+ "waiting": [
+  {
+   "nba_id": "0022600462",
+   "date": "2026-12-29",
+   "game": "CHI @ ATL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600463",
+   "date": "2026-12-29",
+   "game": "ORL @ CHA",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600464",
+   "date": "2026-12-29",
+   "game": "LAC @ IND",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600465",
+   "date": "2026-12-29",
+   "game": "MIA @ DAL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600466",
+   "date": "2026-12-29",
+   "game": "SAS @ MEM",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600467",
+   "date": "2026-12-29",
+   "game": "MIL @ OKC",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600468",
+   "date": "2026-12-29",
+   "game": "BKN @ POR",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600469",
+   "date": "2026-12-29",
+   "game": "PHI @ SAC",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600470",
+   "date": "2026-12-29",
+   "game": "HOU @ LAL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  }
+ ],
  "games": [
   {
    "nba_id": "0022600001",
@@ -3458,5 +3522,5 @@
    "source": "Ball Don't Lie"
   }
  ],
- "made_from": "a09cd72a282636d699bb6e01682e6090428430510432af8df27ef6fd2993c30a"
+ "made_from": "41476f791150a1a2464dd5d8478ebb3cceca3f2aa317525cd89db277c744f782"
 }
