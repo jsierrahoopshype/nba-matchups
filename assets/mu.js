@@ -399,7 +399,7 @@
       '<span class="nm">' + esc(e.o[2]) + '<small>guarded by ' + esc(e.d[2]) + '</small></span><span class="num">' + valFn(e) + '</span></a></li>').join('') + '</ol>';
   }
   function renderHome(H) {
-    const sw = H.swingWindow, swLab = spanLabel(sw);
+    const sw = H.swingWindow, swLab = spanLabel(sw), swMin = H.swingMin || H.minPoss;
     let h = '<section class="block" aria-labelledby="marqH"><h2 class="bh" id="marqH">Matchups to know</h2><div class="grid g4">' +
       (H.marquee || []).map(m => '<a class="mcard" href="' + entryHref(m.e) + '"><span class="mc-heads">' +
         face(who(m.e.o), 40) + face(who(m.e.d), 40) + '<span>' + esc(m.e.o[2]) + ' guarded by ' + esc(m.e.d[2]) + '</span></span><span class="mc-t">' + cardSentence(m) + '</span></a>').join('') + '</div></section>';
@@ -415,8 +415,8 @@
       rowsList(H.drops || [], e => '<span class="gap lo" style="background:rgba(31,95,191,.28)">' + sgn(e.gap) + '</span><small>' + poss(e.poss) + ' poss.</small>') +
       '<h2 class="bh" style="margin-top:1rem">Biggest scoring jumps against a defender</h2>' +
       rowsList(H.jumps || [], e => '<span class="gap hi" style="background:rgba(180,83,9,.28)">' + sgn(e.gap) + '</span><small>' + poss(e.poss) + ' poss.</small>') +
-      '<p class="note">Points per 100 matchup possessions against that defender minus the scorer’s rate against everyone else, ' + esc(swLab) + ', ' + H.minPoss + '+ possessions. ' +
-      (sw !== 'ytd' ? 'This season only ' + ((H.swingCount || {}).ytd || 0) + ' pairs have reached ' + H.minPoss + ' possessions so far, so these use the last three seasons. ' : '') +
+      '<p class="note">Points per 100 matchup possessions against that defender minus the scorer’s rate against everyone else, ' + esc(swLab) + '. Minimum: ' + swMin + ' possessions' + (H.swingGames > 1 ? ' and ' + H.swingGames + ' games' : '') + '. Each player appears once per list. ' +
+      (sw !== 'ytd' ? 'This season only ' + ((H.swingCount || {}).ytd || 0) + ' pairs have reached 50 possessions so far, so these use the last three seasons. ' : '') +
       'Ranked with the sample in mind, so a short streak does not outrank a long pattern.</p></section></div>';
     const R = H.ranking || {}, keys = [H.ytdLabel].concat((H.seasons || []).filter(s => s !== H.ytdLabel)).concat(['all']).filter(k => R[k]);
     h += '<section class="block" aria-labelledby="rankH"><h2 class="bh" id="rankH">Most frequent matchups</h2><div class="toggle" role="group" aria-label="Season">' +

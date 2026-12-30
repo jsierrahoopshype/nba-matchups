@@ -28,13 +28,16 @@ data/x/base.json  every player's tracked totals ON OFFENSE, per slice:
 data/x/home.json  the homepage's picks, recomputed every run (structured
   numbers only; the page writes the sentences):
     frequent   this season's most frequent assignments (scorer, defender)
-    drops/jumps biggest qualifying gaps vs the scorer's usual rate, this season
-               when at least SWING_MIN_COUNT pairs reach MIN_POSS, else the last
-               three seasons (the window is named in the file)
+    drops/jumps biggest gaps vs the scorer's usual rate, each player at most once
+               per list. This season, at the highest of SWING_MINS that leaves
+               SWING_MIN_COUNT pairs with SWING_GAMES games; when none does (early
+               in a season), the last three seasons at MIN_POSS. swingWindow and
+               swingMin name the span and the minimum in use
     marquee    four cards, each with the number that earns its spot
     featured   one player and one finding about him
     ranking    most frequent assignments per season (filterable on the page)
     chips      common pairs, one tap away in the picker
+  marquee and chips: each player at most once in each, too.
 
 Sample rules (documented in build/README.md, "Sample threshold"):
   MIN_POSS = 100   below it a comparison is "Limited sample" and no gap is shown.
@@ -62,7 +65,9 @@ WINDOWS = {"ytd": 1, "last3": 3, "last5": 5}
 MIN_POSS = 100          # a gap is shown only from here (see README "Sample threshold")
 SHRINK = 600            # possessions at which half of an observed gap is trusted
 LISTED = 9.95           # the source lists an opponent from 10.0 career possessions
-SWING_MIN_COUNT = 6
+SWING_MINS = (100, 75, 50)     # this season's drops and jumps: the highest that leaves...
+SWING_MIN_COUNT = 100          # ...this many pairs
+SWING_GAMES = 2
 TOP_FREQ = 12
 TOP_SWING = 8
 RANK_ROWS = 30
@@ -115,6 +120,25 @@ def gap(pair_poss, pair_pts, b):
     if not b or pair_poss <= 0:
         return None
     return 100.0 * pair_pts / pair_poss - 100.0 * b[1] / b[0]
+
+
+def swing_min(pairs):
+    """The minimum for this season's drops and jumps, or None. pairs: entries with games and poss."""
+    for m in SWING_MINS:
+        if sum(e["poss"] >= m and e["games"] >= SWING_GAMES for e in pairs) >= SWING_MIN_COUNT:
+            return m
+    return None
+
+
+def once_each(entries, n, seen=None):
+    """The first n entries in which no player, scorer or defender, was in an earlier one."""
+    out, seen = [], set() if seen is None else seen
+    for e in entries:
+        two = {e["o"][1], e["d"][1]}
+        if len(out) < n and not two & seen:
+            seen |= two
+            out.append(e)
+    return out
 
 
 def main() -> int:
@@ -184,13 +208,13 @@ def main() -> int:
         e["b"] = b
         return e
 
-    def swings(s):
+    def swings(s, least):
         out = []
         for slug, p in players.items():
             for o in p.get("asOff") or []:
                 x = slice_of(o, s)
                 n = float(x.get("poss") or 0)
-                if n < MIN_POSS:
+                if n < least:
                     continue
                 e = entry(p, o, s)
                 g = gap(e["poss"], e["pts"], e["b"])
@@ -210,12 +234,15 @@ def main() -> int:
         rows.sort(key=lambda r: (-r[0], r[1], r[2].get("slug") or ""))
         return [entry(players[slug], o, s) for _, slug, o in rows[:n]]
 
-    ytd_swings = swings("ytd")
-    sw_window = "ytd" if len(ytd_swings) >= SWING_MIN_COUNT else "last3"
-    sw = ytd_swings if sw_window == "ytd" else swings("last3")
+    ytd_swings = [e for e in swings("ytd", min(SWING_MINS)) if e["games"] >= SWING_GAMES]
+    sw_min = swing_min(ytd_swings)
+    sw_window = "ytd" if sw_min else "last3"
+    sw = [e for e in ytd_swings if e["poss"] >= sw_min] if sw_min else swings("last3", MIN_POSS)
+    sw_min = sw_min or MIN_POSS
     key = lambda e: (e["o"][1], e["d"][1])
-    drops = sorted([e for e in sw if e["gap"] < 0], key=lambda e: (e["score"], key(e)))[:TOP_SWING]
-    jumps = sorted([e for e in sw if e["gap"] > 0], key=lambda e: (-e["score"], key(e)))[:TOP_SWING]
+    all_drops = sorted([e for e in sw if e["gap"] < 0], key=lambda e: (e["score"], key(e)))
+    all_jumps = sorted([e for e in sw if e["gap"] > 0], key=lambda e: (-e["score"], key(e)))
+    drops, jumps = once_each(all_drops, TOP_SWING), once_each(all_jumps, TOP_SWING)
     freq = frequent("ytd", TOP_FREQ)
 
     # ---- most frequent assignments per season (the filterable ranking) ----
@@ -233,20 +260,16 @@ def main() -> int:
         rows.sort(key=lambda e: (-e["poss"], e["o"][1], e["d"][1]))
         ranking[s] = rows[:RANK_ROWS]
 
-    # ---- marquee: four distinct pairs, each with the number that earns it --
+    # ---- marquee: four pairs of eight different players, each with the number that earns it --
     used = set()
 
     def take(cands, kind, extra=None):
-        for e in cands:
-            k = frozenset((e["o"][1], e["d"][1]))
-            if k in used:
-                continue
-            used.add(k)
+        for e in once_each(cands, 1, used):
             return dict({"kind": kind, "e": e}, **(extra or {}))
         return None
 
     day = int((meta.get("latest_game_date") or "2000-01-01").replace("-", ""))
-    marquee = [take(freq, "frequent"), take(drops, "drop"), take(jumps, "jump")]
+    marquee = [take(freq, "frequent"), take(all_drops, "drop"), take(all_jumps, "jump")]
     heroes = json.loads((DATA / "hero_matchups.json").read_text(encoding="utf-8")).get("hero_matchups") or []
     hero_cands = []
     for i in range(len(heroes)):
@@ -288,21 +311,12 @@ def main() -> int:
                     "kind": "drop" if cands[0]["gap"] < 0 else "jump"}
         break
 
-    chips = []
-    seen = set()
-    for e in freq + ranking["all"]:
-        k = frozenset((e["o"][1], e["d"][1]))
-        if k in seen:
-            continue
-        seen.add(k)
-        chips.append({"o": e["o"], "d": e["d"], "page": e["page"]})
-        if len(chips) == 8:
-            break
+    chips = [{"o": e["o"], "d": e["d"], "page": e["page"]} for e in once_each(freq + ranking["all"], 8)]
 
     home = {"v": 1, "ytdLabel": ytd_label, "seasons": seasons,
             "latest": meta.get("latest_game_date") or "",
-            "minPoss": MIN_POSS, "swingWindow": sw_window,
-            "swingCount": {"ytd": len(ytd_swings)},
+            "minPoss": MIN_POSS, "swingWindow": sw_window, "swingMin": sw_min,
+            "swingGames": SWING_GAMES if sw_window == "ytd" else 1, "swingCount": {"ytd": len(ytd_swings)},
             "frequent": freq, "drops": drops, "jumps": jumps,
             "marquee": marquee, "featured": featured, "ranking": ranking, "chips": chips}
 
@@ -317,9 +331,9 @@ def main() -> int:
         changed += 1
         if not args.check:
             path.write_text(text, encoding="utf-8", newline="\n")
-    print("data/x: %s %d file(s); %d players, swings window %s (%d this season at %d+ poss)"
+    print("data/x: %s %d file(s); %d players, swings window %s at %d+ poss (%d pairs this season at %d+)"
           % ("would change" if args.check else "changed", changed, len(off), sw_window,
-             len(ytd_swings), MIN_POSS))
+             sw_min, len(ytd_swings), min(SWING_MINS)))
     return 1 if (args.check and changed) else 0
 
 
