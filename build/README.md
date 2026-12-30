@@ -813,7 +813,12 @@ from chance alone (measured on the data: the gap's variance times n stays near 1
 about 300 possessions). So:
 
 - Under **100 matchup possessions** (about +/-10 points per 100 of noise) the page shows
-  "Limited sample" and no gap, and the pair stays out of the drop/jump rankings.
+  "Limited sample" and no gap, and the pair stays out of the drop/jump rankings there.
+- The homepage's drops and jumps for this season use the highest minimum of 100, 75 and 50
+  possessions that leaves at least 100 pairs with 2 or more games together, and the note under
+  them states it. When not even 50 does (early in a season), they use the last three seasons
+  at 100. Each player appears at most once per list, as scorer or defender, and so do the
+  players of "Matchups to know" and of the quick picks. Tests: `python build/test_derived.py`.
 - At 100 or more, the gap is colored by how large it is against that noise: within one noise
   unit it is grey ("within what chance alone produces"), one to two is a moderate tint, two or
   more a strong one. Blue = the scorer scored less (good for the defense), orange = more.
