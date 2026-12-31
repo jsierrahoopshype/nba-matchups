@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798648069,
+  "generated_at": 1798714622,
   "archive_rows_seen": 1253508,
   "qualifying_players": 1280,
   "pages_written": 1280,
@@ -20,5 +20,31 @@
     "2017-18"
   ],
   "latest_game_date": "2026-12-29",
-  "games_ytd": 490
+  "games_ytd": 490,
+  "waiting": [
+    {
+      "date": "2026-12-30",
+      "game": "NOP @ DET"
+    },
+    {
+      "date": "2026-12-30",
+      "game": "WAS @ TOR"
+    },
+    {
+      "date": "2026-12-30",
+      "game": "BOS @ CHI"
+    },
+    {
+      "date": "2026-12-30",
+      "game": "PHI @ PHX"
+    },
+    {
+      "date": "2026-12-30",
+      "game": "NYK @ UTA"
+    },
+    {
+      "date": "2026-12-30",
+      "game": "HOU @ GSW"
+    }
+  ]
 }

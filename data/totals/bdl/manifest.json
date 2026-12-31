@@ -4413,6 +4413,54 @@
    "game": "DEN @ LAL",
    "phase": "RS",
    "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718390",
+   "nba_id": "0022600471",
+   "date": "2026-12-30",
+   "game": "NOP @ DET",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718392",
+   "nba_id": "0022600472",
+   "date": "2026-12-30",
+   "game": "WAS @ TOR",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718393",
+   "nba_id": "0022600473",
+   "date": "2026-12-30",
+   "game": "BOS @ CHI",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718394",
+   "nba_id": "0022600474",
+   "date": "2026-12-30",
+   "game": "PHI @ PHX",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718395",
+   "nba_id": "0022600475",
+   "date": "2026-12-30",
+   "game": "NYK @ UTA",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718396",
+   "nba_id": "0022600476",
+   "date": "2026-12-30",
+   "game": "HOU @ GSW",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
   }
  ],
  "left_out": [
