@@ -1,8 +1,8 @@
 {
-  "generated_at": 1798714622,
+  "generated_at": 1798734595,
   "archive_rows_seen": 1253508,
-  "qualifying_players": 1280,
-  "pages_written": 1280,
+  "qualifying_players": 1281,
+  "pages_written": 1281,
   "top_pairs_kept": 2013,
   "h2h_pairs_written": 1319,
   "qualify_min_poss": 100,
@@ -19,32 +19,6 @@
     "2018-19",
     "2017-18"
   ],
-  "latest_game_date": "2026-12-29",
-  "games_ytd": 490,
-  "waiting": [
-    {
-      "date": "2026-12-30",
-      "game": "NOP @ DET"
-    },
-    {
-      "date": "2026-12-30",
-      "game": "WAS @ TOR"
-    },
-    {
-      "date": "2026-12-30",
-      "game": "BOS @ CHI"
-    },
-    {
-      "date": "2026-12-30",
-      "game": "PHI @ PHX"
-    },
-    {
-      "date": "2026-12-30",
-      "game": "NYK @ UTA"
-    },
-    {
-      "date": "2026-12-30",
-      "game": "HOU @ GSW"
-    }
-  ]
+  "latest_game_date": "2026-12-30",
+  "games_ytd": 496
 }

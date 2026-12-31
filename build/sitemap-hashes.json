@@ -2,8 +2,8 @@
  "_about": "Content hash and <lastmod> per sitemap URL. Written by build/update_sitemap_lastmod.py; commit it with sitemap.xml.",
  "urls": {
   "https://hoopsmatic.com/matchups/": {
-   "hash": "88906bc798a4c6a527cd451d3bbc97822efd7107f57df7d65a4dfe93a0ac05b1",
-   "lastmod": "2026-12-30"
+   "hash": "9c47b07bea58a7e0a51bce7188acf49448b8f39342dd37dd3be4bd82c2a0f87f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/aaron-gordon-vs-anthony-davis.html": {
    "hash": "11541e3ea3281cbbbc4cf3719ac336fb4b0f4c582d5068d48078dc1de246420d",
@@ -22,8 +22,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/m/aaron-gordon-vs-devin-booker.html": {
-   "hash": "4080a534246f6854119aaf531f73ecffb0c39d91739fa0ff67d8170e015998f5",
-   "lastmod": "2026-12-23"
+   "hash": "efcd6c327da9568ccd18814f818991bf8730cb269b86d27d1d0842d6a5b75c6d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/aaron-gordon-vs-draymond-green.html": {
    "hash": "3161aebd5c56fcb278eed2680fe92b709dc84ddd457ce4d86e30e049cc6166da",
@@ -150,8 +150,8 @@
    "lastmod": "2026-12-25"
   },
   "https://hoopsmatic.com/matchups/m/al-horford-vs-clint-capela.html": {
-   "hash": "c25231a635e63aeb0457a3e289c9d4a77076bdfd79fe3dacdc8b8524fc010ca6",
-   "lastmod": "2026-12-22"
+   "hash": "305eb3d6ffad6953772a64b80cfae838388b48dee2dc91414e98f1f0ff68ff78",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/al-horford-vs-domantas-sabonis.html": {
    "hash": "742aee3ec0407733b7ee25853e9acd42bc28894a021f38e002a80c6e1df7bd3a",
@@ -226,8 +226,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/alex-caruso-vs-devin-booker.html": {
-   "hash": "e0a67ddc507938240a60f7535fd18026416f254ce482c3be68c45da9a1581219",
-   "lastmod": "2026-12-23"
+   "hash": "45eccf72ba762bbb11d06f5d1a16f050300d68d9e1ad71fb86141b6186d42534",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/alex-caruso-vs-jalen-brunson.html": {
    "hash": "a5f3866726b13e1e3afa3a3c005d92cefecdb8d0223dc65963373c015552503c",
@@ -386,8 +386,8 @@
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/m/andrew-wiggins-vs-devin-booker.html": {
-   "hash": "6636acb44a62655d5b811e456125f698b369dda0a4b5af6d078821590db71720",
-   "lastmod": "2026-12-27"
+   "hash": "e3faddf2a9d7f87b1ed434a780fca29a5f2f6d65a814c4cd2da33ce4720ac34d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/andrew-wiggins-vs-dillon-brooks.html": {
    "hash": "3df89b5c4a593b5d1bd2567ac9466f82cf915b8dc80f3f477879bc3a9a78bb61",
@@ -502,8 +502,8 @@
    "lastmod": "2026-12-28"
   },
   "https://hoopsmatic.com/matchups/m/anthony-davis-vs-jaren-jackson-jr.html": {
-   "hash": "404fec9076fe044f1e3d32cf770c7110bee7ad26da4f4b442a79e90222632a57",
-   "lastmod": "2026-12-16"
+   "hash": "38bf0559a29c909fa403273b6715f05f2cf4818fe4e9382c7b3835152d652c67",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/anthony-davis-vs-jarrett-allen.html": {
    "hash": "55ae6264ce6458d4d6471fb0f61341161b1a687b8f49f6caee7663f83045d097",
@@ -586,8 +586,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/anthony-edwards-vs-devin-booker.html": {
-   "hash": "344c90f3cadb63d4a92743aa3bb5fbf4d5a9a64b0af838cbb527c6c4bbf3455f",
-   "lastmod": "2026-12-23"
+   "hash": "501456364421c97714ce64c0b56b841429f55fc39eb2b96f058cfa87a01d0da2",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/anthony-edwards-vs-dillon-brooks.html": {
    "hash": "4296199b906b056bd1cdbbdfbba006ab52035372bc04440e11c6d65b35545fa3",
@@ -614,8 +614,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/m/anthony-edwards-vs-kentavious-caldwell-pope.html": {
-   "hash": "f5c0c3f2c8250e907ee7bab5e64c490e0a74ee6998504b34e195e23d7a883e93",
-   "lastmod": "2026-12-22"
+   "hash": "afad92ac6806493b0ce5c668fd886a3d8aa9594351030545cbb4366cb9d77d1f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/anthony-edwards-vs-luguentz-dort.html": {
    "hash": "e3bc7b37bfa6737486bf8e6a5f64d058af86daf3b8e9011c088940eed9834d4d",
@@ -750,8 +750,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/bam-adebayo-vs-jaren-jackson-jr.html": {
-   "hash": "d0152a6594480e3159203a1382c6ebc801b10469319c4e5dddd75eef5ccd22e1",
-   "lastmod": "2026-12-22"
+   "hash": "e7239df3208cd3b336e4e6634f3a3c0f00bb50464120f492180176fb5bdbc525",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/bam-adebayo-vs-jarrett-allen.html": {
    "hash": "f0a25349203dec35d418b5fab0718eb1fba2cadcdfcd87a770edf5b1a92ee1cb",
@@ -918,8 +918,8 @@
    "lastmod": "2026-12-25"
   },
   "https://hoopsmatic.com/matchups/m/bogdan-bogdanovic-vs-kentavious-caldwell-pope.html": {
-   "hash": "d642d075d9fe4985e5110d703f8e0096b253bc0bfb41d05b25f5e4cc37c85f62",
-   "lastmod": "2026-12-25"
+   "hash": "62162ba1fa38e87cb6decc5674740843b611e8239725564e235c3ddfa81f0089",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/bojan-bogdanovic-vs-demar-derozan.html": {
    "hash": "210acca03c9407e20d02585f4477291508b8368e16d18082a819837e2d251822",
@@ -1006,8 +1006,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/m/bradley-beal-vs-kentavious-caldwell-pope.html": {
-   "hash": "465e76861f71377a992e7c14b1b34ecf92c5c51fb595d405839b525cc3db8c6b",
-   "lastmod": "2026-12-22"
+   "hash": "294c39facd269b7e692c5a9fc1685f565dcdb6f47f67d128d86da1d973117ed1",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/bradley-beal-vs-kyle-lowry.html": {
    "hash": "836e09f969d7e791b32c8ae5baec352c403a3e20c4b22e1211afa46928289e5d",
@@ -1190,8 +1190,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/m/bruce-brown-vs-devin-booker.html": {
-   "hash": "d2e563d880fe71846d958a4ba166f18d9c2050a98c9080e22c9111a51c2c81f6",
-   "lastmod": "2026-12-23"
+   "hash": "26a86560bb5ce877e581e8fc37340455f100afa6ffd918e5c90f4d975e5242f3",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/bruce-brown-vs-jayson-tatum.html": {
    "hash": "cf0f1d75bcfb70d9fd8ad6b06e978f9cf139e7bcc3183ae50af65365722f9f29",
@@ -1218,12 +1218,12 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/m/buddy-hield-vs-derrick-white.html": {
-   "hash": "29f8095782ad483bb60fde6599b1a5107b505bbaa93e989f1676b337e0e57ff4",
-   "lastmod": "2026-12-22"
+   "hash": "c2b6e950352b4d1e0a23c2335872636dc4368fa37232476a6628481e8b806b20",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/buddy-hield-vs-devin-booker.html": {
-   "hash": "f953e2764211d0f0f3a3deb25849941e0dd45c8a4ab729042dfe4f0ffa2c5b5a",
-   "lastmod": "2026-12-30"
+   "hash": "33713d4c7724e1c11c476373c296b99f73f74974d828c6c63d879fc23356266b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/buddy-hield-vs-dillon-brooks.html": {
    "hash": "d430fe4158de4cbcf3147b0213a3c6ea51efe60c63fc1d75156fcf3a752e7112",
@@ -1254,8 +1254,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/buddy-hield-vs-kentavious-caldwell-pope.html": {
-   "hash": "69c3b212006f8a0d1861c6236de1c5046aeace3342199d64d12875e4de21602c",
-   "lastmod": "2026-12-30"
+   "hash": "defd70427ecad461e6df106008501794386987c43c20d991ce197d52ebc32cf8",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/buddy-hield-vs-royce-oneale.html": {
    "hash": "7a49970954af94cce17767419b6c81ccd0a5fcc0f1ca1378d982ca73240250d3",
@@ -1342,8 +1342,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/m/chris-paul-vs-kentavious-caldwell-pope.html": {
-   "hash": "f0b230734dbabe15b8e297f87deb527e444d358ca5ff52e8219348052dd920dd",
-   "lastmod": "2026-12-22"
+   "hash": "d9abf3dff78ec7e0206eea2525277432e00c33ac84e3343b7569071f8a3423b0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/chris-paul-vs-klay-thompson.html": {
    "hash": "6bed289782253c300c59e3c47eb2366a0efc23afbba96a90e5c66e7d12b918d3",
@@ -1398,8 +1398,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/cj-mccollum-vs-devin-booker.html": {
-   "hash": "21209465f0b5823f9f8817cf7b49ef29264298cfcea158e6375af0d0c48b89eb",
-   "lastmod": "2026-12-23"
+   "hash": "784523b6a3bc29dd4e46cf2d5aea6d53bb06e6e878ff46d0588ae6ad7055b02e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/cj-mccollum-vs-donovan-mitchell.html": {
    "hash": "036692195b7b7f1e6ee346116dad0a33a1247426672ab52522419961459a523a",
@@ -1422,8 +1422,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/m/cj-mccollum-vs-kentavious-caldwell-pope.html": {
-   "hash": "f1bcba8e36b247958d254925c3b2fae7513f25ba7d889a78ec3b2f2594dc048d",
-   "lastmod": "2026-12-22"
+   "hash": "264f7171c9df1602c7c29cd88b3a7f5a112d66f4f0fdc7e92d55d5538a9417c8",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/cj-mccollum-vs-klay-thompson.html": {
    "hash": "d87fae1e79d1c679d26c5f66fd595152438d699af14d3d3294e9682233e11a70",
@@ -1642,8 +1642,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/damian-lillard-vs-kentavious-caldwell-pope.html": {
-   "hash": "3413f6ce928bf1df114053cbfef0add07d43acea307e20653e31814c28c6fdce",
-   "lastmod": "2026-12-22"
+   "hash": "80f83ef7909d1062e2997c9b2bd77d79ba1ddfcfa358280ce650c6c015ea5b4a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/damian-lillard-vs-klay-thompson.html": {
    "hash": "7b4b7a767aacfacb3431efe9149ccc0050b85fecf1193827138c395d74471174",
@@ -1714,8 +1714,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/dangelo-russell-vs-kentavious-caldwell-pope.html": {
-   "hash": "0f2fd323e097edc9dd77cbdcf268376caaa5d2e7dd80f5caccb071fb5ade7714",
-   "lastmod": "2026-12-22"
+   "hash": "d98750bce6cd0d718fd3bff3deb952a2ca00a64eca3f8c54363fa330a6fa1593",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/dangelo-russell-vs-klay-thompson.html": {
    "hash": "e45ffee80629af45eb2ece3d788f4e366da4716c592cffc82d4a71ffe568a71d",
@@ -1822,8 +1822,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/deaaron-fox-vs-dejounte-murray.html": {
-   "hash": "205dae8ee50af04986cff21d853c1f2df408dbd04b63c4e295f0d65da683019f",
-   "lastmod": "2026-12-22"
+   "hash": "6a0a2b323d73d98b01c7be45ffc17ee06bca748d175782878fb8e70c274c7232",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/deaaron-fox-vs-dennis-schroder.html": {
    "hash": "0351a48ac5faf6dd19faf97c953d566f364025f32fadf025283356cbdce41702",
@@ -2010,20 +2010,20 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/m/dejounte-murray-vs-ja-morant.html": {
-   "hash": "eff0fba5c67f7f02e41bbf43e28e1395f45a69148633b0197efb3fde7c8fd354",
-   "lastmod": "2026-12-22"
+   "hash": "8f1590a80302be4eafd54eedbd25a5e1cc3e3197f8ebdec68f7405ea855690b8",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/dejounte-murray-vs-jalen-brunson.html": {
    "hash": "62aa6b42bb958021aa0c8d8b145f189577d5cff648b45c4f7aa2d81fe75e2eab",
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/dejounte-murray-vs-jamal-murray.html": {
-   "hash": "081506d8c080115cd379873f677b3438100f9692d435efa4adcb1e99ac16e5cb",
-   "lastmod": "2026-12-29"
+   "hash": "5e7cb12462ab166d2000cb5281b6bd0bb93818003343c920bad51b200f9aa5b8",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/dejounte-murray-vs-jaylen-brown.html": {
-   "hash": "afad8527b645981d295e8bb4384f13a67784b118820395739e6cf789195c1399",
-   "lastmod": "2026-12-22"
+   "hash": "829c852d74e0490fe71604338970d85c1e5370e32526d455e396c331eaeec0d8",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/dejounte-murray-vs-luka-doncic.html": {
    "hash": "a819a8a021d170739a770431e966bbe430f9910a244312f0f4b6ecec63e8b35d",
@@ -2034,8 +2034,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/m/dejounte-murray-vs-russell-westbrook.html": {
-   "hash": "af0ecaa5e5594bc7c743e31aed6ff8a8c6cc1f963f84354d3fc611027c72474f",
-   "lastmod": "2026-12-22"
+   "hash": "cb00fe3fa579ca080bd98d69190ca2fd69181016254346da43b648a180ca2c55",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/demar-derozan-vs-derrick-jones-jr.html": {
    "hash": "2cf658d5dd22de882646f734b684b51a04b1793ccdd2f7b9df558d51e082d10a",
@@ -2294,92 +2294,92 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-dillon-brooks.html": {
-   "hash": "9a6c6bd96ae472b174a4cf4a7599c1ef60390397fabfd3ced410d2dd653f1e93",
-   "lastmod": "2026-12-23"
+   "hash": "20529d589d26cb4739c3f709db17f6a8be49c7df6a3102a849163e0daad85e9e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-dorian-finney-smith.html": {
-   "hash": "6e902ccaba308eb20326f67578abf0a1e47e4e90874a8a23b6145df7eb0c9d39",
-   "lastmod": "2026-12-23"
+   "hash": "67ee17c934c45902df79b93da9073a16d8e59cc73c3fe48de40ab2b3b74aadc9",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-gary-harris.html": {
-   "hash": "39a432cedc079a80bcf405c335eeda576eca2f70afe3d1af64e595121388e24b",
-   "lastmod": "2026-12-23"
+   "hash": "e86f8028a2c1f4ce5a6119c29e57fab6ea5c3034bddc6a8771686ba35cb4d8dd",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-herbert-jones.html": {
-   "hash": "14774196fc026ae7b3d81fbaac3156a1d5c589813875a0f41c6a1d62c6eae3aa",
-   "lastmod": "2026-12-25"
+   "hash": "88053f409435f7d640fafb03827ec20d1a76109c9c153e9943bad9093dda5e45",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-jaden-mcdaniels.html": {
-   "hash": "66c9d13fbd59d8fa92b5f817b91edbe1514586ca56edb9be18760e528b6edf72",
-   "lastmod": "2026-12-29"
+   "hash": "1c958543dd007db2009148938dbcd34e80967552e819c8c7476778108bf83e74",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-jimmy-butler-iii.html": {
-   "hash": "64e74de082ba88e1c1784176ee5d32a2af968f5a880265594653c3c541a4ce38",
-   "lastmod": "2026-12-23"
+   "hash": "26680678c54acae5a6dec5f84b81d0806f521d9c9f4be93c417608aca30b49dd",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-josh-hart.html": {
-   "hash": "2777132515ab9d89c83366a06098dd3f270d9db35db30ee71a9488f3190458de",
-   "lastmod": "2026-12-27"
+   "hash": "a07417545bc7f152f616cb8dc69bf2389a2695746470c5d4c671b24036346d2e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-jrue-holiday.html": {
-   "hash": "c39cc8d5ddccb57b288c994115ce851502fbbb5841cb343f06eda23065882708",
-   "lastmod": "2026-12-23"
+   "hash": "0247c988b5ca6083a0c95d9f14f35abd9fd41ade39b0116b3e61872fc19c0a42",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-keegan-murray.html": {
-   "hash": "6bc7bd1926219dbe84fe43402965fd76d2c377301dceea4904c7586f29a6e160",
-   "lastmod": "2026-12-23"
+   "hash": "23e5b063ac5c379d3270ad81c62a6c8d277c6b5f2a7d4ac9e3aa4d8e80863a52",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-kentavious-caldwell-pope.html": {
-   "hash": "8391f11a679fc828fe5ef8fe2b3261e0fb9186047037a9a927ac42338318581d",
-   "lastmod": "2026-12-23"
+   "hash": "eae862010d7ce057db91899bb545cf29997420a18662ff484ccb0a6db2b684eb",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-klay-thompson.html": {
-   "hash": "243f4ca79e5fe0255b2cec01d2a9930433f34e1ae42fc68621e014db5ab58951",
-   "lastmod": "2026-12-23"
+   "hash": "41287cf951c20f28b9edea86474b31d96ef2ea15459de4d5067de4503a5b5200",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-luguentz-dort.html": {
-   "hash": "e8870627fbea652c270c1ed035d7be0321299c01c796d932dfb709ac118eacae",
-   "lastmod": "2026-12-23"
+   "hash": "66187d2cec4e634dade1840dab427dcdc246ea554de41f63c4bfa8f618fbe7bc",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-marcus-smart.html": {
-   "hash": "2b4527e73432f42274f19800b4c1ef5fe30f8222eb00cb571633b8fde1d91d88",
-   "lastmod": "2026-12-23"
+   "hash": "c1701bb7caac19be12806492dc3567a41c28a31f58abadcdb55df673bc8798fc",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-patrick-beverley.html": {
-   "hash": "46043f8951489edb9a3f57ff8505a94591c870977f517802d9a32aa81d508cd9",
-   "lastmod": "2026-12-23"
+   "hash": "e4423b595ba0a63f43a9ce01f1b81508756d105e05dca78c254b438ba0d864af",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-paul-george.html": {
-   "hash": "c2a03ab057f07c368cc3960a283200330cdc2c20a5a54b89a8d28d5c744e077f",
-   "lastmod": "2026-12-27"
+   "hash": "7e341e2d2bf269d33f7620894d5ab2ed5ab409b0b56ad55718127b11a71c033d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-pj-tucker.html": {
-   "hash": "431614d194617efb8aa005e39d867f646da1db30af9a64f46b48cf784d356fa0",
-   "lastmod": "2026-12-23"
+   "hash": "3583c193337df35f8cfeba5990aae4dc800cbfc864692e585f367a4191db9d6b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-reggie-bullock-jr.html": {
-   "hash": "1952d250e9f2d556522675cddef338352919007a13b6d523389ed3e9ee4e6b5a",
-   "lastmod": "2026-12-23"
+   "hash": "c7052b6f7344f6b00b8d92d05c26e89ce759f4d6f87ca515061b595ede26618f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-royce-oneale.html": {
-   "hash": "490d03fb4bff03456d90651dc80bc6e7cf4f47756e86783ade8daea9c77ea2a0",
-   "lastmod": "2026-12-23"
+   "hash": "d8c0fd4a7c07c9aef84de86423e410d846ad59a22b52cfc3d5e1e86a9b0f74fb",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-russell-westbrook.html": {
-   "hash": "7742cad83520e6566d98769845329342603261701787428ee11837f0cb12914b",
-   "lastmod": "2026-12-23"
+   "hash": "f6acac09bf2722afda2ba04938355ccbb411a5a4a1afca1ba01567acad0a409d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-terance-mann.html": {
-   "hash": "a7000a3536fee43d8b6db5f85be6464dfa765b77fb1a5a22396ae7b023155448",
-   "lastmod": "2026-12-23"
+   "hash": "37050b32ac62706e487470597640d2a84185b521f7cda9955cccdc90868aecfa",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-tim-hardaway-jr.html": {
-   "hash": "3541fa15504d4d6e0ae204268513e118bc422812361cee4110f3a3f2af391c28",
-   "lastmod": "2026-12-23"
+   "hash": "5926ddd95f23df3ecda24b0e01c80660f4cc264ad8330d9398f148b5fd4cd3e5",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/devin-booker-vs-wesley-matthews.html": {
-   "hash": "d12d24cfbc3e74d3572e56f240e4904633b3779db3d4dd0a3846f656f14c5ec3",
-   "lastmod": "2026-12-23"
+   "hash": "6a8b98c2a8f9f46b9dbee84e43a31c5aae1fd23edd6a35d362c7877b362ccc90",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/dillon-brooks-vs-donovan-mitchell.html": {
    "hash": "9f548c8a483bb01dff44e46022538b7360eb0685f86377e88d4e1fb7d59b9825",
@@ -2566,8 +2566,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/m/donovan-mitchell-vs-kentavious-caldwell-pope.html": {
-   "hash": "2abb1640ca59b7bf423eefaf06fcd93ff4e82f57ba9c122e65ea6ce571973464",
-   "lastmod": "2026-12-23"
+   "hash": "6af1fc47a290a30119fa3a73a1d0ca2c005b367fdeb3a10140a962d0f37042a0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/donovan-mitchell-vs-klay-thompson.html": {
    "hash": "c09e78a46103c05b5fc5a568d1820bcf370ce56a262ab555ac5968d017bea6b6",
@@ -2678,8 +2678,8 @@
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/m/draymond-green-vs-jaren-jackson-jr.html": {
-   "hash": "9914def23069fb6f474aed49a2d266c512aa403d5ceb3a7e16b5d07d830fcfa5",
-   "lastmod": "2026-12-27"
+   "hash": "5fb7f3b158d50fc85fc389f9a1f21c6286e588749388a65aad5131682a38437c",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/draymond-green-vs-jaylen-brown.html": {
    "hash": "04047fe170d4a8e66e9095cdc542413f9d7ec84efb7de446aaaba66e8fa635b4",
@@ -2722,8 +2722,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/duncan-robinson-vs-kentavious-caldwell-pope.html": {
-   "hash": "fbe3e8f5d8cb9b61a1065f9db29b7e2c9e4124d00b5d36b2f7fa677a110a592f",
-   "lastmod": "2026-12-22"
+   "hash": "274f41ddc2b349a295aade94aa0f1a2ec58c3812d8ea22331f05a569f957a96f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/duncan-robinson-vs-kevin-huerter.html": {
    "hash": "21fcff3caa5492c652c8c66c356831a4a48ff2a41e488e81809ab06fb37f543c",
@@ -2938,8 +2938,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/m/gary-harris-vs-kentavious-caldwell-pope.html": {
-   "hash": "d912daa9ae130769c75f8edf69e186db7e7779a993fba8e45d08a9d2c7b2e538",
-   "lastmod": "2026-12-22"
+   "hash": "f25f793fb7fa8f871ae5e3e04d297a3b449c288afd3b75292feec4dbf8a1a32d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/gary-harris-vs-klay-thompson.html": {
    "hash": "40634dbfaf0e0311b82be16edb88cc7b76e1f9fbcba8d2783a8eb1b0e4e64884",
@@ -3118,8 +3118,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/m/harrison-barnes-vs-jaren-jackson-jr.html": {
-   "hash": "6f09887b62687925884c64d56417d9f35dc6118f85c594f6ba5b4ac9ae9155bb",
-   "lastmod": "2026-12-16"
+   "hash": "b99bc39cc324737b96bbb200ded83719dd88970a8c427e40f3d2b76deaa1699f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/harrison-barnes-vs-jayson-tatum.html": {
    "hash": "6d5a6daaf634219093af0d5df58ae412a9011a55aec27b13181a58a9a877702d",
@@ -3242,8 +3242,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/m/ivica-zubac-vs-jaren-jackson-jr.html": {
-   "hash": "a90a1cfce1d07350f263c84cad490a421edd17fea8b071d96b3e8980315b90de",
-   "lastmod": "2026-12-29"
+   "hash": "3c179395ce124f1a66b0859b9a36577abe977ad3ac9aa0282dfddfb37697aa24",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/ivica-zubac-vs-jaxson-hayes.html": {
    "hash": "b005ea233668cd9f397f547829242ed21f7a6d1f5071fb4c7d07add8ddcaccf0",
@@ -3414,8 +3414,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/jalen-brunson-vs-kentavious-caldwell-pope.html": {
-   "hash": "03f6b5059f79d0461e748308127ed8f498c3482bf032595487d9f9218a633710",
-   "lastmod": "2026-12-22"
+   "hash": "27383a1ffe5645747b08f7429efce07412c8929b369de9eddc76587bbdc65748",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jalen-brunson-vs-kyle-lowry.html": {
    "hash": "a2ed278faf628e88259ba9a0fb93d83b9ce4184cb8647f8c7363bf7835df8bb9",
@@ -3510,8 +3510,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/m/jamal-murray-vs-kentavious-caldwell-pope.html": {
-   "hash": "5f94595947a05937b80c5d3708db004169aea4781f3204063296bf2791150420",
-   "lastmod": "2026-12-29"
+   "hash": "c105cab266abcd975bff163388ae2ebc19468d9f8026ba24d3614e09aaf5613c",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jamal-murray-vs-kris-dunn.html": {
    "hash": "3919569878058d7d9f577fa2d2a0140aeff8e23de9eac7c62672b914ccdb7436",
@@ -3586,8 +3586,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/m/james-harden-vs-kentavious-caldwell-pope.html": {
-   "hash": "48c1dfc50d5420e4864c542b4c6a4e5f1efc156f4204277b3bf0460f48f2fee3",
-   "lastmod": "2026-12-23"
+   "hash": "7aad52c2b9948c5b3d8baae37783fa8cec86772b8217c8f5a11b4fed07a2c2da",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/james-harden-vs-kevin-durant.html": {
    "hash": "bd89d248ace95a69fde87140ada126787b779593c111de92bbb1c1b8af2c026d",
@@ -3650,24 +3650,24 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/m/jaren-jackson-jr-vs-jarred-vanderbilt.html": {
-   "hash": "87819d2f5b0f34f5aaf363880d91c6e1c56e926aede2927eec2c7bd4e9ae1bef",
-   "lastmod": "2026-12-16"
+   "hash": "577073c12011ceabc4a68e0ea1080ba5ab979f849877beefc09a3203abb7c396",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jaren-jackson-jr-vs-julius-randle.html": {
-   "hash": "d2193a6f76be681675f16158aa463d830e70a9ea66b88db25db7a55dadc86ad7",
-   "lastmod": "2026-12-25"
+   "hash": "168e5af5360b37001c6a5e638961bb404208dd3321292657b6c7aaaf6d969947",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jaren-jackson-jr-vs-karl-anthony-towns.html": {
-   "hash": "cea46241610bdc6d98cde66f0694f7e18ad3cdc41ed10d4ed4e57f7658bbd03d",
-   "lastmod": "2026-12-25"
+   "hash": "362bd0ad577697f85ef150f3a6f6861ee1d8741c8d095725ab24117f9b795d24",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jaren-jackson-jr-vs-lebron-james.html": {
-   "hash": "755d19e09cd99667b6bbfb97540eba1b91d6b71c44f0398917eb0d6794f809a2",
-   "lastmod": "2026-12-16"
+   "hash": "cccc9a4e1ddfc60f71c2f0fa1d89a6aa424d61f245b7fb34aa484c0ca20301b0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jaren-jackson-jr-vs-rudy-gobert.html": {
-   "hash": "fcb7c07cb7df25fdb0275908ca4d97c5634b956f8d4865afdb8c9bea244b4e11",
-   "lastmod": "2026-12-29"
+   "hash": "e3d5dee4159904755b1db46b6850ea9e1f83c65378867488a34540e931ff7a4a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jarrett-allen-vs-joel-embiid.html": {
    "hash": "2efe7c17ac68ea1f32870b8faeb0552b71b4abe17b7583296b6ef5fc9d964958",
@@ -3766,8 +3766,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/jaylen-brown-vs-kentavious-caldwell-pope.html": {
-   "hash": "ee47bf0efd04d5e10b7752193ae27d8c2514d5797a9c980dba0d8f6c6f34bcd6",
-   "lastmod": "2026-12-22"
+   "hash": "68c6cc966526888687c031813a3846c70c2b7b84566677d672fc9435af72eb7d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jaylen-brown-vs-khris-middleton.html": {
    "hash": "084b7b3183e67c8260fbbc8146ca57505bd1ddf0ebd35063788596086d8dc140",
@@ -4222,8 +4222,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/m/jrue-holiday-vs-kentavious-caldwell-pope.html": {
-   "hash": "c3c0ade4714cd7cb317f9a39ea897bd1448d23fa2c17639eadb9ad143699bf6f",
-   "lastmod": "2026-12-22"
+   "hash": "7c6b61040e86c4e3a1feb7b42dfe193f56a65678bb406ece59132999b2731545",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/jrue-holiday-vs-kevin-durant.html": {
    "hash": "05398a5dc1aad98add2a28834e912242608ada5d84e1608e9c9a94c440ef9968",
@@ -4474,36 +4474,36 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-klay-thompson.html": {
-   "hash": "0a71adf3f64fba1a9ca11435fe79143779f15564d96dfa372292135372b52a2e",
-   "lastmod": "2026-12-22"
+   "hash": "283c1b44f08d5a1f3e1cf62c1731aea2303472de7a711a0c724c33c3234427f5",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-mikal-bridges.html": {
-   "hash": "cb375d9790006d3efc7e9dfeda69cd111159310e2d71b49f51bc3bce0aa5bcc5",
-   "lastmod": "2026-12-23"
+   "hash": "9ce9eaaa6ca82907c1606afef63875d26e7c61629a0ce2f380044bbe70fe5a5b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-mike-conley.html": {
-   "hash": "fe76ae0317126be08d3da0bef5801c101884cfbe2532e0729b5a70c2ef909648",
-   "lastmod": "2026-12-22"
+   "hash": "c7032ec89dfab66629fb9acdbf30d9e524ad58ea698892ce44444de41dfea53e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-paul-george.html": {
-   "hash": "c0a67a17450708ff2b194f2d849f82219bdf91051b10eca15a5d56195e019a84",
-   "lastmod": "2026-12-27"
+   "hash": "afd5d1aa05a2f410ada8d9fe866eaa7b179feb4c9e7a96a4e1a2f98b57b4ae5f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-shai-gilgeous-alexander.html": {
-   "hash": "15768e7a5114883710dd4ff017ade4882c4b27d13a873529089bf0cc53fe871e",
-   "lastmod": "2026-12-27"
+   "hash": "cecacda80de4f7497e785678d54a0258d4131d75f06cfd424fdab48439f601a0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-stephen-curry.html": {
-   "hash": "cfd431840b1779c0efc3053b7540e0ea0b61070e2448e8dbfeea730c657f1fa6",
-   "lastmod": "2026-12-29"
+   "hash": "37c52e1658460df7a4f694b8b46be9dfaa20a24096076883b5ecb4239a238fd9",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-tim-hardaway-jr.html": {
-   "hash": "c25c2e6a668b73fc54b8fa692e6ab616558098f79cbf462bb0eec244365c0f02",
-   "lastmod": "2026-12-22"
+   "hash": "558ebb31026c902553093e54535cde2715882a2992b5545fa86adc287366a6a2",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kentavious-caldwell-pope-vs-zach-lavine.html": {
-   "hash": "c624d6feb2d34ca3bea8db94183d64de661e581d7e02a18b6a3fe6da75094c77",
-   "lastmod": "2026-12-30"
+   "hash": "e6d37a58d2f4346ed317fa9a94eaf52be541878d39a0c1d265e92bc298946aa1",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/m/kevin-durant-vs-khris-middleton.html": {
    "hash": "7b93dea23a9d08680ca8fc7940d067e83980741aff58f13f17894aa7d6461c93",
@@ -5318,8 +5318,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/ace-bailey.html": {
-   "hash": "62d4228875aaa7c142721f0db438f592a557fb7f538e029f95fc270e86392221",
-   "lastmod": "2026-12-29"
+   "hash": "0cc2033c1af4ad9896f2135af0441c36b072a011dda05366c874930ba64237df",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/adam-flagler.html": {
    "hash": "6ecedbd134981da113a50a977c1f688db7a516e2c9e176632d991c8b970cb996",
@@ -5342,8 +5342,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/adem-bona.html": {
-   "hash": "7fbdad9a7c191368ef5dc8456133452ba3bbd39529224d51bb1bca315d31e39c",
-   "lastmod": "2026-12-30"
+   "hash": "4ebcd7c838f123da763c69be6fe6789f822cff3447a02db0d4a4414e7d478d7d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/admiral-schofield.html": {
    "hash": "41f9afaceb79a7bf588f3f204eb13ff7b1b62e4ae59a2c86cbd27a8bc8ae6354",
@@ -5354,8 +5354,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/aj-dybantsa.html": {
-   "hash": "b76f551a02d42df947cf5287207f3bcdf1973278dd8aeaadbda4bf053e0ed18c",
-   "lastmod": "2026-12-29"
+   "hash": "39bbc9aa19df29a288fd80d9c1a6171617bbe9f332d9d9aee8ed05e87c364557",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/aj-green.html": {
    "hash": "1f33213da62ec9a29661dcdf65f7516cb7723210db796a793c08159922afe4b9",
@@ -5382,8 +5382,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/al-horford.html": {
-   "hash": "231a6104b68ad669efabac5e31959c9b9438247924f1e2a40db83c94e2b83c05",
-   "lastmod": "2026-12-29"
+   "hash": "05b525f6318100c0d4a7fbd704f6871193c440e8fa575a25f02272dc393edfed",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/al-jefferson.html": {
    "hash": "3d68ca6fa244616de966e9fb1849014038455abcb142095a85673b90ef98ab19",
@@ -5418,8 +5418,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/alex-caruso.html": {
-   "hash": "6d0800b08be2e720e6591ad53e93bfb30fef7a790dc0b2c81886b62017f6da5a",
-   "lastmod": "2026-12-30"
+   "hash": "117c4ba40a3294e094dc000dc207f90d87d97997f6815af617dcfa8d22416715",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/alex-ducas.html": {
    "hash": "e65702d4b3ad5d21e6544cc83bbdc9382235f3f1fcd30d5ce18e6d229afd8e2a",
@@ -5446,16 +5446,16 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/alex-sarr.html": {
-   "hash": "7c2a81ba8526ce468783b41ab853b02b7d4d1a877f53c8fec28838900a63f635",
-   "lastmod": "2026-12-29"
+   "hash": "5cfb714f82e8a4d9b4a38e6cae137638e85d2d9d92e64ba75721928f48778405",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/alfonzo-mckinnie.html": {
    "hash": "2bbf3fcc76f88049b9c6b26c7d2c2c75996e0a85f23fb2d1a4edc458292e212d",
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/p/alijah-martin.html": {
-   "hash": "c45007652cf37ee0288f38bb916703d72b3cad7d88543035657e5cca984d5e4b",
-   "lastmod": "2026-12-29"
+   "hash": "2579aabb118289a6dd2c9434273a6e2a889c2124d6fce126b9b15832801aeebf",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/alize-johnson.html": {
    "hash": "a766d0d39b4b248b591777f92e18607e33c098654968dcfe615760922b2ff4ac",
@@ -5466,8 +5466,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/allen-graves.html": {
-   "hash": "b3a315b4035f71d194363da39233846a309dd0afb1fb858ff6126e6b4a7f0810",
-   "lastmod": "2026-12-29"
+   "hash": "71668d551ebe314e33747f17ac07eaa67bc2c90b95d31e807c78be1f48e90661",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/allonzo-trier.html": {
    "hash": "76ea2f192d0da77bda12a1bfc193910da0a8f30219265567bdc67b6e0263c014",
@@ -5478,8 +5478,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/alperen-sengun.html": {
-   "hash": "d5818789841dffef2b32b8d42c46c4257705a4d8fce12cd0d626fee0030e428b",
-   "lastmod": "2026-12-30"
+   "hash": "424c2fd43a37cfed5981dbb615862431adf718fbee3bf883d1f6f9d913101c5b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/amari-bailey.html": {
    "hash": "27679691d69ab2b1d53880bb66d43ca0d079b3109a0cdaca6e3d9c3a6be69597",
@@ -5490,16 +5490,16 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/amen-thompson.html": {
-   "hash": "bbc9f9fef2cccd14b6db2be787358995e433a29019523213a26085da367aa382",
-   "lastmod": "2026-12-30"
+   "hash": "d29cedc183531deeb1b566e71f6f8e3f812531fd536fc48bb2739a8ebea84487",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/amile-jefferson.html": {
    "hash": "452ab01b7943a72b63aee23f797cf73556e6bb95518debf15f1fe8860d3ee288",
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/amir-coffey.html": {
-   "hash": "f88184772e2826dbc3274d62258fa78abcac4b0873ca98e3af0a09af99f36a7f",
-   "lastmod": "2026-12-23"
+   "hash": "905eb28ceb0266a1cf807b5b7187e9b551192c1676ed7a1de1233f293d3fef69",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/amir-johnson.html": {
    "hash": "756088f67230842b400b7592bc9d2b4777ecdb50fc59fecb99eca24e92b5170e",
@@ -5550,8 +5550,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/anfernee-simons.html": {
-   "hash": "d9cc7f1c6bd40259205db10b4a6ccb87437805dd7ed11c40e33da2f6e6ac32af",
-   "lastmod": "2026-12-30"
+   "hash": "bd5eab5de9c2f7622d5be85cf778e16761c49efe622d1b5f331219abc10792b5",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/ante-zizic.html": {
    "hash": "3db567709bcddbc2ff12ed9e1f97130ac3fe72a5f9c7167473505263ad1ad070",
@@ -5570,8 +5570,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/anthony-gill.html": {
-   "hash": "f5755af239d2e7a40b299ba6cac15751450a9ddbc1dc51ce38bd3a4e2f96833d",
-   "lastmod": "2026-12-22"
+   "hash": "beabe5b4895b58768c5b5a2a8206993e57e96a66d59b536df5245f59bb55c289",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/anthony-lamb.html": {
    "hash": "a64a4e1e7c24d479a0f08bdd2f945956261d7aaf1529d9de211d52c4b5ff4e8a",
@@ -5622,8 +5622,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/ausar-thompson.html": {
-   "hash": "c9da6c9377de9ea17682581ff7f3afb93f5b912a1062d929225a16fc11cd1cc5",
-   "lastmod": "2026-12-29"
+   "hash": "b273354754e39a841327a5491f2e18bc2eab73fc8de3e820c34b4b7bcb78aa27",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/austin-reaves.html": {
    "hash": "ec76aeb8fc020bfec8877839ea0fe1832c31d5b1af1c151f94d19bf82a33063c",
@@ -5654,8 +5654,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/baylor-scheierman.html": {
-   "hash": "c5559673568e682e1234c5c48df03c9128382b0fb2613cafa1c57c45873fe39a",
-   "lastmod": "2026-12-29"
+   "hash": "d1724c071735f09521fc817b0d7907bed2a752b72cea5dd19618643195c44bbf",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/ben-mclemore.html": {
    "hash": "56e8a2faf95287897e39639b51e472b8ab3f6e53741906824a6a13de4fe235f0",
@@ -5674,8 +5674,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/bennedict-mathurin.html": {
-   "hash": "05c395a9130fd8caaead0973ee7ef6642525045d402ede11d9521d42c400d539",
-   "lastmod": "2026-12-29"
+   "hash": "cf9439205b1f645cfc2803ee7c7f1afcdd881fc57fcf9c3da02578e91a29b99a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/bennett-stirtz.html": {
    "hash": "924f5f3b2e6b21fb5f635b3c50b1d47f6ce8a40245c239bd0661421c114df75f",
@@ -5686,8 +5686,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/bilal-coulibaly.html": {
-   "hash": "e79f347539f7f40f66acc2f84b2a2e33bdff5d8116cccc7df568cb3c2872e0d6",
-   "lastmod": "2026-12-29"
+   "hash": "ab5851259375bf63ddc92af3468a1d3ed1a028829f49a7c5c3ea47575ac97942",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/billy-garrett.html": {
    "hash": "09ff081bdad0e49593f57a9bef4356f59046edca153d33b0442e6123fe0b6aef",
@@ -5730,8 +5730,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/bogdan-bogdanovic.html": {
-   "hash": "5660d3a4de20fc6551ec805653b2765e1981333b8cfd014b4d64745e0cf8ff74",
-   "lastmod": "2026-12-29"
+   "hash": "afeffcff09669d893243472806a6882f054acfd76c078d17a11db7134622110f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/bojan-bogdanovic.html": {
    "hash": "a0f2529385bb8131a488d6b8fd5fb681e3a78273a9f0a4e0d5a765b46ed735a4",
@@ -5770,8 +5770,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/p/brandin-podziemski.html": {
-   "hash": "602a8fb300c441946adcb66a82ecd3b6d085caa2809d0dc423c2244eaecb61a3",
-   "lastmod": "2026-12-30"
+   "hash": "f395e28890e681963305f80245e5a11bcb033b58ce3df33f7bc175174b06873f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/brandon-boston.html": {
    "hash": "e97f87aed219cbe76014ed30757e4b52edf101ebef35ecbd8b752262891d87e1",
@@ -5794,8 +5794,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/brandon-knight.html": {
-   "hash": "2f3d7a74ab5ae8dfb7c9cb8666777f7701dc6801e4ba3dd9da02b73558fa9ee4",
-   "lastmod": "2026-12-29"
+   "hash": "2497adb12fbb827f33ab89e160b0becc80f94be3b330a30b673a79168f47a238",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/brandon-miller.html": {
    "hash": "554fe58e272ab24d825010e91eeefedfb1aa2af83886f8f0ef72d275dbad7c66",
@@ -5810,8 +5810,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/brandon-williams.html": {
-   "hash": "0a7956c9d8cd445d65970daec6507352442d4ef970087a5c7108992f0b43d6bd",
-   "lastmod": "2026-12-30"
+   "hash": "e474f300c71257f95563d6ffb4539a22a8e6a8ad5274050146eedfcab6f489a4",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/braxton-key.html": {
    "hash": "c5246a5a3453d1525cff0009bdef7691c8122ddf7fa9e6fb9335c66396a25424",
@@ -5830,8 +5830,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/brice-sensabaugh.html": {
-   "hash": "0678229441f02cfeb18348bd92239fcfaaa7ad14c6c2984d1eddd08ef3785ced",
-   "lastmod": "2026-12-29"
+   "hash": "4cba652b7adf317375f35a04bfc8322fa7be7b6f5c386be5b0e86afe0cfc0092",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/brodric-thomas.html": {
    "hash": "3a72ce87841664ebde2e44903a10d1c8b712f276875622fdbd70c62a531a1c56",
@@ -5870,24 +5870,24 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/bryce-mcgowens.html": {
-   "hash": "092ca99f8c66873e4e690f5b68544e067b92f9594a6dae1d277fe5030ff026cc",
-   "lastmod": "2026-12-29"
+   "hash": "433ff5e71d858c74db5a129eaca86486fd8ff5114d363ebf5b7eaee953ee2a80",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/bryn-forbes.html": {
    "hash": "868115a73850216d74108da7bb2951b6fc0c0f60a782e08d7d8a591dc47a6bba",
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/bub-carrington.html": {
-   "hash": "6ff07f4fbe1fbf078eea059b924e95cfb2cdce4e742390acbf1d61243a1e5db7",
-   "lastmod": "2026-12-29"
+   "hash": "5f374c4829c4ba0a82a688ce26b65323b80523fc849950412ee13c0ade82e9bd",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/buddy-boeheim.html": {
    "hash": "e6f2eaa9eaa27a51c7d6e1bb650bcf8d02c8bd209815b9ecfbf2286dfeceb1de",
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/buddy-hield.html": {
-   "hash": "e67868dd9b37c1aebd26b27587c33f073e4637037d8b1c3f749a875243f0af24",
-   "lastmod": "2026-12-30"
+   "hash": "e4eeb5db84875515bc6bf4fb07c2195adbb730432ddfbdb9cfc520d20cc7f5be",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/cade-cunningham.html": {
    "hash": "7db0a357da2bcf54145159fa0213c1e1059c490bdc706e062b5cea1227d0a28f",
@@ -5910,8 +5910,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/caleb-wilson.html": {
-   "hash": "c8c8b112e86ed38cb460166a6fea2f94b1abca4cf64cc019a38c9884e6daeb3b",
-   "lastmod": "2026-12-30"
+   "hash": "34871bbefaedff086046e7e289b5ad4974d3e3c91551b7305ee26d4813f5b71f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/cam-christie.html": {
    "hash": "572fae6e1dc1b00d6cdced8e7ed9cefa6606b4680e51e9655ba731b82d044219",
@@ -5930,8 +5930,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/cam-thomas.html": {
-   "hash": "81e9147390e24c871c3e6a8566c0f9179ac9283dbd21b4ac5dd99acf87564fa6",
-   "lastmod": "2026-12-29"
+   "hash": "6e47c4d8f9dd952c6ed09c38e8249bdd2d3849571d6d986af73c04614be1820c",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/cam-whitmore.html": {
    "hash": "2ded1ba08146b2fd243acb8e7c6891fcfe804f5a79cf831ef9de5f2e348215b8",
@@ -6014,12 +6014,12 @@
    "lastmod": "2026-12-09"
   },
   "https://hoopsmatic.com/matchups/p/charles-bassey.html": {
-   "hash": "4cf15776aae02e76715d1e1e29a727a98c6648e6fa8b04df13174f0b206f3778",
-   "lastmod": "2026-12-29"
+   "hash": "7bed19ba911725a35028cd39961d8ce587e7341d21789ed83d8c8af45d488f89",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/charlie-brown-jr.html": {
-   "hash": "bbe0b069d6ae33e86cb78a14cf0d6ef589e08281a08bbe3210928977a027d14f",
-   "lastmod": "2026-12-22"
+   "hash": "267f8a6720979347bd8ecd706914cfb8af308eecd4d900f2308e9d6e28b988ef",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/chasson-randle.html": {
    "hash": "6d7f6117e718d1065fab90be0867af2200f3feb833005b00cf89474f31527674",
@@ -6030,8 +6030,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/chaz-lanier.html": {
-   "hash": "1a575c2257e86ff4e4206abee169c9f4f25f6d6a2810d3b54c4535c5e2021062",
-   "lastmod": "2026-12-29"
+   "hash": "0fcb3f9378f09625d7f43cdb283ffd83ed243c3d23c1b3d93f3b0c65eaef888a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/cheick-diallo.html": {
    "hash": "f46fa5866c1e4b830a2ac520a5b64f169d72b1f04ad8183d5474d0e0692cae67",
@@ -6050,8 +6050,8 @@
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/p/chris-cenac-jr.html": {
-   "hash": "38c3670dab10fbe261e568f271a7b183426a2ec3ed12c51f90eb6f9d7f3f30ba",
-   "lastmod": "2026-12-27"
+   "hash": "9715c912b4e1d9911ea44396c31b5aca566639d17215a9c54081d11b5ef50d75",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/chris-chiozza.html": {
    "hash": "9f4f38ee5ff6655f7c42d0fff46dad99402fa012da6b6d351636f5c9bcccb79b",
@@ -6122,8 +6122,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/p/clint-capela.html": {
-   "hash": "ec325223f784d78bd7bf5dfea1c2d184496c484f111428cc9645349ed1963b62",
-   "lastmod": "2026-12-30"
+   "hash": "312ededae97b49d8a501b264ad24d05f5bcd80f9e4cf0603f52800302f6cde74",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/coby-white.html": {
    "hash": "51986d0a42324334b3d3993029c8743fa8838e4dd332872da1d9c3ab26122c16",
@@ -6162,12 +6162,12 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/collin-gillespie.html": {
-   "hash": "4c95bc3f3841f14cbed28874b7cc0a9f3dfbd3689d2f6a4d21287bd798384d1d",
-   "lastmod": "2026-12-30"
+   "hash": "28b48b6ecf9a6af02c8e19a3317358d6b535bd19415c63be3464afb36123b451",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/collin-murray-boyles.html": {
-   "hash": "4c2ba546238ec313cbd62614d26a386b5b46cce7797ef0103b7037ef715f266f",
-   "lastmod": "2026-12-29"
+   "hash": "69d992da04affcb13f29b38ba73bce6665de292b9c2a34f96774757cba55630e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/collin-sexton.html": {
    "hash": "8d843f72b991c69a9320baab5eeb1c4fc1f0963b3883059cd3d13e58c111b9cd",
@@ -6178,8 +6178,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/corey-brewer.html": {
-   "hash": "716db199093a5d46d4e22b7c5ede25e4abe64058c0c7a068fe0e7f334067e138",
-   "lastmod": "2026-12-23"
+   "hash": "3b8f41da32226ef0cca03b87808ba090deb24ecff1af255f6b433a662a77bf6a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/corey-kispert.html": {
    "hash": "ea908d8faca13abb6398736cf64a4a0f578ad8d5500e16a1535cefb2768cc772",
@@ -6294,8 +6294,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/daniss-jenkins.html": {
-   "hash": "2c7e10ba7a98d380697c677b5aaeb9ab817425974e83067a2c6ef5460bd12063",
-   "lastmod": "2026-12-29"
+   "hash": "eadc74f23e12bbe6fd80ef416039bc453cfc4c75931e9e12611467c0089a4aa4",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/danny-green.html": {
    "hash": "56d09246cc4539ed1c1cbbd4a5329848f4b8f0b2fc6da23f534889c67f9df791",
@@ -6314,8 +6314,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/danuel-house-jr.html": {
-   "hash": "5883bddec6731b5e367c12cdfa34221c21cf2d7d2747bab00e602a1c9519d640",
-   "lastmod": "2026-12-27"
+   "hash": "b45d2e7e2a683b90609753771fc49f092b11af383af2026beac02291c0753367",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/daquan-jeffries.html": {
    "hash": "88ec528e7590652c276e6ecfac37b1bcec18a6c328fba55ea4100bbfd2bd5be0",
@@ -6362,8 +6362,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/darryn-peterson.html": {
-   "hash": "0368a5f71374486104a311b3b493025005016ff7bae1cc2de113baeb48dd2ccb",
-   "lastmod": "2026-12-29"
+   "hash": "6f7b3ef4b23fda4e2585a96a2f32ba4f10cd379dea053cd4bf08ec3c9b6366e3",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/daryl-macon.html": {
    "hash": "17426dc4b21e93f8bd7daefb9dc63b218c0e2afe2a75ff95db5191ac6ca87b01",
@@ -6374,8 +6374,8 @@
    "lastmod": "2026-12-25"
   },
   "https://hoopsmatic.com/matchups/p/david-jones-garcia.html": {
-   "hash": "a6494fe4aabd1b713293d0031b0657db948d047efee9c044d13fb8e93efb1391",
-   "lastmod": "2026-12-29"
+   "hash": "d451286d53301282e76f92fa49a2ffc2d4a1b290c500c515497aa1c4cdb211f3",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/david-nwaba.html": {
    "hash": "18b16fef32ad81cedd73febf07f504c92cc17fb29f853bc021335c972942c088",
@@ -6410,12 +6410,12 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/dean-wade.html": {
-   "hash": "748885396f1788ff0e5dd30408b461353526d41ab064fc34fcfa786ec831ff07",
-   "lastmod": "2026-12-30"
+   "hash": "d222d5a7b3ee36aa780103f1101c3ed43a0de5afb93bd4f513cab90095841885",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/deandre-ayton.html": {
-   "hash": "54c18406e2d488e188274d6b6050eeff0c312915dfa0006dd772ef6baa97a53b",
-   "lastmod": "2026-12-28"
+   "hash": "d5ec3583857a082811a29c408ddafe7966a49b3147ad50dad437b4cd3c996788",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/deandre-bembry.html": {
    "hash": "a0caf0d9d2801fad017d6760a00c6b98f8206d6704d72b92fd102c53fc2cb49d",
@@ -6426,12 +6426,12 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/deandre-jordan.html": {
-   "hash": "6e704185d1acff625c002dfcb6637c11ba548bbb0f5485b26b7a50bbacc6dec7",
-   "lastmod": "2026-12-29"
+   "hash": "b33ef8b433d98a04f8e7eed47c503ad723db3ef727cda754b0f32402a6358a01",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/deandre-liggins.html": {
-   "hash": "ea31005de2774f86d12887cee73b850b798dd8bec242ca3bb4c047feaea692a9",
-   "lastmod": "2026-12-23"
+   "hash": "68f60c986282b0cb99c72f980856830709bbf0be7add7db5a2842b6273957db9",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/deanthony-melton.html": {
    "hash": "8e7b7982f6c3ea5fefa30328c2d97a1d1143a95b6a8ed52cb2b1506ab1d3715f",
@@ -6446,8 +6446,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/dejounte-murray.html": {
-   "hash": "b9b894676edc5887fd04bc1c27dc0c008f061f2414680393c2ae365a63406593",
-   "lastmod": "2026-12-30"
+   "hash": "59e4170a221dc2e78b999ec5808a6cd8dbff3933c387da8b7699d7284bdaa57e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/delon-wright.html": {
    "hash": "9411bf3b18191a7dcfdba0b4bcc36828837693e0ae8a1cb6a4910cedf2644a2a",
@@ -6498,8 +6498,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/derik-queen.html": {
-   "hash": "3f5dfc2cf7b117f879d7da8d593056e1d7a73e7962072ea9fd15d99b27389f98",
-   "lastmod": "2026-12-29"
+   "hash": "2334bc9fb1e98218356280b10bfc617e0b988beb19643f24407273672dbe6152",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/derrick-favors.html": {
    "hash": "60df62737d53a3d968b7b0f4e48960922849420e2995abe08ad65ec656b846c0",
@@ -6518,16 +6518,16 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/derrick-white.html": {
-   "hash": "7785c0debf9500ad90104188f9f443730086946ac3640b2bc8e4442c34dc77f0",
-   "lastmod": "2026-12-29"
+   "hash": "ad543780757a568154804ae6f1935cc78bc7531bfca70dd16de1dff3c7364f43",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/desmond-bane.html": {
    "hash": "827419410d01be6737ed0da4c72b9f4dff2c360547329e2237967906053b934a",
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/devin-booker.html": {
-   "hash": "27358634362b6003a637ddfcdea523d4442215aa2184880e111e550cfa649618",
-   "lastmod": "2026-12-29"
+   "hash": "4b7c7483b5631158f6b323d23c39d1e1ffe104456c90f4d8b01999bbcb083707",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/devin-cannady.html": {
    "hash": "2504436b66ba9c7d2230409d72168a6dcfb24e6d2271a23942f570f5f94bb9be",
@@ -6610,8 +6610,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/dominick-barlow.html": {
-   "hash": "09a9928c084b6362b75f8b41faa4d4154e3a215b33c779791f0158f3e378b12e",
-   "lastmod": "2026-12-30"
+   "hash": "5769b4edd0ce270c04aa6ccf9491ba89886a63137efabcf8628f8cc43bfdacd6",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/donovan-clingan.html": {
    "hash": "42e292e07487795d553b1ca576f588339c9df7534affe4a88719559ee16fa423",
@@ -6658,8 +6658,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/drew-timme.html": {
-   "hash": "e76940c126822d7f220538ecfd468e91e97696f381aaa0b3c05a3f5064bb4229",
-   "lastmod": "2026-12-29"
+   "hash": "5ca98a752fb9b9bcdf97e678306c85ad92f73e4b866b9dea30e1919c72df3d7a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/dru-smith.html": {
    "hash": "e40ba7253212708fe5df2dd87ceb9ccaa21822323de575611b430152d51b0672",
@@ -6670,8 +6670,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/p/duncan-robinson.html": {
-   "hash": "ae10d50e2789035433136e15f0fecd85f737cb13b288fb68857f43d59107068f",
-   "lastmod": "2026-12-29"
+   "hash": "633f2448947e31e3e57b0080ec9dcc0abec5d4ff21a9cf8438533ba141a5730e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/duop-reath.html": {
    "hash": "853eb82ffe61a4d4f4d9ac2d475bac1b71f5d923714ea3a9ed5eb7cb95ebf06c",
@@ -6682,8 +6682,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/dwayne-bacon.html": {
-   "hash": "57aeb02ef91b15a775ee052d53193a0a08f0616e79057ce90ccb6e41e2106c7f",
-   "lastmod": "2026-12-22"
+   "hash": "d7c0fdccc08fccc7a8ae842b806da0844cc19dfe63b8f9b2c5048c11cc683842",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/dwight-buycks.html": {
    "hash": "dff067532fdbb082563a942e775dc2ae6d67363cea8b4a487fd76315b0bd6b9a",
@@ -6722,8 +6722,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/ebuka-okorie.html": {
-   "hash": "d189a05def0d1bfe62386b5137354e4ab6c8560393d557f38fe3496d8327dac7",
-   "lastmod": "2026-12-29"
+   "hash": "eba713a21268f961f51b68b7975ca74181d53cc40e035e59860c637fc83da519",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/ed-davis.html": {
    "hash": "33a6780713179d1b383c98aa655bd52100bb6ffd127f42206460018806420cc2",
@@ -6806,8 +6806,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/ersan-ilyasova.html": {
-   "hash": "6673380bd565e4a789e243d72cb3fea7f4083cc18e725cdbe59077c3e18bf848",
-   "lastmod": "2026-12-27"
+   "hash": "603a2744d9c238a16835bfdd96b1366b31838a3d4c99f58478749a7e42232d1a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/ethan-thompson.html": {
    "hash": "011a068a2ee53710372c739036932c2fd49d005f92c39f60326646e5017ef552",
@@ -6910,8 +6910,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/georges-niang.html": {
-   "hash": "1796fd2e328566eaed4fe5f37fda9622fef74f5efa3b51e6ce868c7d5882d489",
-   "lastmod": "2026-12-30"
+   "hash": "472d36507e2c70d68bb9f249b537a085a501ece556f4754cd2e6565a8b5b2326",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/georgios-kalaitzakis.html": {
    "hash": "ba11b9fdf7c00943590b51de411bfafc0282e13244dcfd6915288dd7ca241552",
@@ -6958,8 +6958,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/gradey-dick.html": {
-   "hash": "9083d53cea9a581b0b58d3caddb99e67231b9b05c8a540eabdf0b274bb9cfc10",
-   "lastmod": "2026-12-30"
+   "hash": "d8350f45990b6cdd43fba5a54ff2ee4933b82bf7d758e3341f69685ac0deecd3",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/graham-ike.html": {
    "hash": "c955d6015fee998bd0ae5bb04b66960dafcc362675a051a81258f0cd013b010b",
@@ -6990,8 +6990,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/gui-santos.html": {
-   "hash": "445fe91d26ccaee10acaaed4d172f0a5f3b2fc0bbb2a0a68509b98f92f4cdf24",
-   "lastmod": "2026-12-30"
+   "hash": "2e17ee510dc3c02fc3a4538115b5c48c415102d82e58f24ce932bfe7f4a4fce6",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/hamidou-diallo.html": {
    "hash": "60aba7dfe1fb2b8cf5fd1e2039eaa28a30f55f90325ffe71f5361bcef9a62fb3",
@@ -7030,12 +7030,12 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/herbert-jones.html": {
-   "hash": "0914772ce352a9f3b8a7cb1f1f0a318d5d8a7096076c9f5b00d7f3287b531b8c",
-   "lastmod": "2026-12-29"
+   "hash": "5564c537e9dc6d38794636aabcf8aad180b1574e1808a33a4f3e41795ea33ffc",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/hugo-gonzalez.html": {
-   "hash": "89cea014c9b5f60ee2285743c32881d72680d335922b2b7add54cae31bf64395",
-   "lastmod": "2026-12-30"
+   "hash": "f4e05281058d202dd090835e60f7da75b9c5cec8fdf0679d3de309d6e3b61871",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/hunter-tyson.html": {
    "hash": "1fdfcc789bf6c0388a77aec52b2a9bb8f237ace25bcde7cde4af76a0d12b05fd",
@@ -7078,8 +7078,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/isaac-okoro.html": {
-   "hash": "ce157b0d9cc3f2de434273f74f1006a6a800929e632c860a9d375688ef0e8ba0",
-   "lastmod": "2026-12-30"
+   "hash": "d35aee2d02fc9c44377da0e6c18ab074ae36d36928f8636376d5bfdb6e304985",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/isaiah-briscoe.html": {
    "hash": "588feea0ee2f828a2d1b1b6c292b36bc3d1a19d18913d75dfe6cf72f424c263d",
@@ -7090,12 +7090,12 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/isaiah-collier.html": {
-   "hash": "2187c02fb0ebc64744949ea1a86f22cca6a519bc7b47ab5a7aed5572b49eb496",
-   "lastmod": "2026-12-30"
+   "hash": "947e0332f49b884347953f4d630306587789304a546c3cc39d88e6c3948eeac9",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/isaiah-crawford.html": {
-   "hash": "43b2c791b8b67ec8a3e7ce258b4816bb48070a5df38589526b9e46bfa1818920",
-   "lastmod": "2026-12-30"
+   "hash": "a008f5546633a32ec7d143cfef2a0fbe644520a2dacf73ae5229fe0acba03cef",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/isaiah-hartenstein.html": {
    "hash": "820a5f18bb5d9efc0f2f4adaa6bcd4575688cf71eadbb0995ee3d9de24dca776",
@@ -7110,8 +7110,8 @@
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/p/isaiah-joe.html": {
-   "hash": "4fc20da91dd4e8825389df15817b43d20dcb9bc84efc1595bac94bc4c45cee71",
-   "lastmod": "2026-12-29"
+   "hash": "4b55a5a17bc1eb749bd0f28c18fd4d0d886f122949f3a2175721a6abb1a3c33e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/isaiah-livers.html": {
    "hash": "32052ead777596c1a141190416296e4601ca8131807a712dde7f15f8ae1d834f",
@@ -7178,12 +7178,12 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jabari-smith-jr.html": {
-   "hash": "7e83dc46787db0effa89b6ac9be25caf8bd9966a52fc5dd7d286ef9ae681f160",
-   "lastmod": "2026-12-30"
+   "hash": "fedb52fa9c8100c9bfa1dc97979638f8c2a5fec5863594f011ffbfcb064f1f96",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jabari-walker.html": {
-   "hash": "d5e23f626ecc8d17d529e2459bbbc239612234767e376a3377b2cc7718818ab5",
-   "lastmod": "2026-12-30"
+   "hash": "1feac42dc27982632b5110632637a05a517df70b46c41833a9cd65e56d40053b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jack-cooley.html": {
    "hash": "e61f9d80e3c1a70e6e85f6f051118913070edc94a95999c29dd1bd6e93362310",
@@ -7226,16 +7226,16 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/jaesean-tate.html": {
-   "hash": "70204f10667b3f1a647a8fa64935498e0672f14678ef6d63fcbd905200a34d2b",
-   "lastmod": "2026-12-30"
+   "hash": "077fa61b3e55e06ba1e5ab2740d4200ff1aa48afb2e2212ed1a8ce240f478ba0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jahlil-okafor.html": {
    "hash": "f39056d2308eb307a2f92cf300ad5cc06d25515102f98bdcfa8d21f9764c2b7b",
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jahmai-mashack.html": {
-   "hash": "5d0054185b28f25ac9fdb0e0e796efa09faafc5b0b04078c50cdf9d6103d6a13",
-   "lastmod": "2026-12-29"
+   "hash": "4c87173f2b401fe7ba6128d4ffd33ff1177af5da39caa5b47474555f791ebb87",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jahmir-young.html": {
    "hash": "4cc5281543a9b7cca434e11d336a00f9f093b56caa53abfafbcae3d56444f5ec",
@@ -7262,28 +7262,28 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/jakob-poeltl.html": {
-   "hash": "510e39cf1cdeec846fcf2c996aea76ea494f1d0b5906648316a98813098daff1",
-   "lastmod": "2026-12-29"
+   "hash": "4e61c729cc960f32ac41cb248bf3f20104cb3dd54d82a541f7dab182f2470a0f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jakobe-walter.html": {
-   "hash": "53cf15b5377bd852ae191651530ba49d0638a370d110ec817cc896ec7a8b43b3",
-   "lastmod": "2026-12-29"
+   "hash": "0ffb7d587dbf933c4a8deef5877f68aa70fd508cc3b0326578371a018dae26c0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jakobi-gillespie.html": {
    "hash": "78096b9e3a4d3cf61013c4f5c0e583e64361d156edc1a82c7806dc665798918f",
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/jalen-brunson.html": {
-   "hash": "cb0bf2a33e79610aadf6ff8ffdaedd506047ffb621380c2b51be494efcbc6f10",
-   "lastmod": "2026-12-29"
+   "hash": "b21a6eb83279d58fdb4e9bd7881aafb3b229d8b743422ce7c7d462fb5278c140",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jalen-duren.html": {
-   "hash": "e47dfcaaff73259ff88b734d376e194eb6dd1ecbe813804908606b43f81546b4",
-   "lastmod": "2026-12-22"
+   "hash": "b84fed383b846abbe5561edb4d599237d3f65f4b9c87480dec6d664dd4b0b8f0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jalen-green.html": {
-   "hash": "2222b0743b76a1986ba43bee7d9c1e1337b90e339ba269d64849eea120954f39",
-   "lastmod": "2026-12-29"
+   "hash": "ccb0b8a67c384e5b7d2d9ed25695a974c854dc12c4ee63ac4e9444b06a616e78",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jalen-harris.html": {
    "hash": "64206de552f5fd01d7da12dd54688961091b28595b15abab583febc9d8a5ee21",
@@ -7330,8 +7330,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jamal-cain.html": {
-   "hash": "19b29fbff9ebae85e31b29769135889bad6874071e413762e29163d9f77ba1c8",
-   "lastmod": "2026-12-30"
+   "hash": "ddcfdfdf0b5e301c2b721102c1ef72bd69836411918ff5768bf4c6c6c4e5382a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jamal-crawford.html": {
    "hash": "67cc8cc9fdb6fbb4935ae7a34dcbc99f10845340b30567f88d0ed86e8279f2b2",
@@ -7342,8 +7342,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jamal-shead.html": {
-   "hash": "c2b2ea7fe63ceb52f032afd5caa2d64ae6f682a5fbe07c4b5c46f02ac0a87138",
-   "lastmod": "2026-12-29"
+   "hash": "aef978f6fdc3f2b7e20904c9b61a5d1ebc9b45d2f631865aa3435c55f38888f5",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jamaree-bouyea.html": {
    "hash": "36471b1276d26d89420769198871e3d4a18ba6f5892431316609850ffb373dcd",
@@ -7382,8 +7382,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/james-wiseman.html": {
-   "hash": "23020fb6cdc04c965eb404dd28d2377d21d82063bc976d08580e01fff7d41cef",
-   "lastmod": "2026-12-29"
+   "hash": "23c0504f3081f62767ffaeb9ece25a64eef697f0a603d93ebe5463ee52fe619a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/james-young.html": {
    "hash": "35d1e4dba2e63092e7b625ea9371c07b90cecb5a0f45b445d31534b5e475779b",
@@ -7398,8 +7398,8 @@
    "lastmod": "2026-12-23"
   },
   "https://hoopsmatic.com/matchups/p/jamison-battle.html": {
-   "hash": "55b8ce3353c99af8e5033ec50efe346883d4ddb11e454ccf111bce0607a44598",
-   "lastmod": "2026-12-29"
+   "hash": "b86bd0aeef355f1d4ded1d483ad4f2ce1c92a4ae7dcacfc5478ee4184630642d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jamorko-pickett.html": {
    "hash": "8eed4c5ae6d91bc71a2051d91667832e48e82aee2923e5f45cc15e9d4508fe28",
@@ -7442,8 +7442,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/jaren-jackson-jr.html": {
-   "hash": "96537f0dd6b22622db91e1cbcc7f2a35abe99b39e662e3a63d7c0f0901cb6d8b",
-   "lastmod": "2026-12-29"
+   "hash": "723978c9dc6dae26441f9fb0d17cd9dfbad381cb40440b76cf6392cf8cc5146e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jaron-blossomgame.html": {
    "hash": "250c8989431b9753e82ff720dac5df3dc76a2e95cc3c15d4df1aed8d914f6e8f",
@@ -7506,8 +7506,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/javonte-green.html": {
-   "hash": "0a7689dede1b1ac84230d939308f6f1feda7acfa8499f6b8a18cbd5fae4abf64",
-   "lastmod": "2026-12-30"
+   "hash": "6961ce441da010374d426e3f0ccb0e0d1007eaf6474425c2d18d4f1f127e5579",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/javonte-smart.html": {
    "hash": "499d7e937040882e859a500c1693095d0f9e2be95a33b1d7381be212a6a76577",
@@ -7534,8 +7534,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jaylen-brown.html": {
-   "hash": "22566fcc5c63ea904a48a88283605777f46d3b490d176c660e074fa40a2a60c6",
-   "lastmod": "2026-12-29"
+   "hash": "191e1bd220550f14507928238ed551aae83c15b1d224da667a88425ec48a7d6e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jaylen-clark.html": {
    "hash": "a4fd50a022ddab9f123cfae7d4fb1261418df5be1aa449febf17d6b84a9e28e7",
@@ -7582,8 +7582,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jayson-tatum.html": {
-   "hash": "c2eae06a9543d1e6a0ae1451ccd09728d3a68f92fb798db8ca95faa57db8a98b",
-   "lastmod": "2026-12-29"
+   "hash": "859b9d350d92fe1b9f3d2326b9e8c50982529eba16e2a08bc5867f6b33bd3d5f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jd-davison.html": {
    "hash": "ce32a5cc6950a2e56a8a7a8325713d5989206133da0586157f2bec9c28a76c67",
@@ -7610,8 +7610,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/jeremiah-fears.html": {
-   "hash": "d49e3ce8e30a2bbe2b65aeb5d16256cb0471935ad3ab02942ed730610fb88ba7",
-   "lastmod": "2026-12-29"
+   "hash": "e52ba9aac574c3b4268ee477a477bd363f73564cfe8b0b6481912111a508e5a6",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jeremiah-martin.html": {
    "hash": "26a94bf6eeda278b2beee1d9e0a77147dcb76e6412cac4eb5558264006d078aa",
@@ -7753,6 +7753,10 @@
    "hash": "58b69e97ca5d5a956a98afc723196ab9df9901e984b4e12e051ee300680f7076",
    "lastmod": "2026-12-29"
   },
+  "https://hoopsmatic.com/matchups/p/john-ukomadu.html": {
+   "hash": "dee4a981d6e6ee3a6ddeec65321653bc154ad4d67c60acbd48b707877f7c88be",
+   "lastmod": "2026-12-31"
+  },
   "https://hoopsmatic.com/matchups/p/john-wall.html": {
    "hash": "e21cbc4c5ee9215f98907c7f55834129d1fd98e8cf5c9b0ce1086b1a09431d92",
    "lastmod": "2026-12-08"
@@ -7830,16 +7834,16 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jordan-clarkson.html": {
-   "hash": "dc356a5235909f75f28d030d366b82cbf7e7f9acdac59dae610648b1e9810dd4",
-   "lastmod": "2026-12-29"
+   "hash": "eb94ceac0efe59af68d090b24287364f2c964eaf8af2410ecb0a9838a94e9114",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jordan-crawford.html": {
    "hash": "6403ca5a6a14e01dc1d2b3f660286a36cdf39d4b6e58952aec295e1ac8bb61af",
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/jordan-goodwin.html": {
-   "hash": "01e990038fa93922516020a9386dbbaf4cdaffb416a284da71ec00ed948b862e",
-   "lastmod": "2026-12-30"
+   "hash": "cd79b88d8718a12097b1c5f5ad5110808a453353f6592215279f2428fe392d83",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jordan-hawkins.html": {
    "hash": "2bbb82a10bd5f0d989308f4600ea6e660dc08c0a876f76ff74682af2fa865842",
@@ -7874,48 +7878,48 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/jordan-walsh.html": {
-   "hash": "9df4badf159405599223523031f0abcdbcb450b49943d444b28e55a54f4d3692",
-   "lastmod": "2026-12-29"
+   "hash": "ef4c2816be8fac2d8cb4fb0117f2de388ec283158a3805888e23e3c5c7f8d630",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jose-alvarado.html": {
-   "hash": "aed94d4ab6f78ae63a429061eb2371ff5e016483e8393a968b07e81a8e8b35f8",
-   "lastmod": "2026-12-29"
+   "hash": "5fa9d9e4485d534b72fdfadcaa01cc7811d3121e966316985e721d9f55818f29",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/jose-calderon.html": {
    "hash": "9ab4225a55f6e759c749d2a12ce5115ca5e72d09b3463b3732726afddc72d23b",
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/josh-christopher.html": {
-   "hash": "4fac2fab6e48f42302d5906a628127e5fc55ae8cfdecd99a80e8da6cd9f0d477",
-   "lastmod": "2026-12-22"
+   "hash": "b56742a71d74a957562c35e6c835cf178dc74ad005f625cc1607603e42bc4af5",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/josh-dix.html": {
    "hash": "28d533c52589d6a0e92c425f242979269de6dab5bdcfbf519f395d07fd532f91",
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/josh-giddey.html": {
-   "hash": "e1ff8a6f44411c16af44ffb5550d4d991cbc5d76190e97c6c9378f41097591da",
-   "lastmod": "2026-12-30"
+   "hash": "c42c410fd1c3bb622a715c9755f44f5610d55bc9c6124a8998c26268e5443cc2",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/josh-gray.html": {
    "hash": "ed0a9eda978a378feda9b45e133e0f7d39f49f3cd22c5db5044cdb0304444437",
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/josh-green.html": {
-   "hash": "78eea96ae1405ab5956e854f4de167c2241bd9c000e41c5134e77d74c8bd9e42",
-   "lastmod": "2026-12-23"
+   "hash": "8591147df8328c5e9098d6d341a7b22ec50e33f890c8974ec7a2cf5d4f236c11",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/josh-hall.html": {
    "hash": "3ae53d42e1e425add5a279ef59cdbf864952c784c8e4842ba4a2b4799a32d11c",
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/josh-hart.html": {
-   "hash": "122cf5e9b147a7125b4d4aa627b260b900a2f76edf16d52781584614a75c4b08",
-   "lastmod": "2026-12-29"
+   "hash": "9c5532f9e43de5cc91223729cc3a666b36842815765081caa4fe1ae2c4ea6c36",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/josh-huestis.html": {
-   "hash": "42db043d2d57159a9f325e7e3a77e64d4ed4dc311882e5f5656f842a7435b073",
-   "lastmod": "2026-12-22"
+   "hash": "25b5713e616aa5f25a927045eb83dae3953b9678101578f37f832600668375a6",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/josh-jackson.html": {
    "hash": "6d9311a5785d6ba49db94ee982d1341add979399429095328b94fc766fd1a548",
@@ -7934,8 +7938,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/josh-okogie.html": {
-   "hash": "673231d48b491f2882b84d9a382ab1131433d690a7643ce0a9b1451bc1b1f382",
-   "lastmod": "2026-12-29"
+   "hash": "cf8c37b4a2de9e0b7881ef231e059900f59adaabd9bfdb8209b2b05df1d4a99c",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/josh-richardson.html": {
    "hash": "24d50afb1116deb0ab607a222c9f28f9e90b02ddafbfba416f336ba1da162481",
@@ -7962,8 +7966,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/juan-toscano-anderson.html": {
-   "hash": "ad02ab2733e299e1668184f3571bd2b31c70bcb5ef4eb58fabe70516c686dbae",
-   "lastmod": "2026-12-22"
+   "hash": "a9895a937a08c3e4d7263a8c8d122e83406045ec4175416b9dc64c484e58ee0f",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/juancho-hernangomez.html": {
    "hash": "73c51af3ca6d81696306633b128e424ae91db9099f4c3d5b309627b4f3ab4fc8",
@@ -8070,12 +8074,12 @@
    "lastmod": "2026-12-25"
   },
   "https://hoopsmatic.com/matchups/p/karl-anthony-towns.html": {
-   "hash": "05a3f12fc4d789ae5795e3ed403fe60f5fda34caae40f272f5b9d5a19bb2c6c7",
-   "lastmod": "2026-12-29"
+   "hash": "765155eb9dd86f6ee7f319f508a9b03c978578a54aed3bc29d309da19b070a61",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/karlo-matkovic.html": {
-   "hash": "36eafae83bf9f7f3f0e3171ef90f2aaf4dd0840ea9cf6aba161011a24bb4b480",
-   "lastmod": "2026-12-29"
+   "hash": "1da61a4d97829e4975f293ad27c6c8e619f0ee1e4375e16abdd3ab314d39c92d",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/kasparas-jakucionis.html": {
    "hash": "a2ac743d3f2aca968ae3913fce4f18a6799e3e27ebd54c640c7719db312acb9a",
@@ -8098,8 +8102,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/keegan-murray.html": {
-   "hash": "621c0aac2aafcac23c1d4a458baef815dbf480cb661a6156340d3915c8c3ca1d",
-   "lastmod": "2026-12-22"
+   "hash": "ea7f42d97f7955d786595b9f80455677c2dfee9da29fdf6f3d6ea46e31839d5e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/keifer-sykes.html": {
    "hash": "f974e3ab0178978f033207030ced300876e4f8868184363f6b855b429bfa40a5",
@@ -8170,8 +8174,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/kentavious-caldwell-pope.html": {
-   "hash": "85ee84d476b933b25eb3e1a1916d3f96f16ba9a9e3f9baea69acc30f403c52b3",
-   "lastmod": "2026-12-30"
+   "hash": "d976fe6559c01b8d2bf728ae2d45ebdb7237b28068afc90a14c9dc4c298c9a96",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/keon-ellis.html": {
    "hash": "63a2038b11f725857fc2c919076c2848625905bfa6108b180c15d6d76d9eb858",
@@ -8198,8 +8202,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/kevin-huerter.html": {
-   "hash": "4c84f953fe447fd4b315ba045a3fee3c33535936d0f521305597d9c3c86ae282",
-   "lastmod": "2026-12-29"
+   "hash": "adb18278b7517b498279c872bdc3adee472abd17556a04eb36a39028531c1af0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/kevin-knox-ii.html": {
    "hash": "1d9306c398088ac15e77d217239fa781908e767166a957f32714c4ad8b990b57",
@@ -8234,12 +8238,12 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/keyonte-george.html": {
-   "hash": "c7d60b7815b4b6a385041e2ffbecdaad09d82a684cc0258dc7d25625ec25388e",
-   "lastmod": "2026-12-29"
+   "hash": "d9e6d97a3e5f65ad29698a89bf53664597e6f6b27ffffd7e7b18e43ff44b7484",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/khaman-maluach.html": {
-   "hash": "5ea43d8ac896ec9b92fbbaeef2c0065e068d4de4219927d475f30a8e17e8d8c6",
-   "lastmod": "2026-12-29"
+   "hash": "467e913ed454def8161f797c898db7a23b6f33150fe1ba17c0582e267ef45b7a",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/khem-birch.html": {
    "hash": "d8646dd6b831025338f979b7a1782b2c05c5635c395e12eb4b629b3aa752574e",
@@ -8382,8 +8386,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/labaron-philon-jr.html": {
-   "hash": "2c84f6dffd7c78e220fd0f9a9076dc69ded124f1e3663cc3befc876a1f99b12f",
-   "lastmod": "2026-12-30"
+   "hash": "04c2eaa848087a69c5e6944a8e2572b90d602cbf9527e0bed0f07ae7913f8d24",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/lachlan-olbrich.html": {
    "hash": "63c2eee6b0b73f6c426505453f1c4a4f818a05f911dfb3ecbdd27c40b12403fd",
@@ -8410,8 +8414,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/landry-shamet.html": {
-   "hash": "9a7bc158b5088585dfeb572a0180a31f28eef2df779b7ef7a59f75c2e55c1d3c",
-   "lastmod": "2026-12-29"
+   "hash": "8dd10bd8fa7d30d8d2282163d64633273985b0abd338c22838d18f649a1c6aa7",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/langston-galloway.html": {
    "hash": "8b8213da5ccbbf546010624d37a62e54b4f5491e3d19878de15a9610b1094504",
@@ -8426,8 +8430,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/lauri-markkanen.html": {
-   "hash": "187469edd83cb4fe32e64e2d83042fdfa18477fdd5b46a4ea548d99383df4c7e",
-   "lastmod": "2026-12-29"
+   "hash": "f37b5478f777584d1f407bd8439d274c48286933279e8539f960cf165114c090",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/lawson-lovering.html": {
    "hash": "eef1677de339315bb616edf2b41b47e6933a45fb9e5a549c9e272cc7071d6b30",
@@ -8470,8 +8474,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/lj-cryer.html": {
-   "hash": "48f1124ad8c03591a9b0336fb8c8178ac7d350af825ebfbeb3e2ad96722c7d40",
-   "lastmod": "2026-12-30"
+   "hash": "69ee701e20e910afff9fa35c4724797dd74e52551d422f5416b80da952385f6e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/london-perrantes.html": {
    "hash": "c3db61987fc631cea158a0dc991a129c86b52f25b9b691a23604ce2f54e96f4d",
@@ -8518,8 +8522,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/luka-garza.html": {
-   "hash": "e56e63fc1cd20c03f0faa96e853b321e5951eb53150799e1a359e534af67fbf2",
-   "lastmod": "2026-12-29"
+   "hash": "41c2fcb0b9c058a24fe945ee7963e8febbb34e1643a22c6dcc26ef38348c6b52",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/luka-samanic.html": {
    "hash": "37aecc518328f3d2ae73ca24672bb7cb576e153880420f8c8c68d853e6188113",
@@ -8530,8 +8534,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/luke-kennard.html": {
-   "hash": "d614bc63b0a2282def49fe35c1e817299b3180e4da6ab124094ef376999cbfcc",
-   "lastmod": "2026-12-29"
+   "hash": "3c2fae655dc6d968fb883f3b261b08a4b2162afd8d90316fc90bab4b9f0aa689",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/luke-kornet.html": {
    "hash": "92cdf63e02c38cee24f77028e328371dcaa888c55709ea5a1039b417f6e74228",
@@ -8582,8 +8586,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/malevy-leons.html": {
-   "hash": "9c4a8351f1c7df2f511bdb10dda46db6edc46421421f1b8163c241c86e2e367e",
-   "lastmod": "2026-12-30"
+   "hash": "4b2836fd07e32005a3561584bf0a798235e44d872d2cb6760deb8c3fe20bfcf0",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/malik-beasley.html": {
    "hash": "df968803446f11c4fd6368c9647f3d3c8831a874eda3f859e92795afd0751e2a",
@@ -8650,8 +8654,8 @@
    "lastmod": "2026-12-25"
   },
   "https://hoopsmatic.com/matchups/p/marcus-smart.html": {
-   "hash": "eba037f9cde6a9e7ab7eee2b6a101f5b397c309a01c1e79a4af03790e8c1a355",
-   "lastmod": "2026-12-30"
+   "hash": "0af7b00787ae8713d4dc6f94f9a514fa46f43c842ec44817952834d2c35f2658",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/mario-chalmers.html": {
    "hash": "466b596a40ef360be3bc6545bb209cb52a8b6a8eb7429fcc359a7664b5e32d98",
@@ -8722,16 +8726,16 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/mason-jones.html": {
-   "hash": "960e4e96c0a403fed5a1103c541613325b27cf3ae80ed12b4855333d22afa538",
-   "lastmod": "2026-12-22"
+   "hash": "eb04c7be3a48b801ca7c4ddf8122a8745d1b714438a81c23ba674c86249c7310",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/mason-plumlee.html": {
    "hash": "1e39f675ced0ffc94c2e23978eefa1417938209ba02130a7d45bbade7a32633f",
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/matas-buzelis.html": {
-   "hash": "4ad77e64892107c356b066be3b7a55b83c118d5372b57d2f567bdf2af556c682",
-   "lastmod": "2026-12-30"
+   "hash": "225371ccf34179e4895e28434e8b355c9c58cedc3535b34030fa710d3fcaa465",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/matisse-thybulle.html": {
    "hash": "ba2f3793e0bb006ee687292f4aa617b48ee56fa456cba739827ec61026d6f522",
@@ -8826,8 +8830,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/mikal-bridges.html": {
-   "hash": "9b08bba7b217cf5fb101b8404842b4896b72609c5ccf49a2b353c49d29d03d3f",
-   "lastmod": "2026-12-29"
+   "hash": "0f2b07939d7956d14b9d79e7d88e454770bba524ba201c7afe08519d0934f76e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/mike-conley.html": {
    "hash": "1172c05db9b18626754dab9ee1bf77210d7dadcd501bc3ef381e68e6d98b4d7b",
@@ -8850,8 +8854,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/miles-bridges.html": {
-   "hash": "e16ef1ff1712dcb7d165fa6d6a420291a520b7e4ff8b164c6f316ad4b56c5f85",
-   "lastmod": "2026-12-30"
+   "hash": "b90b694a3f9c964c3581ee2f49c97abea0b97ee0ddb3f7e4e491952ddb104c61",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/miles-kelly.html": {
    "hash": "83b569c502c93f39310b6158d958b4a1e7312c4844b49f8cbc14375ecc29a4e7",
@@ -8882,16 +8886,16 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/mitchell-robinson.html": {
-   "hash": "062eae9ad490a145e23572205d51df36277bc15e231e03aee2624c9aa6c651f2",
-   "lastmod": "2026-12-29"
+   "hash": "46a8d60b478509cd8b028b919ece0860ccfa104f31286d9bf4a52770d858caf3",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/miye-oni.html": {
    "hash": "d03d28473f4e103b92e97290fccc02cdc9df6f8a234fe62dd1bc7d80eb3f22c4",
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/mo-bamba.html": {
-   "hash": "9e1e502f435e08679495f2862c6bb74f5ee01273608000be703967fceb044ae9",
-   "lastmod": "2026-12-27"
+   "hash": "adeebc71849f55c6d102768aeb053a0a5138c0333242a1154d030d660e240102",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/mohamed-diawara.html": {
    "hash": "4f87ed8b6b2a1e3ad9a877dc845dac097d0b816b626fbf090dd084b56c90190f",
@@ -8974,8 +8978,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/nate-bittle.html": {
-   "hash": "574bb23a637c9f12b28bfedfed1c72e983161775bddaf0291cef158ac929acc3",
-   "lastmod": "2026-12-29"
+   "hash": "2d86fa6e849f10172d9a768cd853c196b33f7763069ebfe787fc2fc9c6f50692",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/nate-hinton.html": {
    "hash": "f759a98bb5af343b76978c03cb26241426c7c2012db050ae0ae95540beeb70e1",
@@ -9002,8 +9006,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/neemias-queta.html": {
-   "hash": "4270fdc47b4c861d6f00ebe9000767a5c8010fbc9e56da6026143b2ece1af876",
-   "lastmod": "2026-12-29"
+   "hash": "e8d92e3b5b5b85b0670c2e80510bd06f7107d50e2f1af62e1d5aa9db35c30448",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/nemanja-bjelica.html": {
    "hash": "6f2032ae4872d8f944348cc30ac06f9975bfa8fce029b93f1f9a38c943be799d",
@@ -9022,16 +9026,16 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/nic-claxton.html": {
-   "hash": "140236d8507329dfaac34077ca6ac08c6a540455ad160fb0f523e6eff6ce4051",
-   "lastmod": "2026-12-30"
+   "hash": "15bf5adf447d8ebbd1b1fa9d269b8f197f1bf2232e5dcce9199764ae46cf6ebe",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/nick-richards.html": {
    "hash": "506e460e2bb2c692c68667b5d69f7f0d34f6396ef952ad6059e01891b2a19b3e",
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/nick-smith-jr.html": {
-   "hash": "b1a3cff77fb0ab52b63bbd3f6e037e7cdc19d332fd7c398bacb99e45731d3142",
-   "lastmod": "2026-12-22"
+   "hash": "4203e18f8a0db8fd23b23e53c4ee9fba6a5c6cff9a651c985b1d1b3ea8b1c485",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/nick-young.html": {
    "hash": "ffa3742f6df72e4abc35a32b1ba8bd9fa0e43a4a8acd829a4d00d81c676f6ef6",
@@ -9058,8 +9062,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/nigel-williams-goss.html": {
-   "hash": "b9bda93a46c599e9286a47628b60b71c4210ee07963305028c04f17cf383f3bf",
-   "lastmod": "2026-12-22"
+   "hash": "984f2350e84420924adcb2b6c9c59905e5ab1fa6675266c40c176a0a175a2f77",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/nik-stauskas.html": {
    "hash": "9d3323091aca02c27bdd905ccc6fa17219440e88e5ffa3fa7cc8b2e735789214",
@@ -9090,8 +9094,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/noa-essengue.html": {
-   "hash": "76a20a6b4b6549ad67d62bb4a9427082b8f81740e04215f6b2650e17cae3c267",
-   "lastmod": "2026-12-30"
+   "hash": "431a45288e3f3f86ca0c626d10f230d35f5cd440c597a639a4f27304881a4521",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/noah-clowney.html": {
    "hash": "fed013fe46dc0e7affdcbe07a0bdf6a5cb8486a25a462270b3c57cff720a5a11",
@@ -9114,8 +9118,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/norman-powell.html": {
-   "hash": "51c275823ac0130071481c70fed9e3363afdf0de5f1b53c4ec9cd49051772c4d",
-   "lastmod": "2026-12-30"
+   "hash": "49c52ab73d6cdbe9169926598e7b2ae4231bc77431bcf447958cd822e90ab5f7",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/norvel-pelle.html": {
    "hash": "30499491ebe331c77440a8240c1d2d5c13fba41d28894c0957d6fccdaee8d77c",
@@ -9130,8 +9134,8 @@
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/p/og-anunoby.html": {
-   "hash": "aeb231ff7855cba4b10b882d04ed3021051c64acd86eedc632d1b333b1254e46",
-   "lastmod": "2026-12-29"
+   "hash": "c9738dd7c2531df5b83dda147a479a25838c17edae6e5baa43c9d43cf0ab6646",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/okaro-white.html": {
    "hash": "d5339262c7f9512c92336fe17ae0b95bdb75526815c21dec5dd900fd9c006cf6",
@@ -9186,20 +9190,20 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/oso-ighodaro.html": {
-   "hash": "9f09078d11b6234cfb62eea70296760e6decee77d1fd8d5c8544978c1c19cce3",
-   "lastmod": "2026-12-30"
+   "hash": "9cef390a2c092a7ac1595974d9eb89947dbd220df5361d9757b1e9df492c05f7",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/otto-porter-jr.html": {
    "hash": "3fb38a40faa7a407de8ed203d15168f86893b93b5661883573dc1f832b37380a",
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/ousmane-dieng.html": {
-   "hash": "62cf07f0b152c49925ccd713b814472efeca8d1633b3393318e283b639429269",
-   "lastmod": "2026-12-30"
+   "hash": "ff133a0fafe61fd024880a89eedc1b933a168572b8bec737339057dd2906581b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/pacome-dadiet.html": {
-   "hash": "83bb092228795725efb8d6a121ead94b879f958fb4f48858ab1d5db699b02740",
-   "lastmod": "2026-12-29"
+   "hash": "82f29b4f593835fcd3abc77d694591a408cc736a6d9ce9f7bfb5daa1ad45307b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/paolo-banchero.html": {
    "hash": "a089637d3fdc4e43a3d2e05c5b68e560c07e29672d82a3d684b1a16d1a1bfdb9",
@@ -9234,8 +9238,8 @@
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/p/patrick-williams.html": {
-   "hash": "069b9b28352be854a907bde7c784086be1e1f1fc49b738e0e01317d5d53ea7e3",
-   "lastmod": "2026-12-30"
+   "hash": "9b32aefbbc51d2df3b0dbbbf5eac97321056a681f7110747f3d8748bac547cee",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/patty-mills.html": {
    "hash": "f02be2c8dc70d55d47cffde4bf5a2ae4e6043309b04542f2e5aec084057f82af",
@@ -9246,16 +9250,16 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/paul-george.html": {
-   "hash": "6878a8a20800b124838c7e67dbac20543e4f8ec141c6af24d604324186e1fde6",
-   "lastmod": "2026-12-29"
+   "hash": "1e11a58f47f296927af874dc30fd3ebc4644e33590314de48bbe11d589d99a46",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/paul-millsap.html": {
    "hash": "6b11b177966cd2d98535d588048796165964abd9e4f96a7e48645536d56e8714",
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/paul-reed.html": {
-   "hash": "dd4a3d7e4627a9ecb0e86b03b207609b5f35b7dfa5efb358b1602961d4cbbf6e",
-   "lastmod": "2026-12-29"
+   "hash": "0fa14a05dc18517d8f12781a9b34f1ee6f2c54d35cbc10bed7dbe4558d3f1007",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/paul-watson.html": {
    "hash": "44f1cab133ef072e241c330d366412649e0677f2c927f05f5e6a5415bca87f46",
@@ -9266,8 +9270,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/payton-pritchard.html": {
-   "hash": "0b16c3b1fab27378edae60b52c78b77421942e4419483418a176c15b28af7c24",
-   "lastmod": "2026-12-29"
+   "hash": "a6c9c0442ab13de0dad3f681800942b2109dce51337743ca09ad6ab9cb441070",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/payton-sandfort.html": {
    "hash": "12a0b6c70536189bbc30db3945c7ea2490175e3ac8ad66a443cb2a8510f431a4",
@@ -9326,8 +9330,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/quinndary-weatherspoon.html": {
-   "hash": "33abd33783d7d4352bc430fe2da87117fe52d5c19bf9c3d7d7fe48f408d8448a",
-   "lastmod": "2026-12-23"
+   "hash": "ca311ffd3fbfd69d11409e2ce1aefc3d0e984e2fb25a355e0f47bea31c01dba4",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/quinten-post.html": {
    "hash": "353d51bd18e2887e2a67aa5e685a81a537f91d5a322bd22d03b9c268c10c8fde",
@@ -9350,8 +9354,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/rasheer-fleming.html": {
-   "hash": "31f6270fd81fd88d896fbfbd874158606463194ff5adabb2ba7d5c32e2d05129",
-   "lastmod": "2026-12-30"
+   "hash": "56ab9ce95b8dff8acca34c32a88cf11283928710c66dceb5189a4b24ef2d5491",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/raul-neto.html": {
    "hash": "464d26baa3be46c200659d292863bee2a18d9cc6634d1bf3799d4821cd5c5503",
@@ -9386,12 +9390,12 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/reed-sheppard.html": {
-   "hash": "ac467c10b73d6fb85f0df5ac67da18eebe26e4a34a5368d2a41e57471bbcb1c9",
-   "lastmod": "2026-12-30"
+   "hash": "044f55b25b127ca4781eb9c81e682d69dd280c206401a3419c7cf03c512f385b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/reggie-bullock-jr.html": {
-   "hash": "eb916a244b2706655b65c95c17cb24d0ae961e202cd31f444f3ab9e9c758b3e9",
-   "lastmod": "2026-12-22"
+   "hash": "2594d8a4fd10651906f9dbd0ed88bd1d972871a060705309ad305037fc2165de",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/reggie-jackson.html": {
    "hash": "792f0466369cf11b44827009c068a83826a5c882697b2bece98d5f729e737b3a",
@@ -9422,8 +9426,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/rj-barrett.html": {
-   "hash": "a2a135199d90292dc9ee4551355f41e79316a6b0df3f7c3f8765d79ff237bb86",
-   "lastmod": "2026-12-29"
+   "hash": "4cf2362525e4f9f59927bc6d55569a0c7361f444b632135f7b63d04cdb627685",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/rj-hampton.html": {
    "hash": "0edcced1601f46b4b844bd2e03ef9a8c4cb3236945ed16988cd238bf9aa1faae",
@@ -9486,8 +9490,8 @@
    "lastmod": "2026-12-27"
   },
   "https://hoopsmatic.com/matchups/p/ronald-holland-ii.html": {
-   "hash": "125124dc54599b67b1eed1580fb2599d364a69f7fcc7047678bd7ecabd3287fa",
-   "lastmod": "2026-12-29"
+   "hash": "a7a6707d1e3fb76f3b0880ba82ad409c4bd4e32d6221ad349f1d0ae6d5347460",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/rondae-hollis-jefferson.html": {
    "hash": "7e61b0d004eff05171c7f43d4e949b6f73a95552fdd8d2434512b09156cf1a86",
@@ -9530,8 +9534,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/ryan-dunn.html": {
-   "hash": "39914be69ab8144e849f9b45d0e624854a6b4ea1f50fc4c870072e742e91f295",
-   "lastmod": "2026-12-30"
+   "hash": "55f0c22a9a1c073f9079ca59d97cc07a44a469ddb579502dee1a743946342c98",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/ryan-kalkbrenner.html": {
    "hash": "2b9c9183a1b5b5395e76079efd24146728b8a488fcadd806488957c3c9c62901",
@@ -9562,8 +9566,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/sam-hauser.html": {
-   "hash": "681f1f7a33f8dea4ea846a688f69a7fc869e673628416f78b6d3e0cfabb61bca",
-   "lastmod": "2026-12-29"
+   "hash": "09010b07aa4c3abb5126a9992dfdf0fde21c6c769a7633a99989d5bbfdbb9646",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/sam-merrill.html": {
    "hash": "0047d74a5d2d6bdb76ef39404afa76684b231e44afd7b97e42b4838e378fd1e6",
@@ -9726,8 +9730,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/svi-mykhailiuk.html": {
-   "hash": "6a5746478769db8f197950b081fd856bac47804e1d2b1988824546bee92156b9",
-   "lastmod": "2026-12-29"
+   "hash": "03ec7c3ac9bac67c750fa42aa6b3af5166106696addde675805e540f6760fe48",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tacko-fall.html": {
    "hash": "c2da59a7bcdd4e9ed488feea0d72c7b9038603046dd3167cfcdb097a3fd6d2b3",
@@ -9742,8 +9746,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/talen-horton-tucker.html": {
-   "hash": "7962d451e8898f6d59d9761b671c29978301bf8b6c4a617edc578fc3b0bd6274",
-   "lastmod": "2026-12-23"
+   "hash": "d6cbaa87ab8100207b0843a581e011d30c98e8c0a80c962e7f1d6b5c6a9133ca",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tari-eason.html": {
    "hash": "122bce9107629af51bd8ea0020c431a40956f4f2f8671bd5b52b1bba7dd3ac2b",
@@ -9770,8 +9774,8 @@
    "lastmod": "2026-12-24"
   },
   "https://hoopsmatic.com/matchups/p/terance-mann.html": {
-   "hash": "2bfd49e2bcc3c1c3fb436da393897ad039b0a355bdb10b6ce911d405c2dd489c",
-   "lastmod": "2026-12-29"
+   "hash": "b5c358e1cd456e13094e79064f6674a7c14c880015c02f4c251666c7e6781b5c",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/terence-davis.html": {
    "hash": "373a02ffbb56e8b0ae0df10a73bc129b8ae9e3f0e3d5184a4787edf8555de944",
@@ -9878,8 +9882,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/tolu-smith.html": {
-   "hash": "e11415c352eab7bb2e0a5196ce501607455422f9ce7a8e5673502f2e9c17b5d8",
-   "lastmod": "2026-12-29"
+   "hash": "c180b99f523b2aa20386387b4ad2918a6f240ec3c16864cc9beee64ab4bc9a21",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tomas-satoransky.html": {
    "hash": "a213ea466574d6e59ac05b73829f7fcf6415bd41273cdc213bf323775b3679df",
@@ -9914,8 +9918,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/trae-young.html": {
-   "hash": "62e2191e0c61ed6e279d2b67c4f273e016afb20b77e887a197bd4bd1a0be4105",
-   "lastmod": "2026-12-29"
+   "hash": "31527a5258c787eda0e0b02bb7f76ce7dd0ac2a60ee6ff8e5c1d71663776bb4e",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/travis-wear.html": {
    "hash": "d0d7f4a9866f044a0636f1bb8b0baa2079d04df40300a01290c5e84463a53bab",
@@ -9926,24 +9930,24 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/tre-johnson.html": {
-   "hash": "36cf12e0f47e77081021eac244b8b45a9332d0683c2fbe8d10b52f2f79173661",
-   "lastmod": "2026-12-29"
+   "hash": "35196c85b21331de30f03343e2324d2d5268a529433959a30b4ffed7ccfffc9b",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tre-jones.html": {
-   "hash": "0ee8edbfe64646310505c5f9c9dbd1b60d74f9f0e171c4953f865d59442907fe",
-   "lastmod": "2026-12-30"
+   "hash": "e1a66b5eae79bb0ad9d94e8d007201196d26d9ec23884de5f9f70d4ff9db8b02",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tre-mann.html": {
-   "hash": "66a698fd17e200cd8ac5a0a903b3e2f59ef7af95f7eb4c9522d6382231586a12",
-   "lastmod": "2026-12-29"
+   "hash": "38321a5add852f6fb5bee8a0d2751de2c7fedbdc4828b52a87c0f8c6786c11a3",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tremont-waters.html": {
    "hash": "196ed2fe1de40e9299c0e65d5afe62d8482c8afb9764a396122173f6110578b7",
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/trendon-watford.html": {
-   "hash": "cc911cdf5364a9fff4f426b7bb00f879dcba8e7034f96a438385c5cf17ed78d8",
-   "lastmod": "2026-12-29"
+   "hash": "d760bf65f35972a04881bb3eff1f117cf153dca4119f0bedcfa01e14cc0d1592",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/trent-forrest.html": {
    "hash": "727fd10b10ded75b6f603a7419c769a13cdf80dbb25171e8137755e5accbfd82",
@@ -9990,8 +9994,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/trey-murphy-iii.html": {
-   "hash": "71df10a055b4a3f60770684ebb2cca199b8f5f2a6f083e6c7f2637b1545a43d4",
-   "lastmod": "2026-12-30"
+   "hash": "bfa5410166cc1ab25de3f766438b3c6a18dfccad4d302922eee86bab5fb71294",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tristan-da-silva.html": {
    "hash": "7015dff03b6d7774dbeca0ee58f385268e1bc30cd83de0eeeee13ce12ecf6555",
@@ -10050,8 +10054,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/tyler-dorsey.html": {
-   "hash": "f79657239c87cf12f5492158f47b2059495356b7ff68c6915537ef01b7b53265",
-   "lastmod": "2026-12-23"
+   "hash": "7cc26078efe4665d2796013f3bad466bb156e59240dbde095799afebfbaae5a1",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tyler-ennis.html": {
    "hash": "69957119c5d8bf7db5fe2e0984db7c5611fa269293ad77ed5aa49079e7f0db86",
@@ -10086,8 +10090,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/tyreke-evans.html": {
-   "hash": "1f2fa43c2a2888cf2bb5e9147359ddf48dcc7c0a01c37fa1f609386048d6c6b8",
-   "lastmod": "2026-12-22"
+   "hash": "b5bd72231468307178f6c80c717872fcd1f6cb50046e83a29a226caacc3679aa",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tyrell-terry.html": {
    "hash": "efede00c229c56191881f9fde71d0ff9c81833f438478d9f913a10f25a3463ca",
@@ -10102,8 +10106,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/tyrese-maxey.html": {
-   "hash": "14d3aa2bceeec5f59f52ac55724f5d25ad9a39786182804df79528ab39c4e48d",
-   "lastmod": "2026-12-30"
+   "hash": "9c1b0c73a0e386a4c7befbcdc55a6e1eccd55c99638b4a30f948ebbfbf9fe50c",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/tyrese-proctor.html": {
    "hash": "4e184ccd9e03b1bdcff1a3868f8a0ed08cef6ce0f7e60c659ff9a79ecc0fac71",
@@ -10178,8 +10182,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/vj-edgecombe.html": {
-   "hash": "a4b25656d0af56c7c3588097388689c7d5e92c488ffd9ffb4f26c341aa903c2b",
-   "lastmod": "2026-12-30"
+   "hash": "17f6d82e20cc4592e78448f626a02187806614d8cb421838c38a2c8d52645739",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/vlatko-cancar.html": {
    "hash": "e189a8155dfb8890641dc3c6c35272c76790c3a89f4bd2e6af29032df49b0281",
@@ -10238,8 +10242,8 @@
    "lastmod": "2026-12-08"
   },
   "https://hoopsmatic.com/matchups/p/will-richard.html": {
-   "hash": "83d630bcd763e9a790c110039cffa9b9d140e2a00ba4e520ff4212d9217c331c",
-   "lastmod": "2026-12-29"
+   "hash": "6f2a2c75b51af59031385d4a214c65f969ea1e71d28a2ff4518cb648fe7b8d53",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/will-riley.html": {
    "hash": "5379aabc060f722e84e851adeba30ff4b21fd7fa7cb4d2100fb2ac92256652d5",
@@ -10286,8 +10290,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/yaxel-lendeborg.html": {
-   "hash": "939488b1a57467d25f70571e9edfe53edda16a8ab0c0e868d13a56ae34163eaf",
-   "lastmod": "2026-12-30"
+   "hash": "031ada92c5a5f71f6ca8e05079b1f7674a7d2304495b26869539144c72741426",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/yogi-ferrell.html": {
    "hash": "1dd1bfc2382f224942a15a2d7cf4484e2f1700c802683be737c25d7f2b1ed001",
@@ -10302,8 +10306,8 @@
    "lastmod": "2026-12-22"
   },
   "https://hoopsmatic.com/matchups/p/yves-missi.html": {
-   "hash": "baf491518a1388ba8aa7e4f2de4658841f5a9bd8f634e3fffdaca12bd65df8d2",
-   "lastmod": "2026-12-29"
+   "hash": "ce432109088719ee6fc12d8f0e2e8043c4f60f30c3de4d5bde670bce9eeb55fa",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/yves-pons.html": {
    "hash": "7d45d2366c70705e29f3716aad43682d4d5c335266a1be951f5ecd8289cb0a24",
@@ -10314,8 +10318,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/zach-collins.html": {
-   "hash": "270dac88177a5e88a05b364d7b31daaade41ee5bd78b343f71bd4c75a71d1d92",
-   "lastmod": "2026-12-30"
+   "hash": "439123cf13b1c3fa8e845ca16cc3efc90e311f18131b740b39b43cc2a9f99fb2",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/zach-edey.html": {
    "hash": "1686996c8940085cccdac4043b0af006169954723a94fddd27488af1f902dcd9",
@@ -10354,8 +10358,8 @@
    "lastmod": "2026-12-30"
   },
   "https://hoopsmatic.com/matchups/p/zion-williamson.html": {
-   "hash": "4f517eb428c69bf1d837c543c31e80dd521882f6dad7b7344cd04d02b35f2e2d",
-   "lastmod": "2026-12-29"
+   "hash": "cf2ae527b5ded6d4c056cc6c1117805153cf45ece7042f5193aa16786e0eecb4",
+   "lastmod": "2026-12-31"
   },
   "https://hoopsmatic.com/matchups/p/zuby-ejiofor.html": {
    "hash": "47cbdb723d4ba8f8dec89acbc499cdc8ecce7afc9e2c4267cd868d60ae377c55",
@@ -10366,8 +10370,8 @@
    "lastmod": "2026-12-29"
   },
   "https://hoopsmatic.com/matchups/p/zyon-pullin.html": {
-   "hash": "baf576ab55eab31a377d7dad17dc0d46326d5d20811665148b008f2bbe9ff710",
-   "lastmod": "2026-12-29"
+   "hash": "dfd3ef8d165f4a694d99a539add750cbcd5e4c8c1d30727b420cf5df4fd49c6a",
+   "lastmod": "2026-12-31"
   }
  }
 }

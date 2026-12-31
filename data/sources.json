@@ -1,10 +1,10 @@
 {
  "about": "Where the numbers on hoopsmatic.com/matchups/ come from. Written by build/build_from_totals.py.",
  "season": "2026-27",
- "through": "2026-12-29",
+ "through": "2026-12-30",
  "finished_games": 496,
  "games_by_source": {
-  "Ball Don't Lie": 55,
+  "Ball Don't Lie": 61,
   "NBA.com": 434,
   "NBA.com (this game only)": 1
  },
@@ -41,50 +41,7 @@
    "source": "Ball Don't Lie"
   }
  },
- "waiting": [
-  {
-   "nba_id": "0022600471",
-   "date": "2026-12-30",
-   "game": "NOP @ DET",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600472",
-   "date": "2026-12-30",
-   "game": "WAS @ TOR",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600473",
-   "date": "2026-12-30",
-   "game": "BOS @ CHI",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600474",
-   "date": "2026-12-30",
-   "game": "PHI @ PHX",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600475",
-   "date": "2026-12-30",
-   "game": "NYK @ UTA",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600476",
-   "date": "2026-12-30",
-   "game": "HOU @ GSW",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  }
- ],
+ "waiting": [],
  "games": [
   {
    "nba_id": "0022600001",
@@ -3571,7 +3528,55 @@
    "game": "HOU @ LAL",
    "phase": "RS",
    "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600471",
+   "bdl_id": "21718390",
+   "date": "2026-12-30",
+   "game": "NOP @ DET",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600472",
+   "bdl_id": "21718392",
+   "date": "2026-12-30",
+   "game": "WAS @ TOR",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600473",
+   "bdl_id": "21718393",
+   "date": "2026-12-30",
+   "game": "BOS @ CHI",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600474",
+   "bdl_id": "21718394",
+   "date": "2026-12-30",
+   "game": "PHI @ PHX",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600475",
+   "bdl_id": "21718395",
+   "date": "2026-12-30",
+   "game": "NYK @ UTA",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600476",
+   "bdl_id": "21718396",
+   "date": "2026-12-30",
+   "game": "HOU @ GSW",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
   }
  ],
- "made_from": "61d0377753d87d90524a5d1fdbf7fa4fce3424b606817632df3b77fbab4e7795"
+ "made_from": "384d05f30270b27a69f66c89d5f8f5830d5564655284c0ecd17c1445790065f7"
 }

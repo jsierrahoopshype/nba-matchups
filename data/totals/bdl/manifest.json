@@ -2,8 +2,8 @@
  "about": "Who guarded whom: season totals per pair (offensive player, defender) in NBA.com ids, for hoopsmatic.com/matchups/. Added up from Ball Don't Lie by bdl_matchups.py.",
  "season": "2026-27",
  "cutoff": "2026-12-21",
- "through": "2026-12-29",
- "games_counted": 487,
+ "through": "2026-12-30",
+ "games_counted": 493,
  "games": [
   {
    "id": "21717855",
@@ -4387,6 +4387,60 @@
    "phase": "RS",
    "part": "after",
    "rows": 203
+  },
+  {
+   "id": "21718390",
+   "nba_id": "0022600471",
+   "date": "2026-12-30",
+   "game": "NOP @ DET",
+   "phase": "RS",
+   "part": "after",
+   "rows": 250
+  },
+  {
+   "id": "21718392",
+   "nba_id": "0022600472",
+   "date": "2026-12-30",
+   "game": "WAS @ TOR",
+   "phase": "RS",
+   "part": "after",
+   "rows": 176
+  },
+  {
+   "id": "21718393",
+   "nba_id": "0022600473",
+   "date": "2026-12-30",
+   "game": "BOS @ CHI",
+   "phase": "RS",
+   "part": "after",
+   "rows": 213
+  },
+  {
+   "id": "21718394",
+   "nba_id": "0022600474",
+   "date": "2026-12-30",
+   "game": "PHI @ PHX",
+   "phase": "RS",
+   "part": "after",
+   "rows": 202
+  },
+  {
+   "id": "21718395",
+   "nba_id": "0022600475",
+   "date": "2026-12-30",
+   "game": "NYK @ UTA",
+   "phase": "RS",
+   "part": "after",
+   "rows": 184
+  },
+  {
+   "id": "21718396",
+   "nba_id": "0022600476",
+   "date": "2026-12-30",
+   "game": "HOU @ GSW",
+   "phase": "RS",
+   "part": "after",
+   "rows": 176
   }
  ],
  "waiting": [
@@ -4413,54 +4467,6 @@
    "game": "DEN @ LAL",
    "phase": "RS",
    "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718390",
-   "nba_id": "0022600471",
-   "date": "2026-12-30",
-   "game": "NOP @ DET",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718392",
-   "nba_id": "0022600472",
-   "date": "2026-12-30",
-   "game": "WAS @ TOR",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718393",
-   "nba_id": "0022600473",
-   "date": "2026-12-30",
-   "game": "BOS @ CHI",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718394",
-   "nba_id": "0022600474",
-   "date": "2026-12-30",
-   "game": "PHI @ PHX",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718395",
-   "nba_id": "0022600475",
-   "date": "2026-12-30",
-   "game": "NYK @ UTA",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718396",
-   "nba_id": "0022600476",
-   "date": "2026-12-30",
-   "game": "HOU @ GSW",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
   }
  ],
  "left_out": [
@@ -4480,8 +4486,8 @@
    "sha256": "5cbb32ea731a89d1ca6996318d66a555d29034b4fc09d6bb6c5878d6a4b313be"
   },
   "after.csv": {
-   "pairs": 11004,
-   "sha256": "2e8c001061a22755cb163284553e8dabb766fdb3c347fedcb98c624d8c90e2b5"
+   "pairs": 12011,
+   "sha256": "22179917ed0bd061ff898c9e57fc9d624ad20f7af9158410dbe9ac8f1840bd6c"
   },
   "po.csv": {
    "pairs": 0,
