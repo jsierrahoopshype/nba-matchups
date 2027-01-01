@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798734595,
+  "generated_at": 1798801038,
   "archive_rows_seen": 1253508,
   "qualifying_players": 1281,
   "pages_written": 1281,
@@ -20,5 +20,43 @@
     "2017-18"
   ],
   "latest_game_date": "2026-12-30",
-  "games_ytd": 496
+  "games_ytd": 496,
+  "waiting": [
+    {
+      "date": "2026-12-31",
+      "game": "SAS @ CHA"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "MIL @ ATL"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "LAC @ CLE"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "ORL @ IND"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "DEN @ MIN"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "BKN @ SAC"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "LAL @ NOP"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "MIA @ OKC"
+    },
+    {
+      "date": "2026-12-31",
+      "game": "NYK @ PHX"
+    }
+  ]
 }
