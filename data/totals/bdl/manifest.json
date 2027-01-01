@@ -2,8 +2,8 @@
  "about": "Who guarded whom: season totals per pair (offensive player, defender) in NBA.com ids, for hoopsmatic.com/matchups/. Added up from Ball Don't Lie by bdl_matchups.py.",
  "season": "2026-27",
  "cutoff": "2026-12-21",
- "through": "2026-12-30",
- "games_counted": 493,
+ "through": "2026-12-31",
+ "games_counted": 502,
  "games": [
   {
    "id": "21717855",
@@ -4441,6 +4441,87 @@
    "phase": "RS",
    "part": "after",
    "rows": 176
+  },
+  {
+   "id": "21718397",
+   "nba_id": "0022600477",
+   "date": "2026-12-31",
+   "game": "SAS @ CHA",
+   "phase": "RS",
+   "part": "after",
+   "rows": 182
+  },
+  {
+   "id": "21718398",
+   "nba_id": "0022600478",
+   "date": "2026-12-31",
+   "game": "MIL @ ATL",
+   "phase": "RS",
+   "part": "after",
+   "rows": 172
+  },
+  {
+   "id": "21718399",
+   "nba_id": "0022600479",
+   "date": "2026-12-31",
+   "game": "LAC @ CLE",
+   "phase": "RS",
+   "part": "after",
+   "rows": 205
+  },
+  {
+   "id": "21718400",
+   "nba_id": "0022600480",
+   "date": "2026-12-31",
+   "game": "ORL @ IND",
+   "phase": "RS",
+   "part": "after",
+   "rows": 252
+  },
+  {
+   "id": "21718401",
+   "nba_id": "0022600481",
+   "date": "2026-12-31",
+   "game": "DEN @ MIN",
+   "phase": "RS",
+   "part": "after",
+   "rows": 165
+  },
+  {
+   "id": "21718402",
+   "nba_id": "0022600482",
+   "date": "2026-12-31",
+   "game": "BKN @ SAC",
+   "phase": "RS",
+   "part": "after",
+   "rows": 251
+  },
+  {
+   "id": "21718403",
+   "nba_id": "0022600483",
+   "date": "2026-12-31",
+   "game": "LAL @ NOP",
+   "phase": "RS",
+   "part": "after",
+   "rows": 206
+  },
+  {
+   "id": "21718404",
+   "nba_id": "0022600484",
+   "date": "2026-12-31",
+   "game": "MIA @ OKC",
+   "phase": "RS",
+   "part": "after",
+   "rows": 162
+  },
+  {
+   "id": "21718406",
+   "nba_id": "0022600485",
+   "date": "2026-12-31",
+   "game": "NYK @ PHX",
+   "phase": "RS",
+   "part": "after",
+   "rows": 210
   }
  ],
  "waiting": [
@@ -4467,78 +4548,6 @@
    "game": "DEN @ LAL",
    "phase": "RS",
    "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718397",
-   "nba_id": "0022600477",
-   "date": "2026-12-31",
-   "game": "SAS @ CHA",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718398",
-   "nba_id": "0022600478",
-   "date": "2026-12-31",
-   "game": "MIL @ ATL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718399",
-   "nba_id": "0022600479",
-   "date": "2026-12-31",
-   "game": "LAC @ CLE",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718400",
-   "nba_id": "0022600480",
-   "date": "2026-12-31",
-   "game": "ORL @ IND",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718401",
-   "nba_id": "0022600481",
-   "date": "2026-12-31",
-   "game": "DEN @ MIN",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718402",
-   "nba_id": "0022600482",
-   "date": "2026-12-31",
-   "game": "BKN @ SAC",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718403",
-   "nba_id": "0022600483",
-   "date": "2026-12-31",
-   "game": "LAL @ NOP",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718404",
-   "nba_id": "0022600484",
-   "date": "2026-12-31",
-   "game": "MIA @ OKC",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718406",
-   "nba_id": "0022600485",
-   "date": "2026-12-31",
-   "game": "NYK @ PHX",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
   }
  ],
  "left_out": [
@@ -4558,15 +4567,15 @@
    "sha256": "5cbb32ea731a89d1ca6996318d66a555d29034b4fc09d6bb6c5878d6a4b313be"
   },
   "after.csv": {
-   "pairs": 12011,
-   "sha256": "22179917ed0bd061ff898c9e57fc9d624ad20f7af9158410dbe9ac8f1840bd6c"
+   "pairs": 13667,
+   "sha256": "cf7ad040f2bf7f5945b9210b5fd320bf9f71841f3572aeabec4d0327831c9ea6"
   },
   "po.csv": {
    "pairs": 0,
    "sha256": "45ef6aeb7493e34b489c102993c467a595490168eb3e25061996a9b79756cf09"
   },
   "players.json": {
-   "sha256": "a89f6978ab765f3b43e949df999d5fcf1d0a266ee7b6193d691faab71e7cd5ee"
+   "sha256": "e341a5d95affa565e33baeaefcc3bbfec73f5c19cd894d555cd3d6d92f38774b"
   }
  }
 }
