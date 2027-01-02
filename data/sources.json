@@ -1,10 +1,10 @@
 {
  "about": "Where the numbers on hoopsmatic.com/matchups/ come from. Written by build/build_from_totals.py.",
  "season": "2026-27",
- "through": "2026-12-31",
+ "through": "2027-01-01",
  "finished_games": 511,
  "games_by_source": {
-  "Ball Don't Lie": 70,
+  "Ball Don't Lie": 76,
   "NBA.com": 434,
   "NBA.com (this game only)": 1
  },
@@ -41,50 +41,7 @@
    "source": "Ball Don't Lie"
   }
  },
- "waiting": [
-  {
-   "nba_id": "0022600486",
-   "date": "2027-01-01",
-   "game": "SAS @ WAS",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600487",
-   "date": "2027-01-01",
-   "game": "ORL @ DET",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600488",
-   "date": "2027-01-01",
-   "game": "LAC @ TOR",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600489",
-   "date": "2027-01-01",
-   "game": "PHI @ MIL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600490",
-   "date": "2027-01-01",
-   "game": "DAL @ HOU",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "nba_id": "0022600491",
-   "date": "2027-01-01",
-   "game": "BOS @ UTA",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  }
- ],
+ "waiting": [],
  "games": [
   {
    "nba_id": "0022600001",
@@ -3691,7 +3648,55 @@
    "game": "NYK @ PHX",
    "phase": "RS",
    "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600486",
+   "bdl_id": "21718407",
+   "date": "2027-01-01",
+   "game": "SAS @ WAS",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600487",
+   "bdl_id": "21718408",
+   "date": "2027-01-01",
+   "game": "ORL @ DET",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600488",
+   "bdl_id": "21718409",
+   "date": "2027-01-01",
+   "game": "LAC @ TOR",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600489",
+   "bdl_id": "21718410",
+   "date": "2027-01-01",
+   "game": "PHI @ MIL",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600490",
+   "bdl_id": "21718411",
+   "date": "2027-01-01",
+   "game": "DAL @ HOU",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
+  },
+  {
+   "nba_id": "0022600491",
+   "bdl_id": "21718412",
+   "date": "2027-01-01",
+   "game": "BOS @ UTA",
+   "phase": "RS",
+   "source": "Ball Don't Lie"
   }
  ],
- "made_from": "a6767495a7a11adb02850b92ab1beb3a657fb589827bf888764d2c4e017aec16"
+ "made_from": "e2777e374bf958967b6f34b0bf82a7de9f86b5e3404e3e449dee4ea6f2cb4da5"
 }

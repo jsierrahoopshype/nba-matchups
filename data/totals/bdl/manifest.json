@@ -2,8 +2,8 @@
  "about": "Who guarded whom: season totals per pair (offensive player, defender) in NBA.com ids, for hoopsmatic.com/matchups/. Added up from Ball Don't Lie by bdl_matchups.py.",
  "season": "2026-27",
  "cutoff": "2026-12-21",
- "through": "2026-12-31",
- "games_counted": 502,
+ "through": "2027-01-01",
+ "games_counted": 508,
  "games": [
   {
    "id": "21717855",
@@ -4522,6 +4522,60 @@
    "phase": "RS",
    "part": "after",
    "rows": 210
+  },
+  {
+   "id": "21718407",
+   "nba_id": "0022600486",
+   "date": "2027-01-01",
+   "game": "SAS @ WAS",
+   "phase": "RS",
+   "part": "after",
+   "rows": 207
+  },
+  {
+   "id": "21718408",
+   "nba_id": "0022600487",
+   "date": "2027-01-01",
+   "game": "ORL @ DET",
+   "phase": "RS",
+   "part": "after",
+   "rows": 199
+  },
+  {
+   "id": "21718409",
+   "nba_id": "0022600488",
+   "date": "2027-01-01",
+   "game": "LAC @ TOR",
+   "phase": "RS",
+   "part": "after",
+   "rows": 224
+  },
+  {
+   "id": "21718410",
+   "nba_id": "0022600489",
+   "date": "2027-01-01",
+   "game": "PHI @ MIL",
+   "phase": "RS",
+   "part": "after",
+   "rows": 174
+  },
+  {
+   "id": "21718411",
+   "nba_id": "0022600490",
+   "date": "2027-01-01",
+   "game": "DAL @ HOU",
+   "phase": "RS",
+   "part": "after",
+   "rows": 166
+  },
+  {
+   "id": "21718412",
+   "nba_id": "0022600491",
+   "date": "2027-01-01",
+   "game": "BOS @ UTA",
+   "phase": "RS",
+   "part": "after",
+   "rows": 205
   }
  ],
  "waiting": [
@@ -4548,54 +4602,6 @@
    "game": "DEN @ LAL",
    "phase": "RS",
    "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718407",
-   "nba_id": "0022600486",
-   "date": "2027-01-01",
-   "game": "SAS @ WAS",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718408",
-   "nba_id": "0022600487",
-   "date": "2027-01-01",
-   "game": "ORL @ DET",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718409",
-   "nba_id": "0022600488",
-   "date": "2027-01-01",
-   "game": "LAC @ TOR",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718410",
-   "nba_id": "0022600489",
-   "date": "2027-01-01",
-   "game": "PHI @ MIL",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718411",
-   "nba_id": "0022600490",
-   "date": "2027-01-01",
-   "game": "DAL @ HOU",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
-  },
-  {
-   "id": "21718412",
-   "nba_id": "0022600491",
-   "date": "2027-01-01",
-   "game": "BOS @ UTA",
-   "phase": "RS",
-   "why": "no matchups at Ball Don't Lie yet"
   }
  ],
  "left_out": [
@@ -4615,15 +4621,15 @@
    "sha256": "5cbb32ea731a89d1ca6996318d66a555d29034b4fc09d6bb6c5878d6a4b313be"
   },
   "after.csv": {
-   "pairs": 13667,
-   "sha256": "cf7ad040f2bf7f5945b9210b5fd320bf9f71841f3572aeabec4d0327831c9ea6"
+   "pairs": 14842,
+   "sha256": "44ac5c09babd5499bbe01b72faf90676e1552e3afd276953f6513b4bbeb4caac"
   },
   "po.csv": {
    "pairs": 0,
    "sha256": "45ef6aeb7493e34b489c102993c467a595490168eb3e25061996a9b79756cf09"
   },
   "players.json": {
-   "sha256": "e341a5d95affa565e33baeaefcc3bbfec73f5c19cd894d555cd3d6d92f38774b"
+   "sha256": "056c79680cad89975ce9f86d38474669da3f186f2dc70a01daa118cf04a51171"
   }
  }
 }
