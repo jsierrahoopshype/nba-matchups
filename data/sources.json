@@ -2,7 +2,7 @@
  "about": "Where the numbers on hoopsmatic.com/matchups/ come from. Written by build/build_from_totals.py.",
  "season": "2026-27",
  "through": "2026-12-31",
- "finished_games": 505,
+ "finished_games": 511,
  "games_by_source": {
   "Ball Don't Lie": 70,
   "NBA.com": 434,
@@ -41,7 +41,50 @@
    "source": "Ball Don't Lie"
   }
  },
- "waiting": [],
+ "waiting": [
+  {
+   "nba_id": "0022600486",
+   "date": "2027-01-01",
+   "game": "SAS @ WAS",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600487",
+   "date": "2027-01-01",
+   "game": "ORL @ DET",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600488",
+   "date": "2027-01-01",
+   "game": "LAC @ TOR",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600489",
+   "date": "2027-01-01",
+   "game": "PHI @ MIL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600490",
+   "date": "2027-01-01",
+   "game": "DAL @ HOU",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "nba_id": "0022600491",
+   "date": "2027-01-01",
+   "game": "BOS @ UTA",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  }
+ ],
  "games": [
   {
    "nba_id": "0022600001",
@@ -3650,5 +3693,5 @@
    "source": "Ball Don't Lie"
   }
  ],
- "made_from": "aec608710934a16bcb5782d55f6a30b9e2f465c4181f8fdc7373db143af03fd6"
+ "made_from": "a6767495a7a11adb02850b92ab1beb3a657fb589827bf888764d2c4e017aec16"
 }

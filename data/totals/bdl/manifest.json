@@ -4548,6 +4548,54 @@
    "game": "DEN @ LAL",
    "phase": "RS",
    "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718407",
+   "nba_id": "0022600486",
+   "date": "2027-01-01",
+   "game": "SAS @ WAS",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718408",
+   "nba_id": "0022600487",
+   "date": "2027-01-01",
+   "game": "ORL @ DET",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718409",
+   "nba_id": "0022600488",
+   "date": "2027-01-01",
+   "game": "LAC @ TOR",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718410",
+   "nba_id": "0022600489",
+   "date": "2027-01-01",
+   "game": "PHI @ MIL",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718411",
+   "nba_id": "0022600490",
+   "date": "2027-01-01",
+   "game": "DAL @ HOU",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
+  },
+  {
+   "id": "21718412",
+   "nba_id": "0022600491",
+   "date": "2027-01-01",
+   "game": "BOS @ UTA",
+   "phase": "RS",
+   "why": "no matchups at Ball Don't Lie yet"
   }
  ],
  "left_out": [
